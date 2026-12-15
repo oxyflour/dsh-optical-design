@@ -151,6 +151,25 @@ def build_variables(lens, varset):
         for i in [0, 6, 13]:
             for j in range(4):
                 asp(i, j)
+    elif varset == "deep_curv_thick_asphere":
+        # 14 curvature + 4 selected thicknesses + A4/A6/A8 on 5 surfaces.
+        for i in range(n):
+            curv(i)
+        for i in [3, 7, 11, 13]:
+            thick(i)
+        for i in [0, 1, 6, 7, 13]:
+            for j in range(3):
+                asp(i, j, zbound=1.5)
+    elif varset == "deep_curv_thick_conic":
+        # 14 curvature + 4 thicknesses + 4 conics + A6 on 2 surfaces.
+        for i in range(n):
+            curv(i)
+        for i in [3, 7, 11, 13]:
+            thick(i)
+        for i in [1, 7, 11, 13]:
+            conic(i)
+        for i in [1, 11]:
+            asp(i, 1, zbound=1.5)
     else:
         raise ValueError("unknown varset " + varset)
     return vs

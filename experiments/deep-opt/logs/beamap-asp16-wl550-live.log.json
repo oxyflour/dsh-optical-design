@@ -1,0 +1,706 @@
+{
+  "name": "beamap-asp16-wl550-live",
+  "seed": "ep4148478b1-emb5-liveopt-beamap",
+  "varset": "asphere16",
+  "n_variables": 35,
+  "fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "wavelength": 0.55,
+  "mtf_grid": 16,
+  "axis_grid": 32,
+  "axis_margin": 0.002,
+  "strategy": "chief_ray",
+  "max_nfev": 5,
+  "evaluations": 75,
+  "invalid": 0,
+  "initial_merit": 606.0949912921094,
+  "best_merit": 579.409433724741,
+  "weights": {
+    "efl": 0.02,
+    "fno": 0.015,
+    "ttl": 0.01,
+    "focus": 0.02,
+    "ih": 0.1,
+    "geo": 0.003,
+    "mtf": 0.02,
+    "fill": 0.015
+  },
+  "residual_names": [
+    "efl",
+    "fno",
+    "ttl",
+    "focus",
+    "ih",
+    "geo",
+    "mtfS[0.0]",
+    "mtfT[0.0]",
+    "fill[0.0]",
+    "mtfS[0.3]",
+    "mtfT[0.3]",
+    "fill[0.3]",
+    "mtfS[0.5]",
+    "mtfT[0.5]",
+    "fill[0.5]",
+    "mtfS[0.8]",
+    "mtfT[0.8]",
+    "fill[0.8]"
+  ],
+  "final_first_order": {
+    "efl_mm": 5.501797152504373,
+    "f_number": 1.8438994079951254,
+    "ttl_mm": 6.640730008963966,
+    "min_gap_mm": 0.020000123653285462,
+    "geometry_valid": true,
+    "paraxial_focus_offset_mm": -0.024893404262954045
+  },
+  "final_image_height": {
+    "image_height_real_mm": 5.191579315721325,
+    "chief_ray_valid": true
+  },
+  "final_geometry": {
+    "ttl_mm": 6.640730008963966,
+    "min_gap_mm": 0.020000123653285462,
+    "valid": true
+  },
+  "final_live_mtf": {
+    "0.55": [
+      {
+        "field": 0.0,
+        "wavelength_um": 0.55,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 740,
+        "pupil_fill": 1.0,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 5.632909680844736,
+        "fit_residual_rms_waves": 0.004824718831419346,
+        "fit_residual_max_waves": 0.021024215439858697,
+        "mtf_live_sagittal": 0.8348835576620001,
+        "mtf_live_tangential": 0.8348835576620001,
+        "mtf_live_diffraction_sagittal": 0.845945945945946,
+        "mtf_live_diffraction_tangential": 0.845945945945946,
+        "mtf_live_over_diffraction_sagittal": 0.9869230553831949,
+        "mtf_live_over_diffraction_tangential": 0.9869230553831949,
+        "na_nominal": 0.27116446690747126,
+        "na_effective": 0.27116446690747126,
+        "cutoff_effective_lp_mm": 986.052606936259,
+        "xpd_mm": 1.8622763929874264,
+        "xpl_mm": 3.4587437428157655,
+        "shift_norm_at_frequency": 0.2553741573635352
+      },
+      {
+        "field": 0.3,
+        "wavelength_um": 0.55,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 730,
+        "pupil_fill": 0.9864864864864865,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 6.207186911516137,
+        "fit_residual_rms_waves": 0.020904785804784654,
+        "fit_residual_max_waves": 0.07634559903913213,
+        "mtf_live_sagittal": 0.725715635021797,
+        "mtf_live_tangential": 0.6604191684847825,
+        "mtf_live_diffraction_sagittal": 0.8356164383561644,
+        "mtf_live_diffraction_tangential": 0.8356164383561644,
+        "mtf_live_over_diffraction_sagittal": 0.8684793665014948,
+        "mtf_live_over_diffraction_tangential": 0.7903376934326086,
+        "na_nominal": 0.27116446690747126,
+        "na_effective": 0.26932604254465303,
+        "cutoff_effective_lp_mm": 979.3674274351018,
+        "xpd_mm": 1.8622763929874264,
+        "xpl_mm": 3.4587437428157655,
+        "shift_norm_at_frequency": 0.2553741573635352
+      },
+      {
+        "field": 0.5,
+        "wavelength_um": 0.55,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 646,
+        "pupil_fill": 0.8729729729729729,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 66.4079687057467,
+        "fit_residual_rms_waves": 0.02368028110423941,
+        "fit_residual_max_waves": 0.1051513951995812,
+        "mtf_live_sagittal": 0.7552255134634308,
+        "mtf_live_tangential": 0.7071944587427086,
+        "mtf_live_diffraction_sagittal": 0.8328173374613004,
+        "mtf_live_diffraction_tangential": 0.8080495356037152,
+        "mtf_live_over_diffraction_sagittal": 0.9068321221140823,
+        "mtf_live_over_diffraction_tangential": 0.8751870121605168,
+        "na_nominal": 0.27116446690747126,
+        "na_effective": 0.2533571579036087,
+        "cutoff_effective_lp_mm": 921.2987560131224,
+        "xpd_mm": 1.8622763929874264,
+        "xpl_mm": 3.4587437428157655,
+        "shift_norm_at_frequency": 0.2553741573635352
+      },
+      {
+        "field": 0.8,
+        "wavelength_um": 0.55,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 596,
+        "pupil_fill": 0.8054054054054054,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 33.96772650199974,
+        "fit_residual_rms_waves": 0.35115547114332296,
+        "fit_residual_max_waves": 2.7866868643171223,
+        "mtf_live_sagittal": 0.26906746748413024,
+        "mtf_live_tangential": 0.14838514266632577,
+        "mtf_live_diffraction_sagittal": 0.802013422818792,
+        "mtf_live_diffraction_tangential": 0.7818791946308725,
+        "mtf_live_over_diffraction_sagittal": 0.3354899803777021,
+        "mtf_live_over_diffraction_tangential": 0.1897801395474896,
+        "na_nominal": 0.27116446690747126,
+        "na_effective": 0.24335487432708225,
+        "cutoff_effective_lp_mm": 884.9268157348445,
+        "xpd_mm": 1.8622763929874264,
+        "xpl_mm": 3.4587437428157655,
+        "shift_norm_at_frequency": 0.2553741573635352
+      }
+    ],
+    "0.588": [
+      {
+        "field": 0.0,
+        "wavelength_um": 0.588,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 740,
+        "pupil_fill": 1.0,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 5.632909680844736,
+        "fit_residual_rms_waves": 0.0044489507650084595,
+        "fit_residual_max_waves": 0.019213592567484505,
+        "mtf_live_sagittal": 0.7732841337094859,
+        "mtf_live_tangential": 0.7732841337094859,
+        "mtf_live_diffraction_sagittal": 0.8324324324324325,
+        "mtf_live_diffraction_tangential": 0.8324324324324325,
+        "mtf_live_over_diffraction_sagittal": 0.9289452255600966,
+        "mtf_live_over_diffraction_tangential": 0.9289452255600966,
+        "na_nominal": 0.2702702702702702,
+        "na_effective": 0.2702702702702702,
+        "cutoff_effective_lp_mm": 919.2866335723476,
+        "xpd_mm": 1.8642024924657388,
+        "xpl_mm": 3.4640598827893796,
+        "shift_norm_at_frequency": 0.27315530626531304
+      },
+      {
+        "field": 0.3,
+        "wavelength_um": 0.588,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 730,
+        "pupil_fill": 0.9864864864864865,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 6.207186911516137,
+        "fit_residual_rms_waves": 0.019550520463968803,
+        "fit_residual_max_waves": 0.07125319310360032,
+        "mtf_live_sagittal": 0.7429448796627989,
+        "mtf_live_tangential": 0.6585052527026799,
+        "mtf_live_diffraction_sagittal": 0.8301369863013699,
+        "mtf_live_diffraction_tangential": 0.8301369863013699,
+        "mtf_live_over_diffraction_sagittal": 0.8949666042142627,
+        "mtf_live_over_diffraction_tangential": 0.793248901770555,
+        "na_nominal": 0.2702702702702702,
+        "na_effective": 0.26843790832743536,
+        "cutoff_effective_lp_mm": 913.0541099572631,
+        "xpd_mm": 1.8642024924657388,
+        "xpl_mm": 3.4640598827893796,
+        "shift_norm_at_frequency": 0.27315530626531304
+      },
+      {
+        "field": 0.5,
+        "wavelength_um": 0.588,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 646,
+        "pupil_fill": 0.8729729729729729,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 66.4079687057467,
+        "fit_residual_rms_waves": 0.022247090407236603,
+        "fit_residual_max_waves": 0.09867705962808473,
+        "mtf_live_sagittal": 0.7650280130563668,
+        "mtf_live_tangential": 0.6900602627128903,
+        "mtf_live_diffraction_sagittal": 0.8281733746130031,
+        "mtf_live_diffraction_tangential": 0.8049535603715171,
+        "mtf_live_over_diffraction_sagittal": 0.9237534512792765,
+        "mtf_live_over_diffraction_tangential": 0.8572671725240906,
+        "na_nominal": 0.2702702702702702,
+        "na_effective": 0.252521682956644,
+        "cutoff_effective_lp_mm": 858.917288968177,
+        "xpd_mm": 1.8642024924657388,
+        "xpl_mm": 3.4640598827893796,
+        "shift_norm_at_frequency": 0.27315530626531304
+      },
+      {
+        "field": 0.8,
+        "wavelength_um": 0.588,
+        "strategy": "chief_ray",
+        "num_rays": 32,
+        "total_samples": 740,
+        "live_samples": 594,
+        "pupil_fill": 0.8027027027027027,
+        "zernike_terms": 37,
+        "zernike_rank": 37,
+        "zernike_condition": 33.933288751793796,
+        "fit_residual_rms_waves": 0.26987973507452956,
+        "fit_residual_max_waves": 2.4813590996202546,
+        "mtf_live_sagittal": 0.4063675134535892,
+        "mtf_live_tangential": 0.25907746538196413,
+        "mtf_live_diffraction_sagittal": 0.7996632996632996,
+        "mtf_live_diffraction_tangential": 0.7777777777777778,
+        "mtf_live_over_diffraction_sagittal": 0.5081732694556462,
+        "mtf_live_over_diffraction_tangential": 0.3330995983482396,
+        "na_nominal": 0.2702702702702702,
+        "na_effective": 0.24214507400837862,
+        "cutoff_effective_lp_mm": 823.6227007087708,
+        "xpd_mm": 1.8642024924657388,
+        "xpl_mm": 3.4640598827893796,
+        "shift_norm_at_frequency": 0.27315530626531304
+      }
+    ]
+  },
+  "scipy": {
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 5,
+    "success": false,
+    "x": [
+      -0.00010790434217232409,
+      -1.0396055457824343e-05,
+      4.9703932568646134e-05,
+      9.421618235029156e-05,
+      0.00013211893068714554,
+      0.00016355063052610536,
+      0.00019283259871153357,
+      6.847687399463734e-05,
+      -2.8638833791502783e-05,
+      -8.087042555401376e-05,
+      -0.0001181348940729674,
+      -0.00014589802841027052,
+      -0.00016735730114585595,
+      -0.0001855120484253522,
+      -7.773247327608845e-05,
+      -0.0001863615465954551,
+      -0.0002480100298427186,
+      -0.0002794308021187536,
+      -0.00029762810518286196,
+      -0.00030151897237876,
+      -0.0003026999122514396,
+      0.00012128667550283351,
+      0.0002718294409628775,
+      0.0003537030974900253,
+      0.000398381305781405,
+      0.00042385389263785433,
+      0.0004356993726001525,
+      0.00043707852947708943,
+      -8.424012429392313e-05,
+      0.0006610772214871587,
+      0.0007973521348228269,
+      0.0008249421523595571,
+      0.0008273886388896418,
+      0.0008274705758870622,
+      0.0007819855590059505
+    ]
+  },
+  "elapsed_s": 990.7571565000108,
+  "candidate_path": "experiments\\deep-opt\\candidates\\beamap-asp16-wl550-live.json",
+  "history": [
+    {
+      "eval": 1,
+      "merit": 606.0949912921094,
+      "best_merit": 606.0949912921094
+    },
+    {
+      "eval": 2,
+      "merit": 606.0951211446363,
+      "best_merit": 606.0949912921094
+    },
+    {
+      "eval": 3,
+      "merit": 606.0950434199924,
+      "best_merit": 606.0949912921094
+    },
+    {
+      "eval": 4,
+      "merit": 606.0949963750215,
+      "best_merit": 606.0949912921094
+    },
+    {
+      "eval": 5,
+      "merit": 606.0949672929991,
+      "best_merit": 606.0949672929991
+    },
+    {
+      "eval": 6,
+      "merit": 606.0949740715912,
+      "best_merit": 606.0949672929991
+    },
+    {
+      "eval": 7,
+      "merit": 606.0949696354121,
+      "best_merit": 606.0949672929991
+    },
+    {
+      "eval": 8,
+      "merit": 606.0949667083905,
+      "best_merit": 606.0949667083905
+    },
+    {
+      "eval": 9,
+      "merit": 606.0949118070337,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 10,
+      "merit": 606.0949731538317,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 11,
+      "merit": 606.0950034566943,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 12,
+      "merit": 606.0950201553151,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 13,
+      "merit": 606.0950062879069,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 14,
+      "merit": 606.0950077850136,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 15,
+      "merit": 606.0950084370954,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 16,
+      "merit": 606.095037451321,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 17,
+      "merit": 606.0950872823101,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 18,
+      "merit": 606.0951157360872,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 19,
+      "merit": 606.0951261096859,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 20,
+      "merit": 606.0950457102326,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 21,
+      "merit": 606.0950432945855,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 22,
+      "merit": 606.095040422758,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 23,
+      "merit": 606.0949427420376,
+      "best_merit": 606.0949118070337
+    },
+    {
+      "eval": 24,
+      "merit": 606.0948843087774,
+      "best_merit": 606.0948843087774
+    },
+    {
+      "eval": 25,
+      "merit": 606.0948493348437,
+      "best_merit": 606.0948493348437
+    },
+    {
+      "eval": 26,
+      "merit": 606.0948337806091,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 27,
+      "merit": 606.0949267283532,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 28,
+      "merit": 606.0949283975449,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 29,
+      "merit": 606.094931616282,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 30,
+      "merit": 606.0949913593458,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 31,
+      "merit": 606.0949864854742,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 32,
+      "merit": 606.0949806291776,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 33,
+      "merit": 606.0949754240628,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 34,
+      "merit": 606.0949830662103,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 35,
+      "merit": 606.0949820420917,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 36,
+      "merit": 606.0949815175185,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 37,
+      "merit": 49176.447455282185,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 38,
+      "merit": 29220.866655726666,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 39,
+      "merit": 692.7570461300297,
+      "best_merit": 606.0948337806091
+    },
+    {
+      "eval": 40,
+      "merit": 579.409461808317,
+      "best_merit": 579.409461808317
+    },
+    {
+      "eval": 41,
+      "merit": 579.4094598005481,
+      "best_merit": 579.4094598005481
+    },
+    {
+      "eval": 42,
+      "merit": 579.4094622939724,
+      "best_merit": 579.4094598005481
+    },
+    {
+      "eval": 43,
+      "merit": 579.4094594278009,
+      "best_merit": 579.4094594278009
+    },
+    {
+      "eval": 44,
+      "merit": 579.4094553252169,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 45,
+      "merit": 579.409458223998,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 46,
+      "merit": 579.4094569929782,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 47,
+      "merit": 579.4094562373828,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 48,
+      "merit": 579.4094615125853,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 49,
+      "merit": 579.4094607857028,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 50,
+      "merit": 579.4094575640836,
+      "best_merit": 579.4094553252169
+    },
+    {
+      "eval": 51,
+      "merit": 579.4094544804741,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 52,
+      "merit": 579.4094581371361,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 53,
+      "merit": 579.4094576401441,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 54,
+      "merit": 579.4094572995151,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 55,
+      "merit": 579.4094614830751,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 56,
+      "merit": 579.4094560548783,
+      "best_merit": 579.4094544804741
+    },
+    {
+      "eval": 57,
+      "merit": 579.4094505856556,
+      "best_merit": 579.4094505856556
+    },
+    {
+      "eval": 58,
+      "merit": 579.4094473920719,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 59,
+      "merit": 579.409455843303,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 60,
+      "merit": 579.4094558928762,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 61,
+      "merit": 579.4094562349677,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 62,
+      "merit": 579.4094605976694,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 63,
+      "merit": 579.4094505291418,
+      "best_merit": 579.4094473920719
+    },
+    {
+      "eval": 64,
+      "merit": 579.4094396667725,
+      "best_merit": 579.4094396667725
+    },
+    {
+      "eval": 65,
+      "merit": 579.409433724741,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 66,
+      "merit": 579.4094494789141,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 67,
+      "merit": 579.4094494264446,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 68,
+      "merit": 579.4094500813425,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 69,
+      "merit": 579.4094619404905,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 70,
+      "merit": 579.4094602198513,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 71,
+      "merit": 579.4094569313102,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 72,
+      "merit": 579.4094543206089,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 73,
+      "merit": 579.4094582567504,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 74,
+      "merit": 579.4094575301169,
+      "best_merit": 579.409433724741
+    },
+    {
+      "eval": 75,
+      "merit": 579.4094571413323,
+      "best_merit": 579.409433724741
+    }
+  ],
+  "note": "Effective-pupil/live-pupil MTF; read with pupil_fill. Not production validation."
+}

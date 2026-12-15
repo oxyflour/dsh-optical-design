@@ -1,6 +1,6 @@
-# 7P 种子搜索报告（6 小时预算阶段汇总）
+# 7P 种子搜索与深度优化报告
 
-状态：阶段收尾（由 lead 汇总；6 h 预算阶段搜索已完成，未找到全视场达标设计）。  
+状态：6 h 种子搜索阶段已收尾；深度优化已将 0.5F 的 S/T 双方向做到目标 0.72（当前最佳 `fe3da64ecea444f6`），但 0.3F 与 0.8F 仍未达标，尚无全视场通过设计。  
 目标：`examples/7p-target.json` 固定，**未为使候选通过而修改目标值**。
 
 ## 0. 目标与口径
@@ -52,6 +52,8 @@
 | `55148a548e964705` | search-opt-ep2opt2-wl550-mtf | EP2-opt2 A4/A6/A8 多视场 550nm 优化 | 0.832 / 0.795 |
 | `c41962765d714a7d` | search-stop-ep2-opt2-beamap | EP2-opt2 + beam-sized clear apertures；0.8F 可用（需 robust solver） | 0.838 / 0.816 |
 | `421c95467ae64df1` | search-stop-ep5-liveopt-beamap | EP5 liveopt + beam-sized clear apertures；当前 0.8F fill 最佳候选（chief_ray/centroid 的 0.8F 差别很大） | 0.835 / 0.774 |
+| `c927175b14ce4f8e` | search-deep-ep5-asp16 | 421c + A4–A16 on S1/S2/S7/S8/S14（550nm chief_ray 深度优化；整体目标缺口约 −5%，0.3F T 约 −0.002） | 0.8349 / 0.7733 |
+| `fe3da64ecea444f6` | search-deep-ep5-coord | c927 + 曲率/厚度/conic/A6 坐标搜索；**0.5F 双方向达到 0.72**，0.3F/0.8F 仍不足 | 0.838 / 0.779 |
 | `e917395ef30c45ba` | search-us-ex3-field08 | US11635587B2 Ex3 研究种子 | 0.8236 / 0.7869 |
 | `b3b9335b73484137` | search-ep-anchor-emb2 | EP2 anchor | 0.7146 / 0.7293 |
 | `e8761bc3121f4bef` | search-ep-anchor-emb5 | EP5 anchor | 0.6837 / 0.7085 |
@@ -72,6 +74,8 @@
 - **EP2 opt2 (`4e404a...`)**：0F 0.8385；0.3F 0.539/0.509；0.5F 0.408/0.420；0.8F 0（标准 solver）；轴上/0.3/0.5 不如 EP5，但可通过后续 beam-sized 口径改善 0.8F。
 - **EP2 + beamap (`c419...`)**：0.8F fill≈0.900（robust fallback）；**centroid** 0.8F MTF S/T=0.583/0.660（550 nm，T 数值上到 0.66），0.3F 0.558/0.509、0.5F 0.455/0.455；chief_ray 值未在该报告中逐项列出，不能把 centroid 的 0.66 当作目标可比通过。该候选 0.8F 只能在带 robust intersection 的独立 pipeline 评估；共享 engine 当前标准 solver 下仍无法评分。
 - **EP5 liveopt + beamap (`421c...`)**：0.3F/0.5F/0.8F fill 0.986/0.873/0.808；engine robust aimer + robust solver、**chief_ray（目标可比口径）** 550 nm：0.3F 0.726/0.662，0.5F 0.756/0.698，0.8F **0.262/0.130**；centroid（重取参考球）550 nm：0.3F 0.729/0.662，0.5F 0.754/0.705，0.8F **0.484/0.479**。可见 0.8F 对 reference strategy 极敏感；无论用哪个，都离目标 0.66 有显著差距。588 nm centroid：0.3F 0.742/0.659、0.5F 0.763/0.684、0.8F 0.548/0.485。engine 无 fallback 时 0.8F fill 仅 0.292，因此 0.8F 仍需实验 pipeline 评分。
+- **Deep A4–A16 (`c927...`)**：在 421c 上优化 S1/S2/S7/S8/S14 的 A4–A16（35 变量，550 nm chief_ray）；550 nm chief_ray：0F 0.8349；0.3F 0.7257/0.6604；0.5F 0.7552/0.7072；0.8F 0.2691/0.1484；fill 1.000/0.986/0.873/0.805。588 nm：0F 0.7733；0.3F 0.7429/0.6585；0.5F 0.7650/0.6901；0.8F 0.4064/0.2591。整体目标缺口约下降 5%；但 0.3F T 比 421c 低约 0.002，所有离轴目标仍未达标，0.8F 仍远低于 0.66。研究种子，不是目标通过候选。
+- **Deep coordinate (`fe3d...`)**：从 c927 做 24 变量有界坐标搜索（14 曲率、S4/S8/S12/S14 厚度、S2/S8/S12/S14 conic、S2/S12 A6；clear aperture/EPD/stop 不变）。550 nm chief_ray：0F 0.838；0.3F 0.727/0.662；0.5F 0.747/0.725（**S/T 均 ≥ 0.72 目标**）；0.8F 0.254/0.211；fill 1.000/0.986/0.873/0.808。588 nm：0F 0.779；0.3F 0.741/0.645（T 比 c927 低约 0.013）；0.5F 0.755/0.700；0.8F 0.357/0.317。相对 421c/c927，550 nm 各场 min-MTF 均改善；0.3F 和 0.8F 仍远离 0.79/0.66。研究种子，非目标通过候选。
 - **Sunny US20200363611A1 Emb2**：按标准目标 F/1.85、550/588 nm 的 robust aiming/intersection live-pupil 评估，轴上 MTF 约 0.376–0.395 @550、0.380–0.427 @588；0.3F 0.301/0.249（chief, 550）、0.5F 0.185/0.177、0.8F fill0.414 且 MTF 0.130/0.097，均远低于 EP5 liveopt；EPD 降到 1.9 mm（标准 F/2.9）也仅约 0.56–0.64，仍达不到 0.83。**目前不作为竞争候选。**
 
 **结论：目前没有任何候选同时满足全部目标视场。** 0.8F 的主要瓶颈已从“无法追迹/fill 不足”转到真实离轴像差：421c beamap 的 fill 约 0.81，但 0.8F MTF 在 centroid 下约 0.48、在目标可比的 chief_ray 下仅约 0.26/0.13（目标 0.66）；0.3F/0.5F 也仍有差距，需要更好的架构或更强优化。
@@ -86,6 +90,7 @@
 - web-seeds: CN114721126A 解析/导入；DE 线索关闭。
 - patent-hunt: US20200363611A1（Sunny）Emb2/Emb6 解析评估；US10222585B2 排除（5 片，f=1.29）；未导入。
 - recent-seeds: 2023–2026 专利扫描；EP4546026A2 评估（见上）；其他缓存专利无数值处方或量级不符；未导入。
+- deep-opt: 从 421c 继续做 550nm chief_ray 多视场优化；`asphere16` 产生 `c927...`（已入库）；`curv_asphere16` 0F 失守、`deep_curv_thick_conic` 无改善、A18–A30 与 curv+thick+asphere 未形成净改善；坐标搜索（curv+thick+conic/A6）正在 `c927` 上运行。详见 `experiments/deep-opt/README.md`。
 
 ## 6. 建议与限制
 
@@ -94,18 +99,20 @@
 3. **Sunny 专利**（US20200363611A1）Emb2 已评估：结构/口径接近目标，但轴上/离轴 live MTF 明显低于 EP5；不能用 FNO 非常规约定解释（EPD190 仍不足）。若后续其他实施例/专利更好再记录。
 4. **库内 seed 均为研究种子**，不是通过目标的候选；最终报告会明确标出每个候选的填充/NA/波长/未计分场。
 
-## 7. 最终推荐（供下一步决策）
+## 7. 当前推荐（持续更新）
 
 ### 7.1 建议优先查看的库内 ID
 
-- **`421c95467ae64df1` / `search-stop-ep5-liveopt-beamap`** — optimizer/stop-aperture 公认的 current best research seed。0.8F fill 0.808；550 nm **centroid** 0.8F 0.484/0.479，但目标可比的 **chief_ray** 仅 0.262/0.130。0.3F 0.726/0.662，0.5F 0.756/0.698（chief_ray，550）。0F 0.835。
+- **`fe3da64ecea444f6` / `search-deep-ep5-coord`** — 当前最佳 550 nm 目标可比种子：0F 0.838；0.3F 0.727/0.662；0.5F 0.747/0.725（双方向达到 0.72 目标）；0.8F 0.254/0.211；fill 1.000/0.986/0.873/0.808。588 nm 0.3F T 有回退，0.3F/0.8F 仍未达标。
+- **`c927175b14ce4f8e` / `search-deep-ep5-asp16`** — fe3d 的面型来源；550 nm 0F 0.8349；0.3F 0.7257/0.6604；0.5F 0.7552/0.7072；0.8F 0.2691/0.1484。
+- **`421c95467ae64df1` / `search-stop-ep5-liveopt-beamap`** — 基线种子。0.8F fill 0.808；550 nm **centroid** 0.8F 0.484/0.479，但目标可比的 **chief_ray** 仅 0.262/0.130。0.3F 0.726/0.662，0.5F 0.756/0.698（chief_ray，550）。0F 0.835。
 - **`03974795be9a4935` / `search-ep-emb5-liveopt-v2`** — 421c 的面型来源。550 nm chief_ray：0F 0.835、0.3F 0.726/0.662、0.5F 0.753/0.712、0.8F 0.505/0.216（fill 0.227）。若看重 0.8F 的 chief_ray MTF（在低 fill 下），它比 421c 高；但 full-NA/fill 条件不满足。
 - **`c41962765d714a7d` / `search-stop-ep2-opt2-beamap`** — EP2 系，0.8F fill≈0.9；centroid 0.8F 0.583/0.660，但 0.3F/0.5F 明显低于 EP5，chief_ray 需要另行核对。
 - **`4e404a48bdf04858`**（EP2 opt2）、**`55148a548e964705`**（EP2-opt2 550nm 优化）、**`a19954a755cf4ae8`**（CN114721126A，注意 FNO 异常）作为 EP2/其他架构的研究对照。
 
 ### 7.2 结论
 
-1. 在固定目标下，**没有任何候选满足全部视场 MTF**。最佳 0F/0.3F/0.5F 可达到约 0.835/0.73–0.66/0.75–0.70（550 nm，chief_ray），但 0.3F 的 T 方向、0.5F 的 T 方向以及 0.8F（尤其 chief_ray）仍有明显差距；0.8F 主要是真实离轴像差，不是单纯 fill。
+1. 在固定目标下，**没有任何候选满足全部视场 MTF**。当前 0.5F 的 S/T 已双双达到 0.72 目标（fe3d：0.747/0.725，550 nm chief_ray），0F 0.838；但 0.3F（0.727/0.662）和 0.8F（0.254/0.211）仍明显低于 0.79/0.66；0.8F 主要是真实离轴像差，不是单纯 fill。
 2. **波长必须先拍板**：若验收为 588 nm（d-line），轴上 0.83 本身高于 F/1.85/125 lp/mm 的衍射极限（≈0.827），目标不可达；若验收为 550 nm（原 demo），0.83 可达到但余量很小，0.3F/0.5F/0.8F 仍需更好的设计或更强优化。
 3. 公开专利种子的 clear aperture、前 stop 偏移、内部 stop、filter 多为近似；当前插件 14 面单 stop IR 无法精确表达。需要把 `engine/backends.py` 的默认 robust aiming 之外，再集成 robust first-root intersection、live-ray/vignetting-aware 指标、ST/S1/S2/filter IR 支持；否则 workbench 标准 spot/MTF 对专利种子仍会给出 non-finite 或含死 ray 的误导数值。
-4. 建议下一阶段（若继续）：先确认 MTF 波长与是否允许 vignetting；在 `421c`/`0397` 基础上用全变量（含高次 A10–A30、厚度、conic）做 550 nm 全视场优化，并把 0.8F 的 chief_ray 作为硬指标；同时继续寻找更高像质的新架构，而不是只移动 stop/口径。
+4. 建议下一阶段（若继续）：先确认 MTF 波长与是否允许 vignetting；在 `c927`/`421c`/`0397` 基础上用全变量（含高次 A10–A30、厚度、conic）做 550 nm 全视场优化，并把 0.8F 的 chief_ray 作为硬指标；同时继续寻找更高像质的新架构，而不是只移动 stop/口径。
