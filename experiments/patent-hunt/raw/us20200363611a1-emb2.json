@@ -1,0 +1,363 @@
+{
+  "source": {
+    "publication": "US20200363611A1",
+    "grant": "US11543627B2",
+    "title": "Optical imaging lens assembly",
+    "assignee": "Zhejiang Sunny Optics Co., Ltd.",
+    "url": "https://patents.google.com/patent/US20200363611A1/en",
+    "pdf_url": "https://patentimages.storage.googleapis.com/4b/61/e9/11843c9f2aa26e/US20200363611A1.pdf",
+    "table_pages": "Table 3 and Table 4, PDF pages 6-7 (0-based pages 18-19)",
+    "reference_wavelength_um": 0.58756,
+    "fno_definition": "f/EPD (patent states 1.87; also condition 1.87<f/EPD<1.90)"
+  },
+  "stated": {
+    "embodiment": 2,
+    "f_mm": 6.64,
+    "fno": 1.87,
+    "hfov_deg": 42.44,
+    "ttl_mm": 7.54,
+    "imgh_mm": 6.25,
+    "lens_elements": 7,
+    "filter_nd": 1.52,
+    "filter_vd": 64.17,
+    "reference_wavelength_um": 0.58756,
+    "f_mm_printed": 6.64,
+    "material_correction": "nd=1.545 used for Abbe 56.11 glass; with printed 1.68 the model gives EFL 4.124 mm, with 1.545 it gives 6.705 mm vs stated 6.64 mm."
+  },
+  "stop": {
+    "location": "before S1",
+    "table_thickness_mm": -0.7615,
+    "note": "Table 3 lists STO with thickness -0.7615 (negative means in front of the next surface, consistent with the CN114721126A convention)."
+  },
+  "filter": {
+    "thickness_mm": 0.11,
+    "nd": 1.52,
+    "vd": 64.17,
+    "air_to_image_mm": 0.4
+  },
+  "surface_order": "STO, S1..S14 (L1..L7), S15/S16 (IR-cut filter), S17 image; S15/S16 are listed in surface_data for completeness but are folded out of the 14-surface IR.",
+  "surface_data": [
+    {
+      "surface": 1,
+      "lens": "E1",
+      "radius_mm": 2.3955,
+      "thickness_mm": 1.0395,
+      "nd": 1.545,
+      "vd": 56.11,
+      "k": -0.0042,
+      "nd_printed": 1.68,
+      "nd_note": "printed 1.68 contradicts patent lens focal lengths/system f; effective nd 1.545 used (see transcription_notes)"
+    },
+    {
+      "surface": 2,
+      "lens": "E1",
+      "radius_mm": 15.1777,
+      "thickness_mm": 0.04,
+      "nd": null,
+      "vd": null,
+      "k": 12.0927
+    },
+    {
+      "surface": 3,
+      "lens": "E2",
+      "radius_mm": 17.433,
+      "thickness_mm": 0.3,
+      "nd": 1.68,
+      "vd": 19.25,
+      "k": -21.8278
+    },
+    {
+      "surface": 4,
+      "lens": "E2",
+      "radius_mm": 4.6739,
+      "thickness_mm": 0.25,
+      "nd": null,
+      "vd": null,
+      "k": -0.4568
+    },
+    {
+      "surface": 5,
+      "lens": "E3",
+      "radius_mm": 7.4179,
+      "thickness_mm": 0.3582,
+      "nd": 1.68,
+      "vd": 19.25,
+      "k": 1.3825
+    },
+    {
+      "surface": 6,
+      "lens": "E3",
+      "radius_mm": 10.2834,
+      "thickness_mm": 0.3711,
+      "nd": null,
+      "vd": null,
+      "k": 3.5653
+    },
+    {
+      "surface": 7,
+      "lens": "E4",
+      "radius_mm": 102.6616,
+      "thickness_mm": 0.5092,
+      "nd": 1.545,
+      "vd": 56.11,
+      "k": 1.0809,
+      "nd_printed": 1.68,
+      "nd_note": "printed 1.68 contradicts patent lens focal lengths/system f; effective nd 1.545 used (see transcription_notes)"
+    },
+    {
+      "surface": 8,
+      "lens": "E4",
+      "radius_mm": 194.7479,
+      "thickness_mm": 0.5034,
+      "nd": null,
+      "vd": null,
+      "k": -0.1292
+    },
+    {
+      "surface": 9,
+      "lens": "E5",
+      "radius_mm": 9.7338,
+      "thickness_mm": 0.4388,
+      "nd": 1.61,
+      "vd": 28.31,
+      "k": 3.0001
+    },
+    {
+      "surface": 10,
+      "lens": "E5",
+      "radius_mm": 6.3567,
+      "thickness_mm": 0.4763,
+      "nd": null,
+      "vd": null,
+      "k": 0.2109
+    },
+    {
+      "surface": 11,
+      "lens": "E6",
+      "radius_mm": 4.1679,
+      "thickness_mm": 0.6985,
+      "nd": 1.545,
+      "vd": 56.11,
+      "k": -0.3134,
+      "nd_printed": 1.68,
+      "nd_note": "printed 1.68 contradicts patent lens focal lengths/system f; effective nd 1.545 used (see transcription_notes)"
+    },
+    {
+      "surface": 12,
+      "lens": "E6",
+      "radius_mm": 45.3787,
+      "thickness_mm": 1.1071,
+      "nd": null,
+      "vd": null,
+      "k": 20.1075
+    },
+    {
+      "surface": 13,
+      "lens": "E7",
+      "radius_mm": -4.0641,
+      "thickness_mm": 0.6331,
+      "nd": 1.54,
+      "vd": 55.87,
+      "k": -0.893
+    },
+    {
+      "surface": 14,
+      "lens": "E7",
+      "radius_mm": 9.7338,
+      "thickness_mm": 0.3049,
+      "nd": null,
+      "vd": null,
+      "k": 2.7206
+    },
+    {
+      "surface": 15,
+      "lens": "E8",
+      "radius_mm": null,
+      "thickness_mm": 0.11,
+      "nd": 1.52,
+      "vd": 64.17,
+      "k": 0.0
+    },
+    {
+      "surface": 16,
+      "lens": "E8",
+      "radius_mm": null,
+      "thickness_mm": 0.4,
+      "nd": null,
+      "vd": null,
+      "k": 0.0
+    }
+  ],
+  "asphere": {
+    "formula": "x = c*h^2/(1+sqrt(1-(k+1)*c^2*h^2)) + sum(A_i*h^i), i=4..20; h in mm",
+    "S1": {
+      "A4": -0.001156,
+      "A6": 0.006074,
+      "A8": -0.01118,
+      "A10": 0.012953,
+      "A12": -0.0094184,
+      "A14": 0.0043289,
+      "A16": -0.0012248,
+      "A18": 0.0001954,
+      "A20": -1.3668e-05
+    },
+    "S2": {
+      "A4": 0.011534,
+      "A6": -0.019252,
+      "A8": 0.023166,
+      "A10": -0.021426,
+      "A12": 0.014172,
+      "A14": -0.0062265,
+      "A16": 0.0017049,
+      "A18": -0.0002608,
+      "A20": 1.6531e-05
+    },
+    "S3": {
+      "A4": 0.011596,
+      "A6": -0.018128,
+      "A8": 0.021751,
+      "A10": -0.018573,
+      "A12": 0.011144,
+      "A14": -0.0041974,
+      "A16": 0.00088751,
+      "A18": -7.6952e-05,
+      "A20": -7.6717e-07
+    },
+    "S4": {
+      "A4": 0.0045202,
+      "A6": -0.011446,
+      "A8": 0.03028,
+      "A10": -0.054439,
+      "A12": 0.061997,
+      "A14": -0.044222,
+      "A16": 0.019213,
+      "A18": -0.0046387,
+      "A20": 0.00048088
+    },
+    "S5": {
+      "A4": -0.0095052,
+      "A6": -0.010693,
+      "A8": 0.027323,
+      "A10": -0.047793,
+      "A12": 0.050908,
+      "A14": -0.034413,
+      "A16": 0.014512,
+      "A18": -0.0034532,
+      "A20": 0.00035459
+    },
+    "S6": {
+      "A4": -0.01221,
+      "A6": 0.0099778,
+      "A8": -0.027692,
+      "A10": 0.052302,
+      "A12": -0.058869,
+      "A14": 0.040666,
+      "A16": -0.016613,
+      "A18": 0.0037268,
+      "A20": -0.00035527
+    },
+    "S7": {
+      "A4": -0.027775,
+      "A6": 0.00073165,
+      "A8": 0.0070279,
+      "A10": -0.020065,
+      "A12": 0.024127,
+      "A14": -0.015886,
+      "A16": 0.0060442,
+      "A18": -0.0012189,
+      "A20": 9.971e-05,
+      "_printed_A4": -0.27775,
+      "_assumed_A4": -0.027775,
+      "_printed_A14": -1.5886e-07,
+      "_assumed_A14": -0.015886
+    },
+    "S8": {
+      "A4": -0.034539,
+      "A6": 0.017794,
+      "A8": -0.023904,
+      "A10": 0.020752,
+      "A12": -0.012816,
+      "A14": 0.0054342,
+      "A16": -0.001471,
+      "A18": 0.00022945,
+      "A20": -1.5563e-05
+    },
+    "S9": {
+      "A4": -0.058737,
+      "A6": 0.026047,
+      "A8": -0.0079526,
+      "A10": -0.0032049,
+      "A12": 0.0038839,
+      "A14": -0.0017324,
+      "A16": 0.00042404,
+      "A18": -5.5912e-05,
+      "A20": 3.1329e-06
+    },
+    "S10": {
+      "A4": -0.076753,
+      "A6": 0.033521,
+      "A8": -0.012164,
+      "A10": 0.0028073,
+      "A12": -0.0004168,
+      "A14": 3.3793e-05,
+      "A16": 7.0457e-07,
+      "A18": -4.0347e-07,
+      "A20": 2.3399e-08,
+      "_printed_A12": -0.04168,
+      "_assumed_A12": -0.0004168
+    },
+    "S11": {
+      "A4": -0.027448,
+      "A6": -0.0034378,
+      "A8": 0.0020703,
+      "A10": -0.00046891,
+      "A12": 2.2101e-05,
+      "A14": 8.526e-06,
+      "A16": -1.5073e-06,
+      "A18": 9.5703e-08,
+      "A20": -2.1958e-09,
+      "_printed_A16": -1.5073,
+      "_assumed_A16": -1.5073e-06
+    },
+    "S12": {
+      "A4": 0.014907,
+      "A6": -0.014501,
+      "A8": 0.0045474,
+      "A10": -0.00090862,
+      "A12": 0.00011176,
+      "A14": -7.6537e-06,
+      "A16": 2.2785e-07,
+      "A18": 1.0301e-09,
+      "A20": -1.4761e-10
+    },
+    "S13": {
+      "A4": -0.01048,
+      "A6": -0.00023577,
+      "A8": 0.000518,
+      "A10": -7.4988e-05,
+      "A12": 5.2638e-06,
+      "A14": -2.1065e-07,
+      "A16": 4.8752e-09,
+      "A18": -6.0674e-11,
+      "A20": 3.1427e-13
+    },
+    "S14": {
+      "A4": -0.022056,
+      "A6": 0.0029748,
+      "A8": -0.00036225,
+      "A10": 3.1895e-05,
+      "A12": -1.687e-06,
+      "A14": 3.1773e-08,
+      "A16": 1.1973e-09,
+      "A18": -6.6402e-11,
+      "A20": 8.6076e-13
+    }
+  },
+  "transcription_notes": [
+    "Table 3 prints nd=1.68 for the Abbe-56.11 glass (E1/E4/E6). With 1.68 the model gives EFL 4.124 mm, inconsistent with the stated f=6.64 mm and the patent's own per-lens focal lengths. nd=1.545 (vd=56.11) reproduces the per-lens focal lengths to <0.5% and gives EFL 6.705 mm (0.98% from 6.64). The JSON uses 1.545; the printed 1.68 is retained as nd_printed.",
+    "Table 4 typographical corrections validated by on-axis live RMS (EPD=2.0 mm, robust aiming): S7 A4 printed -2.7775E-01 -> -2.7775E-02; S7 A14 printed -1.5886E-07 -> -1.5886E-02; S10 A12 printed -4.1680E-02 -> -4.1680E-04; S11 A16 printed -1.5073E-00 -> -1.5073E-06. With all printed values the on-axis live RMS is ~465 um; with the corrections it is ~1.35 um.",
+    "Table 3 lists S15/S16 as 'aspheric' but both radii are infinite; they are plane-parallel IR-cut filter surfaces.",
+    "S17 image is at 0.4 mm air after the filter.",
+    "Reference wavelength is 587.56 nm (materials nd/vd); the patent's stated f=6.64 mm is a d-line value."
+  ]
+}

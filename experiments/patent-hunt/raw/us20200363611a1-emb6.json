@@ -1,0 +1,82 @@
+{
+  "source": {
+    "publication": "US20200363611A1",
+    "grant": "US11543627B2",
+    "title": "Optical imaging lens assembly",
+    "assignee": "Zhejiang Sunny Optics Co., Ltd.",
+    "url": "https://patents.google.com/patent/US20200363611A1/en",
+    "pdf_url": "https://patentimages.storage.googleapis.com/4b/61/e9/11843c9f2aa26e/US20200363611A1.pdf",
+    "table_pages": "Table 11 and Table 12, PDF pages 12-13 (0-based pages 24-25)",
+    "reference_wavelength_um": 0.58756,
+    "fno_definition": "f/EPD (patent states 1.88; condition table 1.87<f/EPD<1.90)"
+  },
+  "stated": {
+    "embodiment": 6,
+    "f_mm": 6.44,
+    "fno": 1.88,
+    "hfov_deg": 42.54,
+    "ttl_mm": 7.93,
+    "imgh_mm": 6.25,
+    "lens_elements": 7,
+    "filter_nd": 1.52,
+    "filter_vd": 64.17,
+    "reference_wavelength_um": 0.58756
+  },
+  "stop": {
+    "location": "before S1",
+    "table_thickness_mm": -0.5048
+  },
+  "filter": {
+    "thickness_mm": 0.11,
+    "nd": 1.52,
+    "vd": 64.17,
+    "air_to_image_mm": 0.4
+  },
+  "anchors": {
+    "SAG51": {"surface": 9, "sag_mm": -0.46},
+    "SAG72": {"surface": 14, "sag_mm": -1.34}
+  },
+  "surface_data": [
+    {"surface": 1,  "lens": "E1", "radius_mm": 2.9841,  "thickness_mm": 0.7604, "nd": 1.545, "vd": 56.11, "k": -0.1455, "nd_printed": 1.68},
+    {"surface": 2,  "lens": "E1", "radius_mm": 18.2182, "thickness_mm": 0.0500, "nd": null, "vd": null,  "k": 2.5577},
+    {"surface": 3,  "lens": "E2", "radius_mm": 6.7928,  "thickness_mm": 0.3000, "nd": 1.68, "vd": 19.25, "k": -4.7380},
+    {"surface": 4,  "lens": "E2", "radius_mm": 4.0370,  "thickness_mm": 0.4686, "nd": null, "vd": null,  "k": -0.4987},
+    {"surface": 5,  "lens": "E3", "radius_mm": 10.8616, "thickness_mm": 0.3000, "nd": 1.68, "vd": 19.25, "k": -99.0000},
+    {"surface": 6,  "lens": "E3", "radius_mm": 7.5341,  "thickness_mm": 0.2623, "nd": null, "vd": null,  "k": -92.4718},
+    {"surface": 7,  "lens": "E4", "radius_mm": 24.1533, "thickness_mm": 0.6839, "nd": 1.545, "vd": 56.11, "k": -99.0000, "nd_printed": 1.68},
+    {"surface": 8,  "lens": "E4", "radius_mm": -15.6665,"thickness_mm": 0.8084, "nd": null, "vd": null,  "k": 4.6567},
+    {"surface": 9,  "lens": "E5", "radius_mm": 4.6854,  "thickness_mm": 0.4478, "nd": 1.545, "vd": 56.11, "k": -23.0172, "nd_printed": 1.68},
+    {"surface": 10, "lens": "E5", "radius_mm": 3.4940,  "thickness_mm": 0.4018, "nd": null, "vd": null,  "k": -2.4814},
+    {"surface": 11, "lens": "E6", "radius_mm": 2.8004,  "thickness_mm": 0.7356, "nd": 1.545, "vd": 56.11, "k": -0.9545, "nd_printed": 1.68},
+    {"surface": 12, "lens": "E6", "radius_mm": 8.5635,  "thickness_mm": 1.2515, "nd": null, "vd": null,  "k": -1.3306},
+    {"surface": 13, "lens": "E7", "radius_mm": -4.8735, "thickness_mm": 0.6252, "nd": 1.54, "vd": 55.87, "k": -1.0992},
+    {"surface": 14, "lens": "E7", "radius_mm": 11.0121, "thickness_mm": 0.3461, "nd": null, "vd": null,  "k": -0.9032},
+    {"surface": 15, "lens": "E8", "radius_mm": null,     "thickness_mm": 0.1100, "nd": 1.52, "vd": 64.17, "k": 0.0},
+    {"surface": 16, "lens": "E8", "radius_mm": null,     "thickness_mm": 0.4000, "nd": null, "vd": null,  "k": 0.0}
+  ],
+  "asphere": {
+    "formula": "x = c*h^2/(1+sqrt(1-(k+1)*c^2*h^2)) + sum(A_i*h^i), i=4..20; h in mm",
+    "S1":  {"A4": -5.6287e-04, "A6": 2.8441e-03, "A8": -5.1664e-03, "A10": 5.1783e-03, "A12": -3.1703e-03, "A14": 1.1861e-03, "A16": -2.6078e-04, "A18": 3.0631e-05, "A20": -1.4756e-06},
+    "S2":  {"A4": 1.0150e-02, "A6": -2.3016e-02, "A8": 3.0154e-02, "A10": -2.8543e-02, "A12": 1.9561e-02, "A14": -9.0477e-03, "A16": 2.6208e-03, "A18": -4.2375e-04, "A20": 2.8774e-05},
+    "S3":  {"A4": 1.0996e-02, "A6": -2.2897e-02, "A8": 3.1273e-02, "A10": -3.1923e-02, "A12": 2.4498e-02, "A14": -1.2735e-02, "A16": 4.1274e-03, "A18": -7.4446e-04, "A20": 5.6561e-05},
+    "S4":  {"A4": -6.0795e-04, "A6": 1.3782e-03, "A8": -1.2975e-02, "A10": 2.4725e-02, "A12": -2.5617e-02, "A14": 1.6191e-02, "A16": -6.2096e-03, "A18": 1.3284e-03, "A20": -1.2039e-04},
+    "S5":  {"A4": -1.7222e-02, "A6": 5.9941e-03, "A8": -2.4605e-02, "A10": 3.9787e-02, "A12": -3.8074e-02, "A14": 2.2667e-02, "A16": -8.1660e-03, "A18": 1.6379e-03, "A20": -1.3955e-04},
+    "S6":  {"A4": -1.2010e-03, "A6": -1.0854e-02, "A8": 1.2261e-03, "A10": 7.3480e-03, "A12": -8.3123e-03, "A14": 4.8889e-03, "A16": -1.6319e-03, "A18": 2.9719e-04, "A20": -2.3118e-05},
+    "S7":  {"A4": -1.7329e-02, "A6": 4.3672e-03, "A8": -7.8437e-03, "A10": 7.6875e-03, "A12": -5.0402e-03, "A14": 2.2604e-03, "A16": -6.3720e-04, "A18": 1.0097e-04, "A20": -6.8083e-06},
+    "S8":  {"A4": -2.2132e-02, "A6": 8.2885e-03, "A8": -1.0500e-02, "A10": 7.9831e-03, "A12": -4.0753e-03, "A14": 1.3567e-03, "A16": -2.7859e-04, "A18": 3.1503e-05, "A20": -2.9123e-06, "_printed_A20": -2.9123e-05, "_assumed_A20": -2.9123e-06},
+    "S9":  {"A4": -3.1928e-02, "A6": 2.5825e-02, "A8": -1.6040e-02, "A10": 6.4111e-03, "A12": -1.7784e-03, "A14": 3.2535e-04, "A16": -3.6487e-05, "A18": 2.2546e-06, "A20": -5.8686e-08},
+    "S10": {"A4": -9.9489e-02, "A6": 5.7750e-02, "A8": -2.7752e-02, "A10": 9.5806e-03, "A12": -2.3321e-03, "A14": 3.7684e-04, "A16": -3.7427e-05, "A18": 2.0467e-06, "A20": -4.7035e-08},
+    "S11": {"A4": -4.2243e-02, "A6": 8.6808e-03, "A8": -2.1147e-03, "A10": 7.7039e-05, "A12": 1.0104e-04, "A14": -3.3127e-05, "A16": 4.7197e-06, "A18": -3.1605e-07, "A20": 8.0660e-09},
+    "S12": {"A4": 1.2310e-02, "A6": -9.1366e-03, "A8": 2.3986e-03, "A10": -4.3401e-04, "A12": 5.1864e-05, "A14": -3.8724e-06, "A16": 1.7193e-07, "A18": -4.1252e-09, "A20": 4.0921e-11},
+    "S13": {"A4": -7.9402e-05, "A6": -1.0385e-02, "A8": 3.3116e-03, "A10": -4.6730e-04, "A12": 3.7937e-05, "A14": -1.9045e-06, "A16": 5.8886e-08, "A18": -1.0346e-09, "A20": 7.9380e-12},
+    "S14": {"A4": 6.5536e-03, "A6": -8.5604e-03, "A8": 2.1041e-03, "A10": -2.8945e-04, "A12": 2.4592e-05, "A14": -1.3025e-06, "A16": 4.1709e-08, "A18": -7.3714e-10, "A20": 5.5095e-12}
+  },
+  "transcription_notes": [
+    "Table 11 prints nd=1.68 for the Abbe-56.11 glass (E1/E4/E5/E6). As in Embodiment 2, 1.68 is inconsistent with the patent's own lens focal lengths and system f; nd=1.545 (vd=56.11) reproduces them. The JSON uses 1.545 and keeps nd_printed.",
+    "Table 12 prints S8 A20 = -2.9123E-05, which is inconsistent with the decaying sequence (S8 A18=3.1503E-05, A20 should be ~-3E-06). We use -2.9123E-06 and keep both values. S8/S9/S10 etc. otherwise look smooth.",
+    "TTL from the tabulated thicknesses sums to 7.9516 mm vs the stated 7.93 mm (0.27% rounding difference); the stated TTL is used only for reference.",
+    "Table 11 lists S15/S16 as 'aspheric' but both radii are infinite; they are plane-parallel IR-cut filter surfaces.",
+    "Reference wavelength is 587.56 nm; the patent's stated f=6.44 mm is a d-line value.",
+    "Table 17 conditions for Embodiment 6: SAG51=-0.46 mm, SAG72=-1.34 mm, DT31/DT71=0.46."
+  ]
+}

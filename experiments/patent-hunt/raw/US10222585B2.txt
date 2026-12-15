@@ -1,0 +1,5087 @@
+US010222585B2 
+( 12 ) United States Patent 
+Hsieh et al . 
+( 10 ) Patent No 
+. : US 10 , 222 , 585 B2 
+( 45 ) Date of Patent : 
+* Mar . 5 , 2019 
+( 54 ) IMAGING OPTICAL SYSTEM , IMAGE 
+CAPTURING DEVICE AND MOBILE 
+TERMINAL 
+( 71 ) Applicant : LARGAN PRECISION CO . , LTD . , 
+Taichung ( TW ) 
+( 52 ) U . S . CI . 
+CPC . . . . . . . . . . . GO2B 13 / 0045 ( 2013 . 01 ) ; GO2B 9 / 60 
+( 2013 . 01 ) ; GO2B 13 / 0015 ( 2013 . 01 ) ; GO2B 
+27 / 0025 ( 2013 . 01 ) ; H04N 5 / 2254 ( 2013 . 01 ) 
+( 58 ) 
+Field of Classification Search 
+CPC . GO2B 13 / 0045 ; GO2B 27 / 0025 ; GO2B 9 / 60 ; 
+GO2B 13 / 0015 ; H04N 5 / 2254 
+See application file for complete search history . 
+References Cited 
+( 72 ) 
+Inventors : Dung - Yi Hsieh , Taichung ( TW ) ; 
+Chun - Che Hsueh , Taichung ( TW ) ; 
+Wei - Yu Chen , Taichung ( TW ) 
+( 56 ) 
+U . S . PATENT DOCUMENTS 
+( 73 ) Assignee : LARGAN PRECISION CO . , LTD . , 
+Taichung ( TW ) 
+7 , 443 , 610 B110 
+/ 2008 Lin et al . 
+8 , 179 , 618 B25 / 2012 Baba 
+( Continued ) 
+( * ) Notice : 
+Subject to any disclaimer , the term of this 
+patent is extended or adjusted under 35 
+U . S . C . 154 ( b ) by 291 days . 
+This patent is subject to a terminal dis 
+claimer . 
+FOREIGN PATENT DOCUMENTS 
+CN 
+CN 
+( 21 ) Appl . No . : 15 / 080 , 680 
+( 22 ) Filed : 
+Mar . 25 , 2016 
+( 65 ) 
+Prior Publication Data 
+US 2016 / 0209629 A1 
+Jul . 21 , 2016 
+US 2018 / 0364453 A9 
+Dec . 20 , 2018 
+202661703 U 
+1 / 2013 
+202693899 U 
+1 / 2013 
+( Continued ) 
+Primary Examiner - Joseph P Martinez 
+( 74 ) Attorney , Agent , or Firm - McClure , Qualey & 
+Rodack , LLP 
+( 57 ) 
+ABSTRACT 
+An imaging optical system includes , in order from an object 
+side to an image side , a first lens element , a second lens 
+element , a third lens element , a fourth lens element and a 
+fifth lens element . The first lens element with refractive 
+power has an object - side surface being convex in a paraxial 
+region and an image - side surface being concave in a paraxial 
+region . The second lens element with positive refractive 
+power has an image - side surface being convex in a paraxial 
+region . The third lens element with negative refractive 
+power has an image - side surface being concave in a paraxial 
+region . The fourth lens element with positive refractive 
+power has an image - side surface being convex in a paraxial 
+region . The fifth lens element with negative refractive power 
+has an image - side surface being concave in a paraxial region 
+and having a convex shape in an off - axial region thereof . 
+36 Claims , 21 Drawing Sheets 
+Related U . S . Application Data 
+Continuation of application No 
+. 14 / 446 , 618 , filed on 
+Jul . 30 , 2014 , now Pat . No . 9 , 335 , 514 . 
+( 63 ) 
+( 30 ) 
+Foreign Application Priority Data 
+May 26 , 2014 
+( TW ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103118248 A 
+( 51 ) Int . Cl . 
+GO2B 9 / 60 
+GO2B 13 / 00 
+( 2006 . 01 
+) 
+( 2006 . 01 ) 
+( Continued ) 
+160 
+180 190 
+150 
+Hro 
+140 
+100 
+130 HA 
+131 ' 
+137 
+1411 
+142 
+111 
+112 
+
+US 10 , 222 , 585 B2 
+Page 2 
+( 51 ) Int . Ci . 
+H04N 5 / 225 
+GO2B 27 / 00 
+( 2006 . 01 ) 
+( 2006 . 01 ) 
+( 56 ) 
+References Cited 
+2013 / 0321932 A1 
+2014 / 0085735 Al 
+2014 / 0211328 Al 
+2015 / 0097106 A1 
+2015 / 0098137 Al 
+2015 / 0103241 A1 
+2015 / 0103242 Al 
+2015 / 0103243 Al 
+2015 / 0103244 A1 
+2015 / 02 19879 AL 
+12 / 2013 Hsu et al . 
+3 / 2014 Shih 
+7 / 2014 Hashimoto et al . 
+4 / 2015 
+Yu 
+4 / 2015 Chung et al . 
+4 / 2015 Lin et al . 
+4 / 2015 Lin et al . 
+4 / 2015 Lin et al . 
+4 / 2015 Lin et al . 
+8 / 2015 Zhao et al . 
+U . S . PATENT DOCUMENTS 
+FOREIGN PATENT DOCUMENTS 
+8 , 477 , 432 B2 
+8 , 482 , 863 B2 
+8 , 537 , 472 B2 
+8 , 649 , 113 B1 
+8 , 649 , 115 B2 
+8 , 687 , 293 B2 
+8 , 780 , 459 B2 
+8 , 792 , 185 B2 
+9 , 335 , 514 B2 * 
+2012 / 0162769 A1 
+2013 / 0050848 Al * 
+2013 / 0093942 A1 
+2013 / 0279023 Al 
+7 / 2013 Huang et al . 
+7 / 2013 Tsai et al . 
+9 / 2013 Tsai et al . 
+2 / 2014 Tsai et al . 
+2 / 2014 Chen et al . 
+4 / 2014 Chen et al . 
+7 / 2014 Chen et al . 
+7 / 2014 Hsu et al . 
+5 / 2016 Hsieh 
+6 / 2012 Suzuki et al . 
+2 / 2013 Lee 
+4 / 2013 Okano 
+10 / 2013 Chen 
+3 / 2013 
+3 / 2013 
+1 / 2010 
+8 / 2013 
+10 / 2013 
+1 / 2014 
+4 / 2013 
+. . . . . . . . . . . . . . . . . 
+CN 
+202794675 U 
+CN 
+202837661 U 
+JP 
+2010 - 008562 
+TW 
+201331619 
+TW 
+201339632 
+TW 
+201403121 
+WO 
+2013 / 058111 
+* cited by examiner 
+GO2B 27 / 0025 
+359 / 714 
+
+U . S . Paten 
+atent 
+Mar 
+. 5 , 2019 
+Sheet 1 of 21 
+US 10 , 222 , 585 B2 
+180 
+190 
+WIIIIII 
+160 
+150 
+151 152 
+140 
+141 142 
+130 
+131 132 
+120 
+Fig 
+. 
+1 
+100 
+121 122 
+110 
+111 112 
+
+656 
+. 
+3000 
+NM 587 . 
+6000 
+NM 
+- 
+- 
+- 
+486 
+. 
+1000 
+NM 
+atent 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+IMG 
+HT T 
+1 
+. 
+20 
+, 
+???? 
+U 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
++ 
+1 
+. 
+75 
+# 
+0 
+. 
+90 
++ 
+0 
+. 
+90 
++ 
+0 
+. 
+50 
++ 
+0 
+. 
+60 
++ 
+0 
+. 
+60 
+Sheet 2 of 21 
++ 
+1 
+. 
+25 
++ 
+0 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+2 
+
+280 
+290 
+260 
+atent 
+210 
+240 
+200 
+230 
+220 
+Mar 
+. 5 , 2019 
+Sheet 3 of 21 
+221 
+) 
+222 
+' 
+231 
+' 
+) 
+232 
+241 
+? / / / / / / 
+242 
+211 212 
+Fig 
+. 
+3 
+251 252 
+US 10 , 222 , 585 B2 
+
+- 
+— 
+656 . 
+3000 
+NM 587 
+. 
+6000 
+NM 486 
+. 
+1000 
+NM 
+atent 
+- 
+- 
+- 
+- 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+TI 
+: 
+1 
+. 
+00 
+IMG 
+HT T 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
+IT 
+1 
+. 
+20 
++ 
+0 
+. 
+75 
+7 
+, 
+6 
+. 
+90 
+Las 
++ 
+0 
+/ 
+90 
++ 
+0 
+. 
+50 
++ 
+0 
+. 
+60 
++ 
+0 
+. 
+60 
+Sheet 4 of 21 
+Sket 4 of 21 
++ 
+70 
+. 
+25 
++ 
+0 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+Fig 
+. 
+4 
+US 10 , 222 , 585 B2 
+
+380 
+390 
+360 
+350 
+atent 
+310 
+340 
+300 
+330 
+320 
+- 
+Mar 
+. 5 , 2019 
+Sheet 5 of 21 
+321 322 
+331 332 
+341 342 
+311 312 
+Fig 
+. 
+5 
+351 352 
+US 10 , 222 , 585 B2 
+
+- 
+- 
+T 
+656 
+. 
+3000 
+NM 587 . 
+6000 
+NM 486 
+. 
+1000 
+NM 
+S 
+atent 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+J7 
+1 
+. 
+00 
+IMG 
+HT T 
+1 
+. 
+20 
+7 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
++ 
+9 
+. 
+75 
+960 
++ 
+0 
+. 
+90 
++ 
+4 
+. 
+50 
+H0 
+. 
+60 
++ 
+0 
+, 
+60 
+Sheet 6 of 21 
++ 
+; 
+6 
+. 
+25 
++ 
+19 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+6 
+
+470 
+480 
+490 
+460 
+U . S . Paten 
+450 
+atent 
+440 
+410 
+400 
+420 
+430 S 
+Mar 
+. 5 , 2019 
+Sheet 7 of 21 
+_ 
+421 
+) 
+422 
+431 
+432 
+441 
+411 
+442 
+412 
+/ 
+451 452 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+7 
+
+656 . 
+3000 
+NM 587 , 
+6000 
+NM 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+486 
+. 
+1000 
+NM 
+atent 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+11 . 
+54 
+IMG 
+HT 1 
+. 
+54 
+1 
+. 
+00 
+Mar 
+. 5 , 2019 
+1 
+. 
+16 
++ 
+1116 
+E 
++ 
+0 
+. 
+77 
++ 
+0 
+. 
+77 
+Sheet 8 of 21 
+# 
+0 
+. 
+25 
+64 
+0 
+. 
+38 
++ 
+0 
+. 
+38 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+10 
+- 
+0 
+. 
+05 
+0 
+. 
+0 
+0 
+. 
+05 
+0 
+. 
+10 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+Fig 
+. 
+8 
+US 10 , 222 , 585 B2 
+
+580 
+590 
+560 
+U . S . Patent 
+550 
+atent 
+510 
+540 
+500 
+520 
+530 S 
+Mar 
+. 5 , 2019 
+Sheet 9 of 21 
+521 522 
+531 532 
+541 542 
+551 
+511 
+512 
+/ 
+Fig 
+. 
+9 
+552 
+US 10 , 222 , 585 B2 
+
+- 
+- 
+- 
+- 
+- 
+T 
+656 . 
+3000 
+NM 587 . 
+6000 
+NM 486 
+. 
+1000 
+NM 
+atent 
+- 
+- 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 1 
+. 
+20 
+T21 
+. 
+00 
+IMG 
+HT T 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
++ 
+0 
+. 
+75 
+0 
+. 
+90 
++ 
+4 
+. 
+50 
++ 
+0 
+. 
+60 
++ 
+0 
+. 
+60 
+Sheet 10 of 21 
++ 
+0 
+. 
+25 
++ 
+16 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+10 
+
+680 
+690 
+660 
+650 
+atent 
+610 
+640 
+630 
+( 
+600 
+620 
+Mar 
+. 5 , 2019 
+Sheet 11 of 21 
+621 622 
+631 632 
+641 642 
+611 612 
+651 6524 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+11 
+
+atent 
+— 
+656 
+. 
+3000 
+NM 587 . 
+6000 
+NM 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+486 
+. 
+1000 
+NM 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+IMG 
+HT T 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
+T 
+1 
+. 
+00 
+T 
+1 
+. 
+20 
++ 
+0 
+. 
+75 
++ 
+0 
+. 
+90 
++ 
+01 
+. 
+90 
+- 
++ 
+9 
+. 
+50 
++ 
+0 
+. 
+60 
++ 
+0 
+. 
+60 
+Sheet 12 of 21 
++ 
+0 
+. 
+25 
++ 
+0 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+12 
+
+710 
+atent 
+780 
+790 
+760 
+750 
+700 
+730 
+740 
+720 
+Mar 
+. 5 , 2019 
+A 
+Sheet 13 of 21 
+721 
+) 
+731 
+) 
+722 
+732 
+741 ) 
+742 
+751 
+752 
+711 
+/ 
+712 
+- 
+Fig 
+. 
+13 
+US 10 , 222 , 585 B2 
+
+atent 
+656 . 
+3000 
+NM 587 . 
+6000 
+NM 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+486 
+. 
+1000 
+NM 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+Mar 
+. 5 , 2019 
+T 
+$ 
+200 
+IMG 
+HT 1 
+1 
+. 
+20 
+1 
+. 
+20 
++ 
+0 
+. 
+75 
++ 
+0 
+. 
+90 
++ 
+0 
+. 
+90 
++ 
+10 
+. 
+50 
++ 
+0 
+. 
+60 
++ 
+0 
+. 
+60 
+Sheet 14 of 21 
++ 
+0 
+. 
+25 
++ 
+0 
+. 
+30 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+14 
+
+U . S . Patent 
+atent 
+Mar 
+. 5 , 2019 
+Sheet 15 of 21 
+US 10 , 222 , 585 B2 
+880 
+890 
+WIIIIIIIIIIIIIIIIIIIZ 
+860 
+850 
+851 852 
+840 
+841 842 
+830 
+831 832 
+Fig 
+. 
+15 
+820 
+800 
+821 822 
+810 
+811 812 
+
+656 
+. 
+3000 
+NM 587 . 
+6000 
+NM 486 
+. 
+1000 
+NM 
+atent 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+IMG 
+HT T 
+2 
+. 
+24 
+T 
+1 
+. 
+00 
+T 
+224 
+Mar 
+. 5 , 2019 
+- 
++ 
+1 
+. 
+68 
++ 
+9 
+. 
+50 
++ 
+1 
+. 
+12 
++ 
+1 
+. 
+12 
+Sheet 16 of 21 
++ 
+1 
+. 
+25 
++ 
+19 
+. 
+56 
++ 
+0 
+. 
+56 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+Fig 
+. 
+16 
+US 10 , 222 , 585 B2 
+
+980 
+990 
+960 
+U . S . Paten 
+950 
+910 
+atent 
+940 ( 
+900 
+930 
+920 
+Mar 
+. 5 , 2019 
+ZZZZZZZZZZZZZZZZZZZZZ 
+Sheet 17 of 21 
+921 ) 
+922 
+931 932 
+941 942 
+951 
+952 
+– 
+912 
+Fig 
+. 
+17 
+US 10 , 222 , 585 B2 
+
+656 
+. 
+3000 
+NM 587 . 
+6000 
+NM 486 
+. 
+1000 
+NM 
+atent 
+suwa 
+LONGITUDINAL 
+SPHERICAL 
+ABER . 
+DISTORTION 
+ASTIGMATIC 
+FIELD 
+CURVES 
+IMG 
+HT 
+IMG 
+HT 
+7 
+1 
+. 
+00 
+NT 
+1 
+. 
+20 
+Mar 
+. 5 , 2019 
+T 
+1 
+. 
+20 
+* 
++ 
+10 
+. 
+75 
+# 
+9 
+. 
+90 
++ 
+0 
+. 
+90 
++ 
+0 
+. 
+50 
++ 
+0 
+. 
+60 
+Sheet 18 of 21 
+top 
++ 
+0 
+. 
+25 
++ 
+0 
+. 
+30 
+- 
+3 
+. 
+0 
+3 
+. 
+0 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+0 
+. 
+100 
+- 
+0 
+. 
+050 
+0 
+. 
+0 
+0 
+. 
+050 
+0 
+. 
+100 FOCUS ( 
+MILLIMETERS ) 
+- 
+1 
+. 
+5 
+0 
+. 
+0 
+1 
+. 
+5 % 
+DISTORTION 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+18 
+
+atent 
+Mar 
+. 5 , 2019 
+Sheet 19 of 21 
+US 10 , 222 , 585 B2 
+© 
+Fig 
+. 
+19 
+11 
+O 
+O 
+10 
+
+atent 
+Mar 
+. 5 , 2019 
+Sheet 20 of 21 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+20 
+20 
+
+atent 
+Mar 
+. 5 , 2019 
+Sheet 21 of 21 
+US 10 , 222 , 585 B2 
+Fig 
+. 
+21 
+30 
+_ 
+
+US 10 , 222 , 585 B2 
+IMAGING OPTICAL SYSTEM , IMAGE 
+concave in a paraxial region thereof , wherein an object - side 
+CAPTURING DEVICE AND MOBILE 
+surface and the image - side surface of the fifth lens element 
+TERMINAL 
+are aspheric , and the image - side surface of the fifth lens 
+element has at least one convex shape in an off - axial region 
+RELATED APPLICATIONS 
+5 thereof . The imaging optical system has a total of five lens 
+elements with refractive power 
+. When a focal length of the 
+The present application is a continuation of the applica 
+first lens element is f1 , a focal length of the second lens 
+tion Ser . No . 14 / 446 , 618 , filed Jul . 30 , 2014 , now U . S . Pat . 
+element is f2 , an axial distance between the first lens element 
+No 
+. 9 , 335 , 514 , which claims priority to Taiwan Application 
+and the second lens element is T12 , an axial distance 
+Serial Number 103118248 , filed May 26 , 2014 , which is 10 between the second lens element and the third lens element 
+herein incorporated by reference . 
+is T23 , an axial distance between the third lens element and 
+the fourth lens element is T34 , an axial distance between the 
+BACKGROUND 
+fourth lens element and the fifth lens element is T45 , a 
+curvature radius of an object - side surface of the second lens 
+Technical Field 
+15 element is R3 
+, and a curvature radius of the image - side 
+The present disclosure relates to an imaging optical 
+surface of the second lens element is R4 , the following 
+system and an image capturing device . More particularly , 
+conditions are satisfied : 
+the present disclosure relates to a compact imaging optical 
+1 / 2 / f1 | < 0 . 70 ; 
+system and an image capturing device applicable to mobile 
+terminals . 
+20 
+0 . 60 < 712 / ( 723 + 734 + T45 ) , and 
+Description of Related Art 
+In recent years , with the popularity of mobile terminals 
+0 . 40 < ( R3 + R4 ) / ( R3 - R4 ) . 
+having camera functionalities , the demand of miniaturized 
+optical systems has been increasing . The sensor of a con 
+According to another aspect of the present disclosure , an 
+ventional optical system 
+is typically a CCD ( Charge - 25 mage . ca 
+harge . 25 image capturing device includes the imaging optical system 
+Coupled Device ) or a CMOS ( Complementary Metal - Ox 
+according to the aforementioned aspect and an image sensor , 
+ide - Semiconductor ) sensor . As the advanced semiconductor 
+wherein the image sensor is located on or near an image 
+manufacturing technologies have allowed the pixel size of 
+plane of the imaging optical system . 
+sensors to be reduced and compact optical systems have 
+According to still another aspect of the present disclosure , 
+gradually evolved toward the field of higher megapixels , 30 
+30 a mobile terminal includes the image capturing device 
+there is an increasing demand for compact optical systems 
+according to the foregoing aspect . 
+featuring better image quality . 
+According to yet another aspect of the present disclosure , 
+A conventional optical system employed in a portable 
+an imaging optical system includes , in order from an object 
+electronic product mainly adopts a four - element lens struc 
+side to an image side , a first lens element , a second lens 
+ture . Due to the popularity of mobile terminals with high - 35 
+35 element , a third lens element , a fourth lens and a fifth lens 
+end specifications , such as smart phones , tablet personal 
+element . The first lens element with refractive power has an 
+object - side surface being convex in a paraxial region thereof 
+computers and wearable apparatus , the requirements for 
+high resolution and image quality of present compact optical 
+and an image - side surface being concave in a paraxial region 
+systems increase significantly . However , the conventional 
+thereof . The second lens element with positive refractive 
+optical systems cannot satisfy these requirements of the 40 power has an image - side surface being convex in a paraxial 
+compact optical systems . 
+region thereof . The third lens element has negative refractive 
+Other conventional compact optical systems with five - 
+power . The fourth lens element with positive refractive 
+P 
+element lens structure are also developed . However , it is 
+power has an image - side surface being convex in a paraxial 
+unfavorable for arranging the lens elements , especially for 
+region thereof . The fifth lens element with negative refrac 
+the optical systems with large field of view . since the total 45 tive power has an image - side surface being concave in a 
+track length is usually excessively long . Moreover , the 
+paraxial region thereof , wherein an object - side surface and 
+difficulty of structure design for abutting and joining lens 
+the image - side surface of the fifth lens element are aspheric , 
+and the image - side surface of the fifth lens element has at 
+elements together is increased so as to intensify the tilt and 
+decenter , which might lead to problems of worse image . 
+least one convex shape in an off - axial region thereof . The 
+50 imaging optical system has a total of five lens elements with 
+SUMMARY 
+refractive power 
+. When a focal length of the first lens 
+element is f1 , a focal length of the second lens element is f2 , 
+According to one aspect of the present disclosure , an 
+an axial distance between the first lens element and the 
+imaging optical system includes , in order from an object side 
+second lens element is T12 , an axial distance between the 
+to an image side , a first lens element , a second lens element . 55 second lens element and the third lens element is 123 , an 
+a third lens element , a fourth lens and a fifth lens element . 
+axial distance between the third lens element and the fourth 
+The first lens element with refractive power has an object 
+lens element is T34 , an axial distance between the fourth 
+side surface being convex in a paraxial region thereof and an 
+lens element and the fifth lens element is T45 , a curvature 
+image - side surface being concave in a paraxial region 
+radius of an object - side surface of the second lens element 
+thereof . The second lens element with positive refractive 60 is R3 , and a curvature radius of the image - side surface of the 
+power has an image - side surface being convex in a paraxial 
+second lens element is R4 , the following conditions are 
+region thereof . The third lens element with negative refrac 
+satisfied : 
+tive power has an image - side surface being concave in a 
+1421f1 | < 0 . 70 ; 
+paraxial region thereof . The fourth lens element with posi 
+tive refractive power has an image - side surface being con - 65 
+1 . 8 < 712 / ( 723 + 734 + 745 ) , and 
+vex in a paraxial region thereof . The fifth lens element with 
+negative refractive power has an image - side surface being 
+- 0 . 1 < ( R3 + R4 ) / ( R3 - R4 ) . 
+
+US 10 , 222 , 585 B2 
+According to further another aspect of the present disclo 
+lens element , a third lens element , a fourth lens element and 
+sure , an image capturing device includes the imaging optical 
+a fifth lens element , the imaging optical system has a total 
+system according to the aforementioned aspect and an image 
+of five lens elements with refractive power . The imaging 
+sensor , wherein the image sensor is located on or near an 
+optical system can further include a stop disposed between 
+image plane of the imaging optical system . 
+5 the first lens element and the second lens element , such as 
+According to still another aspect of the present disclosure , 
+an aperture stop . 
+a mobile terminal includes the image capturing device 
+The first lens element has an object - side surface being 
+according to the foregoing aspect . 
+convex in a paraxial region thereof and an image - side 
+surface being concave in a paraxial region thereof . There 
+BRIEF DESCRIPTION OF THE DRAWINGS 
+10 fore , it is favorable for correcting the astigmatism of the 
+The disclosure can be more fully understood by reading 
+imaging optical system . 
+the following detailed description of the embodiment , with 
+The second lens element with positive refractive power 
+reference made to the accompanying drawings as follows : 
+has an image - side surface being convex in a paraxial region 
+FIG . 1 is a schematic view of an image capturing device 
+thereof . Therefore , it is favorable for balancing the distri 
+according to the 1st embodiment of the present disclosure ; 15 bution of the focal length so as to enlarge the field of view 
+FIG . 2 shows spherical aberration curves , astigmatic field 
+of the imaging optical system . 
+curves and a distortion curve of the image capturing device 
+The third lens element with negative refractive power has 
+according to the 1st embodiment ; 
+an image - side surface being concave in a paraxial region 
+FIG . 3 is a schematic view of an image capturing device 
+thereof . Therefore , it is favorable for correcting the aberra 
+according to the 2nd embodiment of the present disclosure ; 20 tion of the imaging optical system . Furthermore , the image 
+FIG . 4 shows spherical aberration curves , astigmatic field 
+side surface of the third lens element can have at least one 
+curves and a distortion curve of the image capturing device 
+convex shape in an off - axial region thereon . Therefore , it is 
+according to the 2nd embodiment ; 
+favorable for effectively reducing the incident angle of 
+FIG . 5 is a schematic view of an image capturing device 
+off - axis onto an image sensor so as to increase the respond 
+according to the 3rd embodiment of the present disclosure ; 25 ing efficiency of the image sensor . 
+FIG . 6 shows spherical aberration curves , astigmatic field 
+The fourth lens element with positive refractive power has 
+curves and a distortion curve of the image capturing device 
+an image - side surface being convex in a paraxial region 
+according to the 3rd embodiment ; 
+FIG . 7 is a schematic view of an image capturing device 
+thereof . Therefore , it is favorable for reducing the photo 
+sensitivity of the imaging optical system and effectively 
+according to the 4th embodiment of the present disclosure ; 
+FIG . 8 shows spherical aberration curves , astigmatic fields 
+field 30 correcting the astigmatism . 
+The fifth lens element with negative refractive power can 
+curves and a distortion curve of the image capturing device 
+according to the 4th embodiment 
+; 
+have an object - side surface being convex in a paraxial 
+FIG . 9 is a schematic view of an image capturing device 
+region thereof , and has an image - side surface being concave 
+according to the 5th embodiment of the present disclosure ; 
+in a paraxial region thereof , wherein the image - side surface 
+FIG . 10 shows spherical aberration curves , astigmatic 35 of the fifth lens element has at least one convex shape in an 
+field curves and a distortion curve of the image capturing 
+off - axial region thereof . Therefore , it is favorable for the 
+device according to the 5th embodiment ; 
+principal point of the imaging optical system being posi 
+FIG . 11 is a schematic view of an image capturing device 
+tioned away from the image side and reducing a back focal 
+according to the 6th embodiment of the present disclosure ; 
+length of the imaging optical system so as to maintain the 
+FIG . 12 shows spherical aberration curves , astigmatic 40 compact size and correct the aberration of the off - axis 
+field curves and a distortion curve of the image capturing 
+effectively . 
+device according to the 6th embodiment ; 
+When a focal length of the first lens element is fi , and a 
+FIG . 13 is a schematic view of an image capturing device 
+focal length of the second lens element is f2 , the following 
+according to the 7th embodiment of the present disclosure ; 
+condition is satisfied : 1f2 / f1 < 0 . 70 . Therefore , it is favorable 
+FIG . 14 shows spherical aberration curves , astigmatic 45 for balancing the distribution of the focal length so as to 
+field curves and a distortion curve of the image capturing 
+enlarge the field of view of the imaging optical system . 
+device according to the 7th embodiment ; 
+Preferably , the following condition is satisfied : | f2 / f1 | < 0 . 50 . 
+FIG . 15 is a schematic view of an image capturing device 
+When an axial distance between the first lens element and 
+according to the 8th embodiment of the present disclosure ; 
+the second lens element is T12 , an axial distance between the 
+FIG . 16 shows spherical aberration curves , astigmatic 
+field curves and a distortion curve of the image capturing 50 
+50 second lens element and the third lens element is T23 , an 
+device according to the 8th embodiment ; 
+axial distance between the third lens element and the fourth 
+FIG . 17 is a schematic view of an image capturing device 
+lens element is 134 , and an axial distance between the fourth 
+according to the 9th embodiment of the present disclosure ; 
+lens element and the fifth lens element is T45 , the following 
+FIG . 18 shows spherical aberration curves , astigmatic 
+condition is satisfied : 0 . 60 < T12 / ( T23 + T34 + T45 ) . There 
+field curves and a distortion curve of the image capturing 55 fore , it is favorable for a compact space arrangement by 
+device according to the 9th embodiment ; 
+properly adjusting the axial distances between lens elements 
+FIG . 19 shows a mobile terminal according to the 10th 
+so as to reduce a total track length of the imaging optical 
+embodiment of the present disclosure ; 
+system characterized by large field of view and maintain the 
+FIG . 20 shows a mobile terminal according to the 11th 
+compact size thereof . Moreover , it is favorable for structure 
+embodiment of the present disclosure ; and 
+60 design for abutting and joining lens elements together by the 
+FIG . 21 shows a mobile terminal according to the 12th 
+compact space arrangement . As a result , it is favorable for 
+embodiment of the present disclosure . 
+reducing the imaging problems resulted from the tilt and 
+decenter . Preferably , the following condition is satisfied : 
+DETAILED DESCRIPTION 
+1 . 8 < T12 / ( T23 + T34 + T45 ) . More preferably , the following 
+65 condition is satisfied : 1 . 8 < T12 / ( T23 + T34 + T45 ) < 6 . 0 . 
+An imaging optical system includes , in order from an 
+When a curvature radius of an object - side surface of the 
+object side to an image side , a first lens element , a second 
+second lens element is R3 , and a curvature radius of the 
+
+US 10 , 222 , 585 B2 
+image - side surface of the second lens element is R4 , the 
+According to the imaging optical system of the present 
+following condition is satisfied : - 0 . 1 < ( R3 + R4 ) / ( R3 - R4 ) . 
+disclosure , each of an object - side surface and an image - side 
+Therefore , it is favorable for correcting the aberration of the 
+surface has a paraxial region and an off - axis region . The 
+imaging optical system by properly adjusting the surface 
+paraxial region refers to the region of the surface where light 
+shape of the second lens element . Preferably , the following 5 rays travel close to the optical axis , and the off - axis region 
+condition is satisfied : 0 . 40 < ( R3 + R4 ) / ( R3 - R4 ) . More pref 
+refers to the region of the surface away from the paraxial 
+erably , the following condition is satisfied : 0 . 60 < ( R3 + R4 ) / 
+region . Particularly , when the lens element has a convex 
+( R3 - R4 ) < 2 . 0 . 
+surface , it indicates that the surface is convex in the paraxial 
+When a maximal field of view of the imaging optical 
+region thereof ; when the lens element has a concave surface , 
+system is FOV , the following condition is satisfied : 80 " 
+it indicates that the surface is concave in the paraxial region 
+degrees < FOV < 110 degrees . Therefore , it is favorable for 
+thereof . 
+enlarging the field of view so as to obtain a larger image 
+According to the imaging optical system of the present 
+scene . 
+disclosure , an aperture stop can be configured as a front stop 
+When a focal length of the fourth lens element is f4 , and 15 or a middle stop . A front stop disposed between an imaged 
+a focal length of the fifth lens element is f5 , the following 
+object and the first lens element can provide a longer 
+condition is satisfied : - 0 . 65 < f4 / f5 < - 0 . 20 . Therefore , it is 
+distance between an exit pupil of the imaging optical system 
+favorable for reducing the back focal length of the imaging 
+and the image plane and thereby improves the image 
+optical system so as to maintain the compact size thereof . 
+sensing efficiency of an image sensor . A middle stop dis 
+When a sum of the central thicknesses of the first lens 20 posed between the first lens element and the image plane is 
+element , the second lens element , the third lens element , the 
+favorable for enlarging the field of view of the imaging 
+fourth lens element and the fifth lens element is ECT , and an 
+optical system and thereby provides a wider field of view for 
+axial distance between the object - side surface of the first 
+the same . 
+lens element and the image - side surface of the fifth lens 
+According to the imaging optical system of the present 
+element is Td , the following condition is satisfied : 25 disclosure , the imaging optical system can include at least 
+0 . 75 < ECT / Td < 0 . 90 . Therefore , it is favorable for the mold - 
+one stop , such as an aperture stop , a glare stop or a field stop . 
+ability and homogeneity of lens elements , so that the com - 
+The glare stop or the field stop is for eliminating the stray 
+pact size of the imaging optical system can be maintained . 
+light and thereby improving the image resolution thereof . 
+When an Abbe number of the first lens element is V1 
+, and 
+According to the imaging optical system of the present 
+an Abbe number of the second lens element is V2 , the 30 disclosure , the imaging optical system can be optionally 
+following condition is satisfied : 0 . 20 < V1 / V2 < 0 . 50 . There 
+applied to moving focus optical systems . Furthermore , the 
+fore , it is favorable for correcting the chromatic aberration 
+imaging optical system 
+is featured with good correction 
+of the imaging optical system so as to improve the image 
+ability and high image quality , and can be applied to 3D 
+quality . 
+( three - dimensional ) image capturing applications , in prod 
+When a focal length of the imaging optical system is f , 35 ucts such as digital cameras , mobile devices , digital tablets , 
+and a curvature radius of the image - side surface of the fifth 
+smart TVs 
+, network monitoring devices , motion sensing 
+lens element is R10 , the following condition is satisfied : 
+input devices , driving recorders , rear view camera systems , 
+0 . 20 < R10 / f < 0 . 50 . Therefore , it is favorable for the principal 
+wearable devices and other electronic imaging products . 
+point of the imaging optical system being positioned away 
+According to the present disclosure , an image capturing 
+from the image side so as to reduce the back focal length and 40 device is provided . The image capturing device includes the 
+maintain the compact size thereof . 
+aforementioned imaging optical system according to the 
+When the focal length of the second lens element is f2 , 
+present disclosure and an image sensor , wherein the image 
+and the focal length of the fourth lens element is f4 , the 
+sensor is located on or near an image plane of the afore 
+following condition is satisfied : 1 . 25 < f2 / f4 < 3 . 0 . Therefore , 
+mentioned imaging optical system . In the imaging optical 
+it is favorable for reducing the photosensitivity of the 45 system of the image capturing device , it is favorable for 
+imaging optical system . 
+keeping a compact space arrangement by properly adjusting 
+When an axial distance between the object - side surface of 
+the axial distances between lens elements so as to reduce the 
+the first lens element and an image plane is TTL , and a 
+total track length of the imaging optical system character 
+maximum image height of the imaging optical system 
+is 
+ized by large field of view and maintain the compact size 
+ImgH , the following condition is satisfied : TTL / ImgH < 3 . 0 . 50 thereof . Moreover , it is favorable for abutting and joining 
+Therefore , it is favorable for reducing the total track length 
+lens elements together due to the compact space arrange 
+of the imaging optical system so as to maintain the compact 
+m 
+ent for reducing worse imaging problems resulted from the 
+size thereof . 
+tilt and decenter . Preferably , the image capturing device can 
+According to the imaging optical system of the present 
+further include a barrel member , a holder member or a 
+disclosure , the lens elements thereof can be made of plastic 55 combination thereof . 
+or glass material . When the lens elements are made of plastic 
+According to the present disclosure , a mobile terminal is 
+material , the manufacturing cost can be effectively reduced . 
+provided , wherein the mobile terminal includes the afore 
+When the lens elements are made of glass material , the 
+mentioned image capturing device . Therefore , it is favorable 
+distribution of the refractive power of the imaging optical 
+for keeping a compact size , abutting and joining lens ele 
+system may be more flexible to design . Furthermore , sur - 60 ments together so as to avoid imaging problems resulted 
+faces of each lens element can be arranged to be aspheric , 
+from the tilt and decenter . Preferably , the mobile terminal 
+since the aspheric surface of the lens element is easy to form 
+can further include but not limited to a control unit , a 
+a shape other than spherical surface so as to have more 
+display , a storage unit , a random access memory unit ( RAM ) 
+controllable variables for eliminating the aberration thereof , 
+or a combination thereof . 
+and to further decrease the required number of the lens 65 
+According to the above description of the present disclo 
+elements . Therefore , the total track length of the imaging 
+sure , the following 1st - 12th specific embodiments are pro 
+optical system can also be reduced . 
+vided for further explanation . 
+
+US 10 , 222 , 585 B2 
+5 axis ; 
+10 
+1st Embodiment 
+where , 
+X is the relative distance between a point on the aspheric 
+FIG . 1 is a schematic view of an image capturing device 
+surface spaced at a distance Y from the optical axis and the 
+according to the 1st embodiment of the present disclosure . 
+tangential plane at the aspheric surface vertex on the optical 
+FIG . 2 shows , in order from left to right , spherical aberration 5 
+curves , astigmatic field curves and a distortion curve of the 
+Y is the vertical distance from the point on the aspheric 
+image capturing device according to the 1st embodiment . 
+In FIG . 1 , the image capturing device includes the imag 
+surface to the optical axis ; 
+ing optical system ( its reference numeral is omitted ) of the 
+R is the curvature radius ; 
+present disclosure and an image sensor 190 . The imaging 
+k is the conic coefficient ; and 
+optical system includes , in order from an object side to an 
+Ai is the i - th aspheric coefficient . 
+image side , a first lens element 110 , an aperture stop 100 , a 
+In the imaging optical system of the image capturing 
+second lens element 120 , a third lens element 130 , a fourth 
+device according to the 1st embodiment , when a focal length 
+lens element 140 , a fifth lens element 150 , an IR - cut filter 
+of the imaging optical system 
+is 
+f , an f - number of the 
+160 and an image plane 180 . The image sensor 190 is 
+5 imaging optical system is Fno , and half of a maximal field 
+located on or near the image plane 180 of the imaging 15 of view of the imaging optical system is HFOV , these 
+optical system . The imaging optical system has a total of five 
+lens elements ( 110 - 150 ) with refractive power . 
+parameters have the following values : f = 1 . 29 mm ; 
+The first lens element 110 with positive refractive power 
+Fno = 1 . 85 ; and HFOV = 42 . 0 degrees . 
+has an object - side surface 111 being convex in a paraxial 
+In the imaging optical system of the image capturing 
+region thereof and an image - side surface 112 being concave 20 device according to the 1st embodiment , when the maximal 
+in a paraxial region thereof . The first lens element 110 is 
+field of view of the imaging optical system is FOV , the 
+made of plastic material and has the object - side surface 111 
+following condition is satisfied : FOV = 84 . 0 degrees . 
+and the image - side surface 112 being both aspheric . 
+In the imaging optical system of the image capturing 
+The second lens element 120 with positive refractive 
+device according to the 1st embodiment , when an Abbe 
+power has an object - side surface 121 being concave in a 25 number of the first lens element 110 is V1 
+, and an Abbe 
+paraxial region thereof and an image - side surface 122 being 
+number of the second lens element 120 is V2 , the following 
+convex in a paraxial region thereof . The second lens element 
+condition is satisfied : V1 / V2 = 0 . 39 . 
+120 is made of plastic material and has the object - side 
+In the imaging optical system of the image capturing 
+surface 121 and the image - side surface 122 being both 
+device according to the 1st embodiment , when an axial 
+aspheric . 
+The third lens element 130 with negative refractive power 30 distance between the first lens element 110 and the second 
+lens element 120 is T12 , an axial distance between the 
+has an object - side surface 131 being concave in a paraxial 
+region thereof and an image - side surface 132 being concave 
+second lens element 120 and the third lens element 130 is 
+in a paraxial region thereof . The third lens element 130 is 
+T23 , an axial distance between the third lens element 130 
+made of plastic material and has the object - side surface 131 
+and the fourth lens element 140 is T34 , and an axial distance 
+and the image - side surface 132 being both aspheric . Fur - 35 between the fourth lens element 140 and the fifth lens 
+thermore , the image - side surface 132 of the third lens 
+element 150 is T45 , the following condition is satisfied : 
+element 130 has at least one convex shape in an off - axial 
+T12 / ( T23 + T34 + T45 ) = 2 . 90 . 
+region thereon . 
+In the imaging optical system of the image capturing 
+The fourth lens element 140 with positive refractive 
+device according to the 1st embodiment , when a sum of the 
+power has an object - side surface 141 being concave in a 40 central thicknesses of the first lens element 110 , the second 
+paraxial region thereof and an image - side surface 142 being 
+lens element 120 , the third lens element 130 , the fourth lens 
+convex in a paraxial region thereof . The fourth lens element 
+element 140 and the fifth lens element 150 is ECT 
+, and an 
+140 is made of plastic material and has the object - side 
+axial distance between the object - side surface 111 of the first 
+surface 141 and the image - side surface 142 being both 
+lens element 110 and the image - side surface 152 of the fifth 
+aspheric 
+45 lens element 150 is Td , the following condition is satisfied : 
+The fifth lens element 150 with negative refractive power 
+ECT / TD = 0 . 82 . 
+has an object - side surface 151 being convex in a paraxial 
+In the imaging optical system of the image capturing 
+region thereof and an image - side surface 152 being concave 
+device according to the 1st embodiment , when an axial 
+in a paraxial region thereof . The fifth lens element 150 is 
+distance between the object - side surface 111 of the first lens 
+made of plastic material and has the object - side surface 151 50 element 110 and the image plane 180 is TTL , and a maxi 
+and the image - side surface 152 being both aspheric . Fur - 
+mum image height of the imaging optical system ( half of a 
+thermore , the image - side surface 152 of the fifth lens ele - 
+diagonal length of an effective photosensitive area of the 
+ment 150 has at least one convex shape in an off - axial region 
+image sensor 190 ) is ImgH , the following condition is 
+thereon . 
+satisfied : TTL / ImgH = 2 . 59 . 
+The IR - cut filter 160 is made of glass material and located 55 
+In the imaging optical system of the image capturing 
+between the fifth lens element 150 and the image plane 180 , 
+device according to the 1st embodiment , when a curvature 
+and will not affect the focal length of the imaging optical 
+radius of the object - side surface 121 of the second lens 
+system . 
+element 120 is R3 , and a curvature radius of the image - side 
+The equation of the aspheric surface profiles of the 
+surface 122 of the second lens element 120 is R4 
+, the 
+aforementioned lens elements of the 1st embodiment is 60 following condition is satisfied : ( R3 + R4 ) / ( R3 - R4 
+) = 1 . 05 . 
+expressed as follows : 
+In the imaging optical system of the image capturing 
+device according to the 1st embodiment , when the focal 
+length of the imaging optical system is f , and a curvature 
+X ( Y ) = ( Y2 / R ) / ( 1 + sqrt ( 1 – ( 1 + k ) ( Y / R ) 2 ) ) + 
+( AI ) X ( Yi ) , 
+radius of the image - side surface 152 of the fifth lens element 
+65 150 is R10 , the following condition is satisfied : R10 / f = 0 . 27 . 
+In the imaging optical system of the image capturing 
+device according to the 1st embodiment , when a focal length 
+
+US 10 , 222 , 585 B2 
+10 
+of the first lens element 110 is f1 , and a focal length of the 
+bers 0 - 14 represent the surfaces sequentially arranged from 
+second lens element 120 is f2 , the following condition is 
+the object - side to the image - side along the optical axis . In 
+satisfied : \ f2 / f41 = 0 . 15 . 
+Table 2 , k represents the conic coefficient of the equation of 
+In the imaging optical system of the image capturing 
+the aspheric surface profiles . A4 - A16 represent the aspheric 
+device according to the 1st embodiment , when the focal 5 coefficients ranging from the 4th order to the 16th order . The 
+length of the second lens element 120 is f2 , and a focal 
+tables presented below for each embodiment are the corre 
+length of the fourth lens element 140 is f4 , the following 
+sponding schematic parameter and aberration curves , and 
+condition is satisfied : f2 / f4 = 1 . 73 . 
+the definitions of the tables are the same as Table 1 and Table 
+In the imaging optical system of the image capturing 
+2 of the 1st embodiment . Therefore , an explanation in this 
+device according to the 1st embodiment , when the focal 10 regard will not be provided again . 
+length of the fourth lens element 140 is f4 , and a focal length 
+of the fifth lens element 150 is f5 , the following condition is 
+2nd Embodiment 
+satisfied : f4 / f5 = - 0 . 53 . 
+The detailed optical data of the 1st embodiment are shown 
+FIG . 3 is a schematic view of an image capturing device 
+in Table 1 and the aspheric surface data are shown in Table 15 according to the 2nd embodiment of the present disclosure . 
+2 below . 
+FIG . 4 shows , in order from left to right , spherical aberration 
+TABLE 1 
+1st Embodiment 
+f = 1 . 29 mm , Fno = 1 . 85 , HFOV = 42 . 0 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plastic 
+1 . 650 
+21 . 5 
+15 . 08 
+Ape . Stop 
+Lens 2 
+Plastic 
+1 . 544 
+55 . 9 
+2 . 37 
+Ohnminbao 
+Lens 3 
+Plastic 
+Infinity 
+0 . 456 
+0 . 284 
+0 . 023 
+0 . 422 
+0 . 030 
+0 . 230 
+0 . 046 
+0 . 558 
+0 . 030 
+0 . 280 
+0 . 375 
+0 . 240 
+0 . 218 
+1 . 650 
+21 . 5 
+- 2 . 76 
+Plano 
+8 . 543 
+ASP 
+64 . 803 
+ASP 
+Plano 
+- 49 . 467 
+ASP 
+- 1 . 260 
+ASP 
+- 3 . 462 
+ASP 
+3 . 823 
+ASP 
+- 2 . 781 ASP 
+- 0 . 436 
+ASP 
+0 . 847 
+ASP 
+0 . 355 
+ASP 
+Plano 
+Plano 
+Plano 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+0 . 88 
+Lens 5 
+Plastic 
+1 . 535 
+55 . 7 
+- 1 . 42 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+- 
+13 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 2 
+Aspheric Coefficients 
+Surface # 
+5 
+6 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 5 . 8653E + 01 
+2 . 8101E - 01 
+- 8 . 0525E - 02 
+- 1 . 1850E - 01 
+6 . 2503E - 01 
+- 7 . 5196E - 01 
+3 . 7407E - 01 
+- 1 . 5180E - 02 
+- 8 . 5000E + 01 
+5 . 5982E - 01 
+2 . 0965E + 00 
+- 3 . 1239E + 01 
+1 . 9255E + 02 
+- 6 . 1294E + 02 
+1 . 0001E + 03 
+- 6 . 6089E + 02 
+7 . 7712E + 00 
+- 2 . 4187E - 01 
+6 . 8993E + 00 
+- 3 . 3457E + 01 
+- 3 . 5770E + 03 
+7 . 0894E + 04 
+- 5 . 1847E + 05 
+1 . 3086E + 06 
+- 3 . 7856E - 01 
+- 3 . 1985E + 00 
+1 . 2334E + 01 
+- 6 . 5010E + 01 
+7 . 2133E + 02 
+- 6 . 8000E + 03 
+2 . 8677E + 04 
+- 4 . 4482E + 04 
+4 . 5014E + 01 
+- 4 . 2265E + 00 
+1 . 1830E + 01 
+- 3 . 2274E + 01 
+2 . 1256E + 02 
+- 2 . 3111E + 03 
+1 . 1089E + 04 
+- 1 . 6148E + 04 
+Surface # 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 9 . 0000E + 01 
+- 4 . 4750E - 01 
+- 2 . 9275E + 00 
+5 . 5575E + 00 
+- 1 . 1157E + 00 
+9 . 8157E - 02 
+8 . 7363E - 02 
+- 2 . 0845E + 00 
+1 . 2713E + 01 
+1 . 6254E + 00 
+- 8 . 1112E + 00 
+1 . 0036E + 01 
+5 . 0063E + 01 
+- 1 . 8604E + 02 
+2 . 4814E + 02 
+- 1 . 2798E + 02 
+- 4 . 0772E + 00 
+- 2 . 3487E + 00 
+1 . 1681 E + 01 
+- 4 . 2536E + 01 
+9 . 5090E + 01 
+- 9 . 8130E + 01 
+3 . 5965E + 01 
+- 1 . 1102E + 00 
+- 8 . 1252E + 00 
+- 5 . 6578E - 01 
+7 . 0502E - 01 
+- 2 . 3178E + 00 
+6 . 3110E + 00 
+- 9 . 0817E + 00 
+6 . 7125E + 00 
+- 1 . 9986E + 00 
+- 3 . 6318E + 00 
+- 6 . 2529E - 01 
+1 . 1961E + 00 
+- 2 . 3185E + 00 
+3 . 2900E + 00 
+- 2 . 8967E + 00 
+1 . 3805E + 00 
+- 2 . 7084E - 01 
+65 
+In Table 1 , the curvature radius , the thickness and the 
+focal length are shown in millimeters ( mm ) . Surface num - 
+curves , astigmatic field curves and a distortion curve of the 
+image capturing device according to the 2nd embodiment . 
+
+US 10 , 222 , 585 B2 
+In FIG . 3 , the image capturing device includes the imag 
+and the image - side surface 232 being both aspheric . Fur 
+ing optical system ( its reference numeral is omitted ) of the 
+thermore , the image - side surface 232 of the third lens 
+present disclosure and an image sensor 290 . The imaging 
+element 230 has at least one convex shape in an off - axial 
+optical system includes , in order from an object side to an 
+region thereon . 
+image side , a first lens element 210 , an aperture stop 200 , a 
+5 
+The fourth lens element 240 with positive refractive 
+second lens element 220 , a third lens element 230 , a fourth 
+power has an object - side surface 241 being concave in a 
+lens element 240 , a fifth lens element 250 , an IR - cut filter 
+260 and an image plane 280 . The image sensor 290 is 
+paraxial region thereof and an image - side surface 242 being 
+located on or near the image plane 280 of the imaging 
+convex in a paraxial region thereof . The fourth lens element 
+240 is made of plastic material and has the object - side 
+optical system . The imaging optical system has a total of five 10 surface 241 and the image - side surface 242 being both 
+lens elements ( 210 - 250 ) with refractive power . 
+The first lens element 210 with positive refractive power 
+aspheric . 
+has an object - side surface 211 being convex in a paraxial 
+The fifth lens element 250 with negative refractive power 
+region thereof and an image - side surface 212 being concave 
+has an object - side surface 251 being convex in a paraxial 
+in a paraxial region thereof . The first lens element 210 is 15 region thereof and an image - side surface 252 being concave 
+made of plastic material and has the object - side surface 211 
+in a paraxial region thereof . The fifth lens element 250 is 
+and the image - side surface 212 being both aspheric . 
+made of plastic material and has the object - side surface 251 
+The second lens element 220 with positive refractive 
+and the image - side surface 252 being both aspheric . Fur 
+power has an object - side surface 221 being convex in a 
+thermore , the image - side surface 252 of the fifth lens ele 
+paraxial region thereof and an image - side surface 222 being 20 ment 250 has at least one convex shape in an off - axial region 
+convex in a paraxial region thereof . The second lens element 
+thereon . 
+220 is made of plastic material and has the object - side 
+surface 221 and the image - side surface 222 being both 
+The IR - cut filter 260 is made of glass material and located 
+aspheric . 
+between the fifth lens element 250 and the image plane 280 , 
+The third lens element 230 with negative refractive power 25 and 
+has an object - side surface 231 being concave in a paraxial 
+system . 
+region thereof and an image - side surface 232 being concave 
+The detailed optical data of the 2nd embodiment are 
+in a paraxial region thereof . The third lens element 230 is 
+shown in Table 3 and the aspheric surface data are shown in 
+made of plastic material and has the object - side surface 231 
+Table 4 below . 
+TABLE 3 
+2nd Embodiment 
+f = 1 . 29 mm , Fno = 1 . 97 , HFOV = 42 . 1 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plastic 
+1 . 544 
+55 . 9 
+20 . 19 
+Ape . Stop 
+Lens 2 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 82 
+OHNMONOQO 
+Lens 3 
+Plastic 
+1 . 639 
+23 . 5 
+- 1 . 73 
+Plano 
+8 . 909 
+ASP 
+46 . 419 
+ASP 
+Plano 
+12 . 561 
+ASP 
+- 1 . 065 
+ASP 
+- 3 . 955 
+ASP 
+1 . 557 
+ASP 
+- 4 . 290 
+ASP 
+- 0 . 425 
+ASP 
+0 . 877 
+ASP 
+0 . 357 
+ASP 
+Plano 
+Plano 
+Plano 
+Infinity 
+0 . 377 
+0 . 338 
+0 . 008 
+0 . 378 
+0 . 066 
+0 . 150 
+0 . 047 
+0 . 575 
+0 . 030 
+0 . 280 
+0 . 375 
+0 . 300 
+0 . 162 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+0 . 82 
+Lens 5 
+Plastic 
+1 . 535 
+55 . 7 
+- 1 . 39 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 64 . 2 
+- 
+13 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 4 
+Aspheric Coefficients 
+Surface # 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+6 . 1554E + 01 
+3 . 3339E - 01 
+- 1 . 0947E - 01 
+- 9 . 1547E - 02 
+6 . 6984E - 01 
+- 7 . 1071E - 01 
+3 . 8784E - 01 
+- 4 . 0866E - 02 
+7 . 2362E - 01 
+1 . 0321E - 02 
+- 8 . 3536E + 00 
+5 . 5731E + 01 
+- 1 . 5856E + 02 
+2 . 2502E + 02 
+- 1 . 3609E + 02 
+7 . 7712E + 00 
+- 6 . 5889E - 01 
+2 . 0026E + 01 
+- 5 . 9105E + 02 
+7 . 9877E + 03 
+- 5 . 5871E + 04 
+1 . 6602E + 05 
+- 1 . 0036E + 05 
+- 2 . 7320E + 00 
+- 2 . 9914E + 00 
+2 . 8465E + 01 
+- 4 . 3556E + 02 
+4 . 4840E + 03 
+- 2 . 7864E + 04 
+9 . 3271E + 04 
+- 1 . 2947E + 05 
+4 . 5014E + 01 
+- 5 . 8772E + 00 
+4 . 4935E + 01 
+- 4 . 7183E + 02 
+3 . 8366E + 03 
+- 1 . 8843E + 04 
+5 . 1491E + 04 
+- 5 . 9571E + 04 
+
+US 10 , 222 , 585 B2 
+13 
+TABLE 4 - continued 
+14 
+Aspheric Coefficients 
+Surface # 
+8 
+9 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 7 . 4563E + 01 
+- 4 . 6319E - 01 
+- 2 . 2086E + 00 
+5 . 1258E + 00 
+- 2 . 4781E + 00 
+1 . 0313E - 01 
+8 . 7363E - 02 
+- 2 . 0845E + 00 
+1 . 3947E + 01 
+1 . 7464E + 00 
+- 8 . 5015E + 00 
+9 . 6284E + 00 
+4 . 9798E + 01 
+- 1 . 8619E + 02 
+2 . 4901E + 02 
+- 1 . 2798E + 02 
+- 4 . 0076E + 00 
+- 2 . 3657E + 00 
+1 . 1635E + 01 
+- 4 . 2412E + 01 
+9 . 5400E + 01 
+- 9 . 7813E + 01 
+3 . 5946E + 01 
+- 2 . 1978E + 00 
+- 7 . 7352E + 00 
+- 5 . 9616E - 01 
+6 . 8964E - 01 
+- 2 . 3180E + 00 
+6 . 3188E + 00 
+- 9 . 0720E + 00 
+6 . 7183E + 00 
+- 1 . 9990E + 00 
+- 3 . 7238E + 00 
+- 6 . 4353E - 01 
+1 
+. 1964E + 00 
+- 2 . 3234E + 00 
+3 . 2857E + 00 
+- 2 . 8982E + 00 
+1 . 3816E + 00 
+- 2 . 6867E - 01 
+15 
+0 . 28 
+35 
+In the 2nd embodiment , the equation of the aspheric 
+in a paraxial region thereof . The first lens element 310 is 
+surface profiles of the aforementioned lens elements is the 
+made of plastic material and has the object - side surface 311 
+same as the equation of the 1st embodiment . Also , the 
+and the image - side surface 312 being both aspheric . 
+definitions of these parameters shown in the following table 
+The second lens element 320 with positive refractive 
+are the same as those stated in the 1st embodiment with 20 power has an object - side surface 321 being concave in a 
+corresponding values for the 2nd embodiment 
+, so an expla - 
+paraxial region thereof and an image - side surface 322 being 
+nation in this regard will not be provided again . 
+convex in a paraxial region thereof . The second lens element 
+Moreover , these parameters can be calculated from Table 
+320 is made of plastic material and has the object - side 
+3 and Table 4 as the following values and satisfy the 
+surface 321 and the image - side surface 322 being both 
+following conditions : 
+25 aspheric . 
+The third lens element 330 with negative refractive power 
+has an object - side surface 331 being concave in a paraxial 
+2nd Embodiment 
+region thereof and an image - side surface 332 being concave 
+f [ mm ] 
+1 . 29 TTL / ImgH 
+2 . 49 
+in 
+a paraxial region thereof . The third lens element 330 is 
+Fno 
+1 . 97 ( R3 + R4 ) / ( R3 - R4 ) 
+0 . 84 Su made of plastic material and has the object - side surface 331 
+HFOV ( deg . ) 
+42 . 1 
+R10 / f 
+and the image - side surface 332 being both aspheric . Fur 
+FOV ( deg . ) 
+84 . 2 
+| f2 / f1 ] 
+0 . 09 
+V1 / 2 
+thermore , the image - side surface 332 of the third lens 
+1 . 00 
+f2 / f4 
+2 . 22 
+T12 / ( T23 + T34 + T45 ) 
+2 . 42 f4 / f5 
+- 0 . 59 
+element 330 has at least one convex shape in an off - axial 
+ECT / Td 
+0 . 78 
+region thereon . 
+The fourth lens element 340 with positive refractive 
+power has an object - side surface 341 being concave in a 
+3rd Embodiment 
+paraxial region thereof and an image - side surface 342 being 
+convex in a paraxial region thereof . The fourth lens element 
+FIG . 5 is a schematic view of an image capturing device an 340 is made of plastic material and has the object - side 
+according to the 3rd embodiment of the present disclosure . 
+surface 341 and the image - side surface 342 being both 
+FIG . 6 shows 
+, in order from left to right , spherical aberration 
+aspheric . 
+curves , astigmatic field curves and a distortion curve of the 
+The fifth lens element 350 with negative refractive power 
+image capturing device according to the 3rd embodiment . 
+has an object - side surface 351 being convex in a paraxial 
+In FIG . 5 , the image capturing device includes the imag 
+region thereof and an image - side surface 352 being concave 
+ing optical system ( its reference numeral is omitted ) of the 
+in a paraxial region thereof . The fifth lens element 350 is 
+present disclosure and an image sensor 390 . The imaging 
+made of plastic material and has the object - side surface 351 
+optical system includes , in order from an object side to an 
+and the image - side surface 352 being both aspheric . Fur 
+image side , a first lens element 310 , an aperture stop 300 , a 
+thermore , the image - side surface 352 of the fifth lens ele 
+second lens element 320 , a third lens element 330 , a fourth 
+ment 350 has at least one convex shape in an off - axial region 
+lens element 340 , a fifth lens element 350 , an IR - cut filter 30 thereon 
+360 and an image plane 380 . The image sensor 390 is 
+The IR - cut filter 360 is made of glass material and located 
+located on or near the image plane 380 of the imaging 
+between the fifth lens element 350 and the image plane 380 , 
+optical system . The imaging optical system has a total of five 
+system has a total of five 
+and will not affect the focal length of the imaging optical 
+lens elements ( 310 - 350 ) with refractive power . 
+system . 
+The first lens element 310 with positive refractive power 55 
+The detailed optical data of the 3rd embodiment are 
+has an object - side surface 311 being convex in a paraxial 
+shown in Table 5 and the aspheric surface data are shown in 
+region thereof and an image - side surface 312 being concave 
+Table 6 below . 
+TABLE 5 
+3rd Embodiment 
+f = 1 . 29 mm , Fno = 1 . 63 , HFOV = 42 . 2 deg . 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Focal 
+Length 
+O 
+Infinity 
+Object 
+Lens 1 
+Plano 
+6 . 267 
+ASP 
+0 . 476 
+Plastic 1 . 639 
+23 . 5 
+43 . 25 
+
+US 10 , 222 , 585 B2 
+15 
+16 
+TABLE 5 - continued 
+3rd Embodiment 
+f = 1 . 29 mm , Fno = 1 . 63 , HFOV = 42 . 2 deg . 
+Surface # 
+Curvature Radius 
+Focal 
+Length 
+Thickness Material Index Abbe # 
+3 
+Ape . Stop 
+Lens 2 
+Plastic 
+1 . 544 
+2 . 57 
+tinoa 
+Lens 3 
+Plastic 
+1 . 639 
+23 . 5 
+- 3 . 47 
+7 . 865 ASP 
+Plano 
+- 74 . 193 ASP 
+- 1 . 375 ASP 
+- 100 . 000 
+ASP 
+2 . 271 ASP 
+- 3 . 229 ASP 
+- 0 . 503 
+ASP 
+0 . 736 
+ASP 
+0 . 383 ASP 
+Plano 
+Plano 
+Plano 
+0 . 309 
+0 . 011 
+0 . 431 
+0 . 015 
+0 . 230 
+0 . 054 
+0 . 591 
+0 . 030 
+0 . 280 
+0 . 375 
+0 . 300 
+0 . 190 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 02 
+Lens 5 
+Plastic 
+1 . 544 
+- 2 . 03 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 6 
+Aspheric Coefficients 
+Surface # 
+24 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+- 2 . 9497E + 01 
+2 . 7889E - 01 
+- 4 . 5636E - 02 
+- 1 . 2570E - 01 
+6 . 0131E - 01 
+- 7 . 2469E - 01 
+3 . 8853E - 01 
+- 5 . 1090E + 01 
+7 . 0176E - 01 
+- 6 . 8116E - 02 
+1 . 1847E - 01 
+- 1 . 0006E + 01 
+6 . 7986E + 01 
+- 9 . 6252E + 01 
+- 5 . 7050E + 01 
+6 . 5859E - 02 
+1 . 0224E + 00 
+- 4 . 3953E + 01 
+3 . 1146E + 02 
+- 9 . 8573E + 02 
+- 1 . 2389E + 00 
+- 4 . 8622E + 00 
+4 . 6295E + 01 
+- 2 . 9477E + 02 
+9 . 1008E + 02 
+- 1 . 0769E + 03 
+2 
+. 1746E + 01 
+- 5 . 6559E + 00 
+4 . 1843E + 01 
+- 2 . 6417E + 02 
+8 . 2570E + 02 
+- 9 . 1892E + 02 
+Surface # 
+7 
+8 
+9 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+4 . 5498E + 00 
+- 4 . 3452E - 01 
+- 3 . 0920E + 00 
+6 . 7341E + 00 
+- 4 . 8757E + 00 
+8 . 2280E + 00 
+1 . 8842E + 00 
+- 8 . 2392E + 00 
+8 . 9443E + 00 
+4 . 8796E + 01 
+- 1 . 8327E + 02 
+2 . 4925E + 02 
+- 1 . 2763E + 02 
+- 4 . 7513E + 00 
+- 2 . 3406E + 00 
+1 . 1805E + 01 
+- 4 . 2959E + 01 
+9 . 4217E + 01 
+- 9 . 8474E + 01 
+3 . 8351E + 01 
+- 5 . 2763E + 00 
+- 5 . 7672E - 01 
+6 . 7776E - 01 
+- 2 . 3428E + 00 
+6 . 2960E + 00 
+- 9 . 0838E + 00 
+6 . 7223E + 00 
+- 1 . 9771E + 00 
+- 3 . 2262E + 00 
+- 6 . 3131E - 01 
+1 . 1946E + 00 
+- 2 . 3205E + 00 
+3 . 2877E + 00 
+- 2 . 8978E + 00 
+1 . 3808E + 00 
+- 2 . 6959E - 01 
+In the 3rd embodiment , the equation of the aspheric 
+4th Embodiment 
+surface profiles of the aforementioned lens elements is the 
+same as the equation of the 1st embodiment . Also , the 
+FIG . 7 is a schematic view of an image capturing device 
+definitions of these parameters shown in the following table 50 according to the 4th embodiment of the present disclosure . 
+are the same as those stated in the 1st embodiment with 
+FIG . 8 shows , in order from left to right , spherical aberration 
+corresponding values for the 3rd embodiment , so an expla 
+curves , astigmatic field curves and a distortion curve of the 
+nation in this regard will not be provided again . 
+image capturing device according to the 4th embodiment . 
+Moreover , these parameters can be calculated from Table 
+In FIG . 7 , the image capturing device includes the imag 
+5 and Table 6 as the following values and satisfy the 55 ing optical system ( its reference numeral is omitted ) of the 
+following conditions : 
+present disclosure and an image sensor 490 . The imaging 
+optical system includes , in order from an object side to an 
+image side , a first lens element 410 , an aperture stop 400 , a 
+3rd Embodiment 
+second lens element 420 , a third lens element 430 , a fourth 
+60 lens element 440 , a fifth lens element 450 , an IR - cut filter 
+f [ mm ] 
+1 . 29 TTL / ImgH 
+2 . 66 
+Fno 
+1 . 63 ( R3 + R4 ) / ( R3 – R4 ) 
+1 . 04 
+460 , a cover glass 470 and an image plane 480 . The image 
+HFOV ( deg . ) 
+42 . 2 
+R10 / f 
+0 . 30 
+sensor 490 is located on or near the image plane 480 of the 
+FOV ( deg . ) 
+84 . 4 
+f2 / f1 
+0 . 06 
+imaging optical system . The imaging optical system has a 
+V1 / V2 
+0 . 42 
+f2 / f4 
+2 . 52 
+total of five lens elements ( 410 - 450 ) with refractive power . 
+T12 / ( T23 + T34 + T45 ) 
+3 . 23 f4 / f5 
+- 0 . 50 
+ECT 
+/ Td 
+0 . 83 
+65 
+The first lens element 410 with negative refractive power 
+has an object - side surface 411 being convex in a paraxial 
+region thereof and an image - side surface 412 being concave 
+
+17 
+US 10 , 222 , 585 B2 
+18 
+in a paraxial region thereof . The first lens element 410 is 
+paraxial region thereof and an image - side surface 442 being 
+made of plastic material and has the object - side surface 411 
+convex in a paraxial region thereof . The fourth lens element 
+and the image - side surface 412 being both aspheric . 
+440 is made of plastic material and has the object - side 
+The second lens element 420 with positive refractive 
+surface 441 and the image - side surface 442 being both 
+power has an object - side surface 421 being convex in a 
+5 
+aspheric 
+paraxial region thereof and an image - side surface 422 being 
+The fifth lens element 450 with negative refractive power 
+convex in a paraxial region thereof . The second lens element 
+has an object - side surface 451 being convex in a paraxial 
+420 is made of plastic material and has the object - side 
+region thereof and an image - side surface 452 being concave 
+surface 421 and the image - side surface 422 being both 
+in a paraxial region thereof . The fifth lens element 450 is 
+aspheric 
+10 made of plastic material and has the object - side surface 451 
+The third lens element 430 with negative refractive power 
+and the image - side surface 452 being both aspheric . Fur 
+has an object - side surface 431 being concave in a paraxial 
+thermore , the image - side surface 452 of the fifth lens ele 
+region thereof and an image - side surface 432 being concave 
+m 
+ent 450 has at least one convex shape in an off - axial region 
+in a paraxial region thereof . The third lens element 430 is 
+thereon . 
+made of plastic material and has the object - side surface 431 15 
+The IR - cut filter 460 and the cover glass 470 are made of 
+and the image - side surface 432 being both aspheric . Fur 
+glass material and located between the fifth lens element 450 
+thermore , the image - side surface 432 of the third lens 
+and the image plane 480 in sequence , and will not affect the 
+element 430 has at least one convex shape in an off - axial 
+focal length of the imaging optical system . 
+region thereon . 
+The detailed optical data of the 4th embodiment are 
+The fourth lens element 440 with positive refractive 20 shown in Table 7 and the aspheric surface data are shown in 
+power has an object - side surface 441 being concave in a 
+Table 8 below . 
+TABLE 7 
+4th Embodiment 
+f = 1 . 34 mm , Fno = 2 . 05 , HFOV = 48 . 7 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plastic 
+1 . 634 
+23 . 8 
+- 3 . 18 
+Ape . Stop 
+Lens 2 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 52 
+Lens 3 
+Plastic 
+1 . 634 
+23 . 8 
+- 2 . 55 
+Infinity 
+0 . 378 
+0 . 381 
+- 0 . 022 
+0 . 398 
+0 . 071 
+0 . 250 
+0 . 047 
+0 . 474 
+0 . 030 
+0 . 300 
+0 . 350 
+0 . 200 
+0 . 050 
+0 . 400 
+0 . 040 
+Plano 
+1 . 005 
+ASP 
+0 . 573 
+ASP 
+Plano 
+1 . 541 
+ASP 
+- 1 . 623 
+ASP 
+- 5 . 964 
+ASP 
+2 . 258 
+ASP 
+- 3 . 947 
+ASP 
+- 0 . 528 
+ASP 
+0 . 828 
+ASP 
+0 . 499 
+ASP 
+Plano 
+Plano 
+Plano 
+Plano 
+Plano 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 07 
+Lens 5 
+Plastic 
+1 . 535 
+56 . 3 
+- 3 . 44 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+13 
+14 
+Cover glass 
+Glass 
+1 . 517 
+64 . 2 
+15 
+16 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 8 
+Aspheric Coefficients 
+Surface # 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+7 . 3534E - 01 
+1 . 3540E - 01 
+- 1 . 5628E - 01 
+1 . 4904E + 00 
+- 5 . 8527E + 00 
+1 . 0910E + 01 
+- 6 . 6247E + 00 
+1 . 2368E - 02 
+- 8 . 6362E + 00 
+5 . 4854E + 00 
+- 2 . 2658E + 01 
+1 . 0684E + 02 
+- 2 . 1830E + 02 
+5 . 7669E + 02 
+- 5 . 3064E - 06 
+8 . 0049E - 08 
+- 1 . 0226E + 01 
+1 . 5556E - 01 
+- 6 . 4947E + 00 
+4 . 6677E + 01 
+- 3 . 2981E + 02 
+- 5 . 8951E - 06 
+- 5 . 3058E - 06 
+- 3 . 5380E - 07 
+1 . 1221E + 01 
+- 2 . 7135E + 00 
+4 . 8651E + 00 
+- 2 . 5903E - 01 
+- 2 . 8660E + 01 
+- 3 . 6477E - 06 
+- 5 . 0071E - 06 
+- 3 . 5265E - 07 
+2 . 8401E - 01 
+- 4 . 3874E + 00 
+1 . 1214E + 01 
+- 2 . 0543E + 01 
+8 . 6116E + 01 
+- 1 . 7337E + 02 
+- 5 . 0624E - 06 
+- 3 . 6231E - 07 
+Surface # 
+7 
+8 
+9 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+- 3 . 4716E + 01 
+- 1 . 3570E + 00 
+4 . 2290E + 00 
+- 6 . 7035E + 00 
+- 7 . 3157E + 01 
+5 . 2842E - 01 
+- 3 . 0216E + 00 
+1 . 8008E + 01 
+- 1 . 6811E + 00 
+- 1 . 4406E - 01 
+3 . 0819E - 01 
+1 . 8359E + 00 
+- 7 . 8354E - 01 
+- 1 . 5398E + 00 
+2 . 7935E + 00 
+- 3 . 0159E + 00 
+- 3 . 5596E + 00 
+- 9 . 1077E - 01 
+2 . 3658E + 00 
+- 4 . 1661E + 00 
+
+US 10 , 222 , 585 B2 
+19 
+TABLE 8 - continued 
+Aspheric Coefficients 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+1 . 9774E + 00 
+4 . 4428E + 00 
+3 . 3413E - 06 
+1 . 2808E - 05 
+- 5 . 9469E + 01 
+1 . 0583E + 02 
+- 7 . 8205E + 01 
+2 . 1806E + 00 
+- 9 . 2120E - 01 
+5 . 7421E + 00 
+- 1 . 7221E + 00 
+- 1 . 1805E + 01 
+- 7 . 0704E - 01 
+5 . 0966E + 00 
+- 4 . 4663E + 00 
+1 . 2540E + 00 
+4 . 4397E + 00 
+- 2 . 8773E + 00 
+1 . 0651E + 00 
+- 1 . 7586E - 01 
+aspheric . 
+In the 4th embodiment , the equation of the aspheric 10 in a paraxial region thereof . The first lens element 510 is 
+surface profiles of the aforementioned lens elements is the 
+made of plastic material and has the object - side surface 511 
+same as the equation of the 1st embodiment . Also , the 
+and the image - side surface 512 being both aspheric . 
+definitions of these parameters shown in the following table 
+The second lens element 520 with positive refractive 
+are the same as those stated in the 1st embodiment with 
+power has an object - side surface 521 being concave in a 
+corresponding values for the 4th embodiment , so an expla - 15 paraxial region thereof and an image - side surface 522 being 
+nation in this regard will not be provided again . 
+convex in a paraxial region thereof . The second lens element 
+Moreover , these parameters can be calculated from Table 
+520 is made of plastic material and has the object - side 
+7 and Table 8 as the following values and satisfy the 
+surface 521 and the image - side surface 522 being both 
+following conditions : 
+The third lens element 530 with negative refractive power 
+has an object - side surface 531 being concave in a paraxial 
+4th Embodiment 
+region thereof and an image - side surface 532 being concave 
+f [ mm ] 
+1 . 34 TTL / ImgH 
+2 . 04 
+in a paraxial region thereof . The third lens element 530 is 
+Fno 
+2 . 05 ( R3 + R4 ) / ( R3 - R4 
+) 
+- 0 . 03 
+HFOV ( deg . ) 
+48 . 7 
+R10 / f 
+037 25 made of plastic material and has the object - side surface 531 
+FOV ( deg . ) 
+97 . 4 
+f2 / f1 | 
+0 . 48 
+and the image - side surface 532 being both aspheric . Fur 
+V1 
+/ V2 
+0 . 43 f2 / f4 
+1 . 42 
+thermore , the image - side surface 532 of the third lens 
+T12 / ( T23 + T34 + T45 ) 
+2 . 43 f4 / f5 
+- 0 . 31 
+ECT / Td 
+0 . 78 
+element 530 has at least one convex shape in an off - axial 
+region thereon . 
+30 
+The fourth lens element 540 with positive refractive 
+5th Embodiment 
+power has an object - side surface 541 being concave in a 
+paraxial region thereof and an image - side surface 542 being 
+FIG . 9 is a schematic view of an image capturing device 
+convex in a paraxial region thereof . The fourth lens element 
+according to the 5th embodiment of the present disclosure . 
+540 is made of plastic material and has the object - side 
+FIG . 10 shows , in order from left to right , spherical aber 
+er . 35 surface 541 and the image - side surface 542 being both 
+ration curves , astigmatic field curves and a distortion curve 
+aspheric 
+of the image capturing device according to the 5th embodi 
+The fifth lens element 550 with negative refractive power 
+ment 
+. 
+has an object - side surface 551 being convex in a paraxial 
+In FIG . 9 , the image capturing device includes the imag 
+region thereof and an image - side surface 552 being concave 
+ing optical system ( its reference numeral is omitted ) of the tv in a paraxial region thereof . The fifth lens element 550 is 
+present disclosure and an image sensor 590 . The imaging 
+made of plastic material and has the object - side surface 551 
+optical system includes , in order from an object side to an 
+and the image - side surface 552 being both aspheric . Fur 
+image side , a first lens element 510 , an aperture stop 500 , a 
+thermore , the image - side surface 552 of the fifth lens ele 
+second lens element 520 , a third lens element 530 , a fourth 
+ment 550 has at least one convex shape in an off - axial region 
+lens element 540 , a fifth lens element 550 , an IR - cut filter 
+» thereon 
+560 and an image plane 580 . The image sensor 590 is 
+The IR - cut filter 560 is made of glass material and located 
+located on or near the image plane 580 of the imaging 
+between the fifth lens element 550 and the image plane 580 , 
+optical system . The imaging optical system has a total of five 
+and will not affect the focal length of the imaging optical 
+lens elements ( 510 - 550 ) with refractive power . 
+system . 
+The first lens element 510 with positive refractive power » 30 
+The detailed optical data of the 5th embodiment are 
+has an object - side surface 511 being convex in a paraxial 
+shown in Table 9 and the aspheric surface data are shown in 
+region thereof and an image - side surface 512 being concave 
+Table 10 below . 
+TABLE 9 
+5th Embodiment 
+f = 1 . 29 mm , Fno = 
+1 . 63 , HFOV = 42 . 1 deg . 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Focal 
+Length 
+Object 
+Lens 1 
+Plastic 
+1 . 639 
+23 . 5 
+43 . 29 
+Ape . Stop 
+Lens 2 
+Plano 
+Infinity 
+6 . 644 ASP 
+0 . 476 
+8 . 500 
+ASP 
+0 . 312 
+Plano 
+0 . 012 
+- 74 . 100 ASP 
+0 . 420 
+- 1 . 476 
+ASP 
+0 . 030 
+- 100 . 000 ASP0 . 230 
+Plastic 
+1 . 544 
+55 . 9 
+2 . 76 
+Lens 3 
+Plastic 
+1 . 639 
+23 . 5 
+- 3 . 70 
+
+US 10 , 222 , 585 B2 
+21 
+TABLE 9 - continued 
+5th Embodiment 
+f = 1 . 29 mm , Fno = 1 . 63 , HFOV = 42 . 1 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 01 
+10 
+Lens 5 
+2 . 425 
+ASP 
+- 3 . 504 
+ASP 
+- 0 . 503 
+ASP 
+0 . 739 
+ASP 
+0 . 382 
+ASP 
+Plano 
+Plano 
+Plano 
+0 . 050 
+0 . 588 
+0 . 030 
+0 . 280 
+0 . 375 
+0 . 300 
+0 . 190 
+Plastic 
+1 . 544 
+55 . 9 
+- 2 . 00 
+11 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+13 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 10 
+Aspheric Coefficients 
+Surface # 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+- 2 . 9497E + 01 
+2 . 7833E - 01 
+- 5 . 4856E - 02 
+- 8 . 9979E - 02 
+5 . 1953E - 01 
+- 6 . 2954E - 01 
+3 . 4389E - 01 
+- 5 . 1090E + 01 
+6 . 9815E - 01 
+- 9 . 9028E - 02 
+3 . 9494E - 01 
+- 1 . 0902E + 01 
+6 . 9141E + 01 
+- 9 . 6443E + 01 
+- 5 . 7050E + 01 
+- 1 . 6163E + 00 
+4 . 5017E - 02 
+- 3 . 6716E + 00 
+1 . 1354E + 00 
+2 . 7424E + 01 
+- 4 . 8471E + 01 
+- 1 . 7338E + 02 
+3 . 5124E + 025 . 4649E + 02 
+- 1 . 1173E + 03 
+- 6 . 7304E + 02 
+2 . 1746E + 01 
+- 4 . 6552E + 00 
+2 . 5805E + 01 
+- 1 . 6483E + 02 
+5 . 4611E + 02 
+- 6 . 2592E + 02 
+Surface # 
+10 
+11 
+k 
+= 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+4 . 5447E + 00 
+- 3 . 4134E - 01 
+- 3 . 6993E + 00 
+8 . 2475E + 00 
+- 6 . 3547E + 00 
+9 . 0683E + 00 
+1 . 9630E + 00 
+- 8 . 7816E + 00 
+1 . 1679E + 01 
+3 . 9415E + 01 
+- 1 . 6757E + 02 
+2 . 3775E + 02 
+- 1 . 2591E + 02 
+- 4 . 8148E + 00 
+- 2 . 4201E + 00 
+1 . 2607E + 01 
+- 4 . 7144E + 01 
+1 . 0854E + 02 
+- 1 . 2300E + 02 
+5 . 3508E + 01 
+- 5 . 3380E + 00 
+- 5 . 8775E - 01 
+7 . 4575E - 01 
+- 2 . 4906E + 00 
+6 . 4376E + 00 
+- 9 . 0807E + 00 
+6 . 6249E + 00 
+- 1 . 9314E + 00 
+- 3 . 2167E + 00 
+- 6 . 2816E - 01 
+1 . 1652E + 00 
+- 2 . 2350E + 00 
+3 . 1513E + 00 
+- 2 . 7699E + 00 
+1 . 3188E + 00 
+- 2 . 5778E - 01 
+In the 5th embodiment , the equation of the aspheric 
+6th Embodiment 
+surface profiles of the aforementioned lens elements is the 
+same as the equation of the 1st embodiment . Also , the 
+FIG . 11 is a schematic view of an image capturing device 
+definitions of these parameters shown in the following table 
+according to the 6th embodiment of the present disclosure . 
+are the same as those stated in the 1st embodiment with 
+FIG . 12 shows , in order from left to right , spherical aber 
+corresponding values for the 5th embodiment , so an expla - 50 ration curves , astigmatic field curves and a distortion curve 
+nation in this regard will not be provided again . 
+of the image capturing device according to the 6th embodi 
+Moreover , these parameters can be calculated from Table 
+ment . 
+9 and Table 10 as the following values and satisfy the 
+In FIG . 11 , the image capturing device includes the 
+following conditions : 
+imaging optical system ( its reference numeral is omitted ) of 
+55 the present disclosure and an image sensor 690 . The imaging 
+optical system includes , in order from an object side to an 
+5th Embodiment 
+image side , a first lens element 610 , an aperture stop 600 , a 
+second lens element 620 , a third lens element 630 , a fourth 
+f [ mm ] 
+1 . 29 TTL / ImgH 
+2 . 66 
+lens element 640 , a fifth lens element 650 , an IR - cut filter 
+Fno 
+1 . 63 ( R3 + R4 ) / ( R3 - R4 ) 
+1 . 04 
+60 660 and an image plane 680 . The image sensor 690 is 
+HFOV ( deg . ) 
+42 . 1 
+R10 / f 
+0 . 30 
+located on or near the image plane 680 of the imaging 
+FOV ( deg . ) 
+84 . 2 
+f2 / f1 
+0 . 06 
+optical system . The imaging optical system has a total of five 
+V1 / V2 
+0 . 42 f2 / f4 
+2 . 73 
+lens elements ( 610 - 650 ) with refractive power . 
+T12 / ( T23 + T34 + T45 ) 
+2 . 95 f4 / f5 
+- 0 . 51 
+The first lens element 610 with negative refractive power 
+?CT / Td 
+0 . 82 
+65 has an object - side surface 611 being convex in a paraxial 
+region thereof and an image - side surface 612 being concave 
+in a paraxial region thereof . The first lens element 610 is 
+
+US 10 , 222 , 585 B2 
+23 
+24 
+po 
+made of plastic material and has the object - side surface 611 
+paraxial region thereof and an image - side surface 642 being 
+and the image - side surface 612 being both aspheric . 
+convex in a paraxial region thereof . The fourth lens element 
+The second lens element 620 with positive refractive 
+640 is made of plastic material and has the object - side 
+ower has an obiect - side surface 621 being planar in a 
+surface 641 and the image - side surface 642 being both 
+paraxial region thereof and an image - side surface 622 being 5 as The fifth lens element 650 with negative refractive power 
+convex in a paraxial region thereof . The second lens element 
+has an object - side surface 651 being convex in a paraxial 
+620 is made of plastic material and has the object - side 
+region thereof and an image - side surface 652 being concave 
+surface 621 and the image - side surface 622 being both 
+in a paraxial region thereof . The fifth lens element 650 is 
+aspheric . 
+10 made of plastic material and has the object - side surface 651 
+The third lens element 630 with negative refractive power 
+and the image - side surface 652 being both aspheric . Fur 
+has an object - side surface 631 being concave in a paraxial 
+thermore , the image - side surface 652 of the fifth lens ele 
+region thereof and an image - side surface 632 being concave 
+ment 650 has at least one convex shape in an off - axial region 
+in a paraxial region thereof . The third lens element 630 is 
+thereon . 
+made of plastic material and has the object - side surface 631 1 
+The IR - cut filter 660 is made of glass material and located 
+and the image - side surface 632 being both aspheric . Fur - 
+between the fifth lens element 650 and the image plane 680 , 
+thermore , the image - side surface 632 of the third lens 
+and will not affect the focal length of the imaging optical 
+element 630 has at least one convex shape in an off - axial 
+system . 
+region thereon . 
+The detailed optical data of the 6th embodiment are 
+The fourth lens element 640 with positive refractive 
+shown in Table 11 and the aspheric surface data are shown 
+power has an object - side surface 641 being concave in a 
+in Table 12 below . 
+IS 
+TABLE 11 
+6th Embodiment 
+f = 1 . 30 mm , Fno = 1 . 97 , HFOV = 42 . 0 deg . 
+Focal 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plastic 
+1 . 544 
+55 . 9 
+96 . 33 
+Ape . Stop 
+Lens 2 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 38 
+OHNminoao 
+Lens 3 
+Plastic 
+1 . 639 
+23 . 5 
+1 . 66 
+Plano 
+100 . 000 
+ASP 
+34 . 344 
+ASP 
+Plano 
+O 
+ASP 
+- 0 . 751 
+ASP 
+- 4 . 866 
+ASP 
+1 . 370 
+ASP 
+- 2 . 699 
+ASP 
+- 0 . 444 
+ASP 
+0 . 899 
+ASP 
+0 . 370 
+ASP 
+Plano 
+Plano 
+Plano 
+Infinity 
+0 . 335 
+0 . 361 
+0 . 016 
+0 . 417 
+0 . 099 
+0 . 150 
+0 . 061 
+0 . 585 
+0 . 030 
+0 . 280 
+0 . 375 
+0 . 300 
+0 . 157 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+0 . 90 
+Lens 5 
+Plastic 
+1 . 535 
+55 . 7 
+1 . 44 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+- 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 12 
+Aspheric Coefficients 
+Surface # 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+9 . 0000E + 01 
+4 . 6869E - 01 
+- 1 . 9587E - 01 
+3 . 2742E - 02 
+6 . 5576E - 01 
+- 7 . 2844E - 01 
+4 . 7604E - 01 
+6 . 1341E - 02 
+9 . 0000E + 01 
+8 . 0467E - 01 
+1 . 7901 E + 00 
+- 2 . 5002E + 01 
+1 . 6504E + 02 
+- 5 . 7996E + 02 
+1 . 1454E + 03 
+- 9 . 6765E + 02 
+0 . 0000E + 00 
+- 5 . 8417E - 01 
+1 . 0316E + 01 
+- 4 . 0444E + 02 
+6 . 9581E + 03 
+- 7 . 2348E + 04 
+4 . 1046E + 05 
+- 9 . 9874E + 05 
+- 9 . 9889E + 00 
+- 4 . 0103E + 00 
+3 . 1196E + 01 
+- 3 . 6261E + 02 
+3 . 1841 E + 03 
+- 1 . 8123E + 04 
+5 . 7379E + 04 
+- 7 . 7151E + 04 
+4 . 9857E + 01 
+- 3 . 8282E + 00 
+1 . 8707E + 01 
+- 1 . 6227E + 02 
+1 . 1808E + 03 
+- 4 . 8865E + 03 
+1 . 1289E + 04 
+- 1 . 1553E + 04 
+Surface # 
+8 
+9 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+- 2 . 6033E + 01 
+- 4 . 3242E - 01 
+- 1 . 8042E + 00 
+5 . 2563E + 00 
+- 2 . 9098E + 00 
+- 1 . 4528E + 00 
+- 4 . 6288E + 00 
+2 . 0056E + 00 
+- 8 . 6827E + 00 
+9 . 2005E + 00 
+4 . 9669E + 01 
+- 1 . 8589E + 02 
+- 4 . 3003E + 00 
+- 2 . 3338E + 00 
+1 . 1573E + 01 
+- 4 . 2736E + 01 
+9 . 5100E + 01 
+- 9 . 7851E + 01 
+- 7 . 7172E + 00 
+- 6 . 6680E - 01 
+7 . 1073E - 01 
+- 2 . 2707E + 00 
+6 . 3425E + 00 
+- 9 . 0693E + 00 
+- 3 . 7246E + 00 
+- 6 . 6710E - 01 
+1 . 2080E + 00 
+- 2 . 3135E + 00 
+3 . 2917E + 00 
+- 2 . 8946E + 00 
+
+US 10 , 222 , 585 B2 
+25 
+TABLE 12 - continued 
+26 
+Aspheric Coefficients 
+A14 = 
+A16 = 
+- 3 . 1305E + 00 
+- 2 . 0845E + 00 
+2 . 4951E + 02 
+- 1 . 2891E + 02 
+3 . 6333E + 01 
+- 1 . 0284E + 00 
+6 . 7040E + 00 
+- 2 . 0210E + 00 
+1 . 3817E + 00 
+- 2 . 7238E - 01 
+Fno 
+1 . 00 
+In the 6th embodiment , the equation of the aspheric 
+in a paraxial region thereof . The first lens element 710 is 
+surface profiles of the aforementioned lens elements is the 
+made of plastic material and has the object - side surface 711 
+same as the equation of the 1st embodiment . Also , the 
+and the image - side surface 712 being both aspheric . 
+definitions of these parameters shown in the following table 
+The second lens element 720 with positive refractive 
+are the same as those stated in the 1st embodiment with 
+power has an object - side surface 721 being convex in a 
+corresponding values for the 6th embodiment , so an expla 
+paraxial region thereof and an image - side surface 722 being 
+nation in this regard will not be provided again . 
+convex in a paraxial region thereof . The second lens element 
+Moreover , these parameters can be calculated from Table 15 720 is made of plastic material and has the object - side 
+11 and Table 12 as the following values and satisfy the 
+surface 721 and the image - side surface 722 being both 
+following conditions : 
+aspheric . 
+The third lens element 730 with negative refractive power 
+6th Embodiment 
+20 has an object - side surface 731 being convex in a paraxial 
+region thereof and an image - side surface 732 being concave 
+f [ mm ] 
+1 . 30 TTL / ImgH 
+2 . 55 
+in a paraxial region thereof . The third lens element 730 is 
+1 . 97 ( R3 + R4 ) / ( R3 - R4 ) 
+HFOV ( deg . ) 
+42 . 0 
+R10 / f 
+0 . 28 
+made of plastic material and has the object - side surface 731 
+FOV ( deg . ) 
+84 . 0 
+f2 / f11 
+0 . 01 
+and the image - side surface 732 being both aspheric . Fur 
+V1 / V2 
+1 . 00 
+f2 / f4 
+1 . 53 25 thermore , the image - side surface 732 of the third lens 
+T12 / ( T23 + T34 + T45 ) 
+1 . 98 f4 / f5 
+- 0 . 63 
+ECT / Td 
+element 730 has at least one convex shape in an off - axial 
+0 . 76 
+region thereon . 
+The fourth lens element 740 with positive refractive 
+7th Embodiment 
+power has an object - side surface 741 being convex in a 
+paraxial region thereof and an image - side surface 742 being 
+FIG . 13 is a schematic view of an image capturing device 
+convex in a paraxial region thereof . The fourth lens element 
+according to the 7th embodiment of the present disclosure . 
+740 is made of plastic material and has the object - side 
+FIG . 14 shows , in order from left to right , spherical aber 
+surface 741 and the image - side surface 742 being both 
+ration curves , astigmatic field curves and a distortion curve 35 aspheric . 
+of the image capturing device according to the 7th embodi - 
+The fifth lens element 750 with negative refractive power 
+ment 
+. 
+has an object - side surface 751 being convex in a paraxial 
+In FIG . 13 , the image capturing device includes the 
+region thereof and an image - side surface 752 being concave 
+imaging optical system ( its reference numeral is omitted ) of 
+in a paraxial region thereof . The fifth lens element 750 is 
+the present disclosure and an image sensor 790 . The imaging 40 made of plastic material and has the object - side surface 751 
+optical system includes , in order from an object side to an 
+and the image - side surface 752 being both aspheric . Fur 
+image side , a first lens element 710 , an aperture stop 700 , a 
+thermore , the image - side surface 752 of the fifth lens ele 
+second lens element 720 , a third lens element 730 , a fourth 
+ment 750 has at least one convex shape in an off - axial region 
+lens element 740 , a fifth lens element 750 , an IR - cut filter 
+thereon . 
+760 and an image plane 780 . The image sensor 790 is 45 
+The IR - cut filter 760 is made of glass material and located 
+located on or near the image plane 780 of the imaging 
+between the fifth lens element 750 and the image plane 780 , 
+optical system . The imaging optical system has a total of five 
+and will not affect the focal length of the imaging optical 
+lens elements ( 710 - 750 ) with refractive power . 
+system . 
+The first lens element 710 with negative refractive power 
+The detailed optical data of the 7th embodiment are 
+has an object - side surface 711 being convex in a paraxial 
+shown in Table 13 and the aspheric surface data are shown 
+region thereof and an image - side surface 712 being concave 
+in Table 14 below . 
+30 
+TABLE 13 
+7th Embodiment 
+f = 1 . 16 mm . Fno = 2 . 05 , HFOV = 45 . 2 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plastic 
+1 . 530 
+55 . 8 
+- 3 . 38 
+animano 
+Ape . Stop 
+Lens 2 
+Plano 
+64 . 659 
+ASP 
+1 . 736 
+ASP 
+Plano 
+2 . 341 
+ASP 
+- 0 . 801 
+ASP 
+95 . 088 
+ASP 
+1 . 345 
+ASP 
+30 . 529 
+ASP 
+Infinity 
+0 . 963 
+0 . 558 
+- 0 . 009 
+0 . 454 
+0 . 030 
+0 . 180 
+0 . 045 
+0 . 699 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 16 
+Lens 3 
+Plastic 
+1 . 639 
+23 . 5 
+- 2 . 14 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 00 
+
+US 10 , 222 , 585 B2 
+27 
+TABLE 13 - continued 
+28 
+7th Embodiment 
+f = 1 . 16 mm . Fno = 2 . 05 . HFOV = 45 . 2 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+9 
+10 
+Lens 5 
+Plastic 
+1 . 639 
+23 . 5 
+- 1 . 37 
+- 0 . 547 
+ASP 
+1 . 042 
+ASP 
+0 . 425 
+ASP 
+Plano 
+Plano 
+Plano 
+0 . 030 
+0 . 280 
+0 . 350 
+0 . 210 
+0 . 200 
+IR - cut filter 
+Glass 
+11 
+12 
+13 
+14 
+1 . 517 
+64 . 2 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 14 
+Aspheric Coefficients 
+Surface # 
+1 
+5 
+6 
+k 
+= 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 9 . 0000E + 01 
+8 . 8097E - 02 
+2 . 6028E - 02 
+- 7 . 4141E - 02 
+8 . 3869E - 02 
+- 4 . 9627E - 02 
+1 . 5442E - 02 
+- 1 . 9323E - 03 
+- 1 . 1256E + 01 
+5 . 6624E - 01 
+3 . 9573E + 00 
+- 4 . 3872E + 01 
+3 . 1122E + 02 
+- 1 . 1931E + 03 
+2 . 3957E + 03 
+- 1 . 9231E + 03 
+- 1 . 6814E + 01 
+- 3 . 6208E - 01 
+1 . 1092E + 01 
+- 4 . 1122E + 02 
+6 . 9680E + 03 
+- 7 . 2348E + 04 
+4 . 1046E + 05 
+- 9 . 9874E + 05 
+- 4 . 3632E + 00 
+- 3 . 0417E + 00 
+2 . 5410E + 01 
+- 3 . 4270E + 02 
+3 . 1205E + 03 
+- 1 . 8067E + 04 
+5 . 7379E + 04 
+- 7 . 7151E + 04 
+9 . 0000E + 01 
+- 3 . 2291E + 00 
+1 
+. 8970E + 01 
+- 1 . 7589E + 02 
+1 . 1035E + 03 
+- 4 . 6013E + 03 
+1 . 1289E + 04 
+- 1 . 1553E + 04 
+Surface # 
+8 
+9 
+10 
+k 
+= 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 6 . 7059E + 00 
+- 6 . 5630E - 01 
+- 1 . 4319E + 00 
+5 . 3514E + 00 
+- 5 . 1623E + 00 
+3 . 4471E + 00 
+1 . 9622E + 01 
+- 4 . 3642E + 01 
+- 9 . 0000E + 01 
+9 
+. 5232E - 01 
+- 6 . 5404E + 00 
+9 . 2200E + 00 
+4 . 8478E + 01 
+- 1 . 8747E + 02 
+2 . 5119E + 02 
+- 1 . 2404E + 02 
+- 5 . 1796E + 00 
+- 2 . 2364E + 00 
+1 . 1115E + 01 
+- 4 . 2047E + 01 
+9 . 3292E + 01 
+- 1 . 0160E + 02 
+3 . 7597E + 01 
+1 . 3189E + 01 
+- 1 . 7559E + 01 
+- 9 . 6711E - 01 
+5 . 7235E - 01 
+- 1 . 9766E + 00 
+7 . 0676E + 00 
+- 1 . 0758E + 01 
+4 . 2714E + 00 
+2 . 3031E + 00 
+- 3 . 9706E + 00 
+- 9 . 2167E - 01 
+1 . 6666E + 00 
+- 2 . 7246E + 00 
+3 . 3649E + 00 
+- 2 . 8179E + 00 
+1 . 3576E + 00 
+- 2 . 7877E - 01 
+In the 7th embodiment , the equation of the aspheric 
+FIG . 16 shows , in order from left to right , spherical aber 
+surface profiles of the aforementioned lens elements is the 
+ration curves , astigmatic field curves and a distortion curve 
+same as the equation of the 1st embodiment . Also , the 
+of the image capturing device according to the 8th embodi 
+definitions of these parameters shown in the following table 45 ment . 
+are the same as those stated in the 1st embodiment with 
+In FIG . 15 , the image capturing device includes the 
+corresponding values for the 7th embodiment , so an expla - 
+imaging optical system ( its reference numeral is omitted ) of 
+nation in this regard will not be provided again . 
+the present disclosure and an image sensor 890 . The imaging 
+Moreover 
+, these parameters can be calculated from Table 
+optical system includes , in order from an object side to an 
+13 and Table 14 as the following values and satisfy the * image side , a first lens element 810 , an aperture stop 800 , a 
+following conditions : 
+second lens element 820 , a third lens element 830 , a fourth 
+lens element 840 , a fifth lens element 850 , an IR - cut filter 
+860 and an image plane 880 . The image sensor 890 is 
+7th Embodiment 
+55 located on or near the image plane 880 of the imaging 
+f [ mm ] 
+1 . 16 TTL / ImgH 
+3 . 27 
+optical system . The imaging optical system has a total of five 
+2 . 05 ( R3 + R4 ) / ( R3 - R4 ) 
+0 . 49 
+lens elements ( 810 - 850 ) with refractive power . 
+HFOV ( deg . ) 
+45 . 2 
+R10 / f 
+0 . 37 
+The first lens element 810 with negative refractive power 
+FOV ( deg . ) 
+0 . 34 
+V1 
+/ V2 
+1 . 00 
+f2 / f4 
+1 . 16 
+has an object - side surface 811 being convex in a paraxial 
+T12 / ( T23 + T34 + T45 ) 
+5 . 23 f4 / f5 
+- 0 . 73 60 region thereof and an image - side surface 812 being concave 
+ECT / Td 
+0 . 80 
+in a paraxial region thereof . The first lens element 810 is 
+made of plastic material and has the object - side surface 811 
+and the image - side surface 812 being both aspheric . 
+8th Embodiment 
+The second lens element 820 with positive refractive 
+65 power has an object - side surface 821 being convex in 
+a 
+FIG . 15 is a schematic view of an image capturing device 
+paraxial region thereof and an image - side surface 822 being 
+according to the 8th embodiment of the present disclosure . 
+convex in a paraxial region thereof . The second lens element 
+Fno 
+90 . 4 
+f2 / f1 | 
+
+29 
+US 10 , 222 , 585 B2 
+30 
+820 is made of glass material and has the object - side surface . 
+The fifth lens element 850 with negative refractive power 
+821 and the image - side surface 822 being both aspheric . 
+has an object - side surface 851 being convex in a paraxial 
+The third lens element 830 with negative refractive power 
+region thereof and an image - side surface 852 being concave 
+has an object - side surface 831 being planar in 
+a paraxial 
+in a paraxial region thereof . The fifth lens element 850 is 
+region thereof and an image - side surface 832 being concave 5 made of plastic material and has the object - side surface 851 
+in a paraxial region thereof . The third lens element 830 is 
+and the image - side surface 852 being both aspheric . Fur 
+made of plastic material and has the object - side surface 831 
+and the image - side surface 832 being both aspheric . Fur 
+thermore , the image - side surface 852 of the fifth lens ele 
+thermore , the image - side surface 832 of the third lens 
+ment 850 has at least one convex shape in an off - axial region 
+element 830 has at least one convex shape in an off - axial 
+thereon . 
+10 
+region thereon . 
+The IR - cut filter 860 is made of glass material and located 
+The fourth lens element 840 with positive refractive 
+between the fifth lens element 850 and the image plane 880 , 
+power has an object - side surface 841 being convex in a 
+and will not affect the focal length of the imaging optical 
+paraxial region thereof and an image - side surface 842 being 
+convex in a paraxial region thereof . The fourth lens element 
+system . 
+840 is made of plastic material and has the object - side 15 
+The detailed optical data of the 8th embodiment are 
+surface 841 and the image - side surface 842 being both 
+shown in Table 15 and the aspheric surface data are shown 
+aspheric . 
+in Table 16 below . 
+TABLE 15 
+8th Embodiment 
+f = 2 . 13 mm , Fno = 2 . 12 , HFOV = 45 . 7 deg . 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Focal 
+Length 
+0 
+Object 
+Lens 1 
+Plastic 
+1 . 530 
+55 . 8 
+- 5 . 47 
+Ape . Stop 
+Lens 2 
+Glass 
+1 . 542 
+62 . 9 
+2 . 30 
+Ova 
+AWN 
+Lens 3 
+Plastic 
+1 . 633 
+23 . 4 
+- 4 . 22 
+Plano 
+34 . 152 
+ASP 
+2 . 653 
+ASP 
+Plano 
+12 . 209 
+ASP 
+- 1 . 358 
+ASP 
+ASP 
+2 . 673 
+ASP 
+22 . 759 
+ASP 
+- 1 . 059 
+ASP 
+1 . 848 
+ASP 
+0 . 852 
+ASP 
+Plano 
+Plano 
+Plano 
+Infinity 
+0 . 747 
+0 . 853 
+0 . 024 
+0 . 812 
+0 . 113 
+0 . 373 
+0 . 094 
+1 . 379 
+0 . 056 
+0 . 523 
+0 . 747 
+0 . 300 
+0 . 443 
+Lens 4 
+Plastic 
+1 . 544 
+55 . 9 
+1 . 90 
+Lens 5 
+Plastic 
+1 . 650 
+21 . 4 
+- 3 . 07 
+11 
+12 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+TABLE 16 
+Aspheric Coefficients 
+Surface # 
+1 
+2 
+4 
+5 
+6 
+k = 
+- 7 . 8691E + 01 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 9 . 0000E + 01 
+9 . 6515E - 02 
+- 3 . 3057E - 02 
+1 . 1219E - 02 
+1 . 7447E - 03 
+- 2 . 9113E - 03 
+1 . 0459E - 03 
+- 1 . 2810E - 04 
+- 3 . 4864E + 00 
+2 . 0794E - 01 
+2 . 7384E - 01 
+- 1 . 4005E + 00 
+4 . 0737E + 00 
+- 6 . 2754E + 00 
+5 . 1712E + 00 
+- 1 . 7361E + 00 
+2 . 7733E - 01 
+- 4 . 4320E + 00 
+2 . 4131E + 01 
+- 7 . 5455E + 01 
+1 . 2286E + 02 
+- 8 . 5793E + 01 
+- 6 . 1698E + 000 . 0000E + 00 
+- 2 . 0893E - 01 
+8 . 3331E - 01 
+3 . 2545E - 01 
+- 3 . 8509E + 00 
+- 1 . 5008E + 00 
+1 . 1032E + 01 
+3 . 6232E + 00 
+- 1 . 8843E + 01 
+- 4 . 8014E + 00 
+1 . 7175E + 01 
+3 . 3791E + 00 
+- 6 . 6273E + 00 
+- 9 . 9242E - 01 
+Surface # 
+8 
+9 
+10 
+11 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+5 . 9085E - 01 
+- 7 . 8266E + 01 
+- 9 . 9844E - 02 
+7 . 9604E - 02 
+- 8 . 3294E - 02 
+- 1 . 6983E - 01 
+9 . 4541E - 026 . 5276E - 02 
+- 1 . 2817E - 02 
+1 . 6085E - 01 
+- 1 . 1131E - 02 
+- 1 . 8826E - 01 
+2 . 4957E - 03 
+7 . 8561E - 02 
+- 5 . 8039E - 04 
+- 1 . 1954E - 02 
+- 5 . 4012E + 00 
+- 3 . 2046E - 01 
+4 . 5017E - 01 
+- 4 . 7585E - 01 
+3 . 1417E - 01 
+- 1 . 1008E - 01 
+1 . 6329E - 02 
+- 1 . 3265E - 04 
+- 6 . 1078E + 00 
+- 3 . 4586E + 00 
+- 1 . 7205E - 01 
+- 1 . 3659E - 01 
+7 . 8709E - 026 . 8729E - 02 
+- 6 . 0236E - 02 
+- 3 . 0326E - 02 
+3 . 6974E - 02 
+1 . 1202E - 02 
+- 1 . 0230E - 02 
+- 2 . 9506E - 03 
+- 5 . 2082E - 05 
+4 . 4260E - 04 
+3 . 2718E - 04 
+- 2 . 7624E - 05 
+
+US 10 , 222 , 585 B2 
+31 
+32 
+V1 
+/ V2 
+In the 8th embodiment , the equation of the aspheric 
+region thereof and an image - side surface 912 being concave 
+surface profiles of the aforementioned lens elements is the 
+in a paraxial region thereof . The first lens element 910 is 
+same as the equation of the 1st embodiment . Also , the 
+made of plastic material and has the object - side surface 911 
+definitions of these parameters shown in the following table 
+and the image - side surface 912 being both aspheric . 
+are the same as those stated in the 1st embodiment with 5 5 
+The second lens element 920 with positive refractive 
+power has an object - side surface 921 being concave in a 
+corresponding values for the 8th embodiment , so an expla 
+paraxial region thereof and an image - side surface 922 being 
+nation in this regard will not be provided again . 
+convex in a paraxial region thereof . The second lens element 
+Moreover , these parameters can be calculated from Table 
+920 is made of plastic material and has the object - side 
+15 and Table 16 as the following values and satisfy the 10 surface 921 and the image - side surface 922 being both 
+following conditions : 
+aspheric . 
+The third lens element 930 with negative refractive power 
+has an object - side surface 931 being concave in a paraxial 
+8th Embodiment 
+region thereof and an image - side surface 932 being concave 
+f [ mm ] 
+2 . 13 
+TTL / ImgH 
+2 . 84 
+15 in a paraxial region thereof . The third lens element 930 is 
+Fno 
+2 . 12 
+( R3 + R4 ) / ( R3 - R4 ) 
+0 . 80 
+made of plastic material and has the object - side surface 931 
+HFOV ( deg . ) 
+45 . 7 
+R10 / f 
+0 . 40 
+FOV ( deg . ) 
+91 
+. 4 
+f2 / f1 | 
+0 . 42 
+and the image - side surface 932 being both aspheric . Fur 
+0 . 89f2 
+/ f4 
+1 . 21 
+thermore , the image - side surface 932 of the third lens 
+T12 / ( T23 + T34 + T45 ) 
+3 . 33 
+f4 / f5 
+- 0 . 62 
+element 930 has at least one convex shape in an off - axial 
+ECT 
+/ Td 
+0 . 77 
+20 region thereon . 
+The fourth lens element 940 with positive refractive 
+power has an object - side surface 941 being concave in a 
+9th Embodiment 
+paraxial region thereof and an image - side surface 942 being 
+convex in a paraxial region thereof . The fourth lens element 
+FIG . 17 is a schematic view of an image capturing device 76 940 is made of plastic material and has the object - side 
+according to the 9th embodiment of the present disclosure . 
+surface 941 and the image - side surface 942 being both 
+FIG . 18 shows , in order from left to right , spherical aber - 
+aspheric . 
+ration curves , astigmatic field curves and a distortion curve 
+The fifth lens element 950 with negative refractive power 
+of the image capturing device according to the 9th embodi - 
+has an object - side surface 951 being convex in a paraxial 
+ment 
+. 
+30 region thereof and an image - side surface 952 being concave 
+In FIG . 17 , the image capturing device includes the 
+in a paraxial region thereof . The fifth lens element 950 is 
+imaging optical system ( its reference numeral is omitted ) of 
+made of plastic material and has the object - side surface 951 
+the present disclosure and an image sensor 990 . The imaging 
+and the image - side surface 952 being both aspheric . Fur 
+optical system includes , in order from an object side to an 
+thermore , the image - side surface 952 of the fifth lens ele 
+image side , a first lens element 910 , an aperture stop 900 , a 35 ment 950 has at least one convex shape in an off - axial region 
+second lens element 920 , a third lens element 930 , a fourth 
+t hereon . 
+lens element 940 , a fifth lens element 950 , an IR - cut filter 
+The IR - cut filter 960 is made of glass material and located 
+960 and an image plane 980 . The image sensor 990 is 
+between the fifth lens element 950 and the image plane 980 , 
+located on or near the image plane 980 of the imaging 
+and will not affect the focal length of the imaging optical 
+optical system . The imaging optical system has a total of five 40 system . 
+lens elements ( 910 - 950 ) with refractive power . 
+The detailed optical data of the 9th embodiment are 
+The first lens element 910 with positive refractive power 
+shown in Table 17 and the aspheric surface data are shown 
+has an object - side surface 911 being convex in a paraxial 
+in Table 18 below . 
+TABLE 17 
+9th Embodiment 
+f = 1 . 43 mm , Fno = 
+2 . 25 . HFOV = 39 . 2 deg . 
+Focal 
+Length 
+Surface # 
+Curvature Radius Thickness Material Index Abbe # 
+Object 
+Lens 1 
+Plano 
+Plastic 
+1 . 633 
+23 . 4 
+13 . 75 
+Ape . Stop 
+Lens 2 
+Ontinua 
+Plastic 
+2 . 04 
+1 . 544 
+Lens 3 
+Plastic 
+1 . 633 
+23 . 4 
+- 2 . 41 
+Plano 
+7 . 694 
+ASP 
+64 . 803 
+ASP 
+Plano 
+- 12 . 296 
+ASP 
+- 1 . 029 
+ASP 
+- 2 . 841 
+ASP 
+3 . 382 
+ASP 
+- 3 . 120 
+ASP 
+- 0 . 566 
+ASP 
+0 . 791 
+ASP 
+0 . 416 
+ASP 
+Plano 
+Plano 
+Plano 
+Infinity 
+0 . 533 
+0 . 346 
+0 . 012 
+0 . 366 
+0 . 048 
+0 . 230 
+0 . 045 
+0 . 569 
+0 . 146 
+0 . 280 
+0 . 375 
+0 . 300 
+0 . 145 
+Lens 4 
+Plastic 
+1 . 18 
+Lens 5 
+Plastic 
+1 . 535 
+55 . 7 
+- 2 . 21 
+IR - cut filter 
+Glass 
+1 . 517 
+64 . 2 
+13 
+14 
+Image 
+Note : 
+Reference wavelength is 587 . 6 nm ( d - line ) . 
+
+US 10 , 222 , 585 B2 
+34 
+33 
+TABLE 18 
+Aspheric Coefficients 
+Surface # 
+2 
+4 
+5 
+6 
+k = 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 9 . 0000E + 01 
+2 . 1338E - 01 
+- 2 . 2191E - 02 
+- 1 . 7331E - 01 
+5 . 8305E - 01 
+- 6 . 9807E - 01 
+3 . 8828E - 01 
+- 5 . 7847E - 02 
+- 9 . 0000E + 017 . 2071E + 01 
+3 . 7895E - 01 
+- 1 . 3414E - 01 
+2 
+. 6806E + 00 
+1 . 4257E + 00 
+- 3 . 2104E + 01 
+1 . 9769E + 01 
+1 . 9125E + 02 
+- 3 . 3005E + 03 
+- 6 . 0991E + 02 
+6 . 6783E + 04 
+1 . 0086E + 03 
+- 5 . 6992E + 05 
+- 6 . 6967E + 02 
+1 . 7726E + 06 
+- 3 . 5963E + 00 
+- 2 . 9036E + 00 
+1 . 1641E + 01 
+- 8 . 7012E + 01 
+6 . 9259E + 02 
+- 6 . 3783E + 03 
+3 . 0845E + 04 
+- 5 . 4156E + 04 
+3 . 7895E + 01 
+- 3 . 8744E + 00 
+1 . 1077E + 01 
+- 4 . 4190E + 01 
+1 . 9954E + 02 
+- 2 . 2712E + 03 
+1 . 1732E + 04 
+- 9 . 8157E + 03 
+Surface # 
+10 
+11 
+k 
+= 
+A4 = 
+A6 = 
+A8 = 
+A10 = 
+A12 = 
+A14 = 
+A16 = 
+- 2 . 9174E + 01 
+- 6 . 4588E - 01 
+- 2 . 6943E + 00 
+5 . 8189E + 00 
+- 2 . 7108E + 00 
+- 2 . 4686E + 00 
+5 . 6402E + 00 
+4 . 8087E + 01 
+9 . 7312E + 00 
+1 . 4797E + 00 
+- 7 . 8970E + 00 
+1 . 0125E + 01 
+4 . 9749E + 01 
+- 1 . 8715E + 02 
+2 . 4826E + 02 
+- 1 . 2208E + 02 
+- 4 . 5040E + 00 
+- 2 . 4115E + 00 
+1 . 1793E + 01 
+- 4 . 2653E + 01 
+9 . 4638E + 01 
+- 9 . 8679E + 01 
+3 . 6508E + 01 
+2 . 6815E + 00 
+- 1 . 0451E + 01 
+- 7 . 7383E - 01 
+7 . 1059E - 01 
+- 2 . 2067E + 00 
+6 . 3882E + 00 
+- 9 . 0855E + 00 
+6 . 6873E + 00 
+- 2 . 0385E + 00 
+- 3 . 4181E + 00 
+- 7 . 2597E - 01 
+1 . 2643E + 00 
+- 2 . 3593E + 00 
+3 . 2990E + 00 
+- 2 . 8876E + 00 
+1 . 3791E + 00 
+- 2 . 7242E - 01 
+In the 9th embodiment , the equation of the aspheric 
+an image capturing device 21 . The image capturing device 
+surface profiles of the aforementioned lens elements is the 
+21 includes an imaging optical system ( its reference numeral 
+same as the equation of the 1st embodiment . Also , the 
+is omitted ) according to the present disclosure and an image 
+definitions of these parameters shown in the following table 30 sensor ( its reference numeral is omitted ) , wherein the image 
+are the same as those stated in the 1st embodiment with 
+sensor is located on or near an image plane of the imaging 
+corresponding values for the 9th embodiment , so an expla - 
+optical system . 
+nation in this regard will not be provided again . 
+Moreover , these parameters can be calculated from Table 
+12th Embodiment 
+17 and Table 18 as the following values and satisfy the 35 
+following conditions : 
+FIG . 21 is a schematic view of a mobile terminal 30 
+according to the 12th embodiment of the present disclosure . 
+The mobile terminal 30 of the 12th embodiment is a head 
+mounted display , wherein the mobile terminal 30 includes an 
+9th Embodiment 
+40 image capturing device 31 . The image capturing device 31 
+f [ mm ] 
+1 . 43 TTL / ImgH 
+2 . 74 
+includes an imaging optical system ( its reference numeral is 
+Fno 
+2 . 25 ( R3 + R4 ) / ( R3 – R4 ) 
+1 . 18 
+omitted ) according to the present disclosure and an image 
+HFOV ( deg . ) 
+39 . 2 
+R10 / f 
+0 . 29 
+FOV ( deg . ) 
+78 . 4 
+f2 / f1 ] 
+0 . 16 
+sensor ( its reference numeral is omitted ) , wherein the image 
+V1 / V2 
+0 . 42 f2 / f4 
+2 . 69 
+sensor is located on or near an image plane of the imaging 
+T12 / ( T23 + T34 + T45 ) 
+1 . 50 
+f4 / f5 
+- 0 . 62 
+45 optical system . 
+ECT 
+/ Td 
+0 . 77 
+The foregoing description , for purpose of explanation , has 
+been described with reference to specific embodiments . It is 
+to be noted that TABLES 1 - 18 show different data of the 
+10th Embodiment 
+different embodiments ; however , the data of the different 
+50 embodiments are obtained from experiments . The embodi 
+FIG . 19 is a schematic view of a mobile terminal 10 
+ments were chosen and described in order to best explain the 
+according to the 10th embodiment of the present disclosure . 
+principles of the disclosure and its practical applications , to 
+The mobile terminal 10 of the 10th embodiment is a smart 
+thereby enable others skilled in the art to best utilize the 
+phone , wherein the mobile terminal 10 includes an image 
+disclosure and various embodiments with various modifica 
+capturing device 11 . The image capturing device 11 includes 55 tions as are suited to the particular use contemplated . The 
+an imaging optical system ( its reference numeral is omitted ) 
+embodiments depicted above and the appended drawings are 
+according to the present disclosure and an image sensor ( its 
+exemplary and are not intended to be exhaustive or to limit 
+reference numeral is omitted ) , wherein the image sensor is 
+the scope of the present disclosure to the precise forms 
+located on or near an image plane of the imaging optical 
+disclosed . Many modifications and variations are possible in 
+view of the above teachings . 
+system . 
+11th Embodiment 
+What is claimed is : 
+1 . An imaging optical system comprising , in order from 
+FIG . 20 is a schematic view of a mobile terminal 20 
+an object side to an image side : 
+according to the 11th embodiment of the present disclosure . 65 
+a first lens element ; 
+The mobile terminal 20 of the 11th embodiment is a tablet 
+a 
+second lens element having positive refractive power ; 
+personal computer , wherein the mobile terminal 20 includes 
+a third lens element having negative refractive power ; 
+
+35 
+25 
+US 10 , 222 , 585 B2 
+36 
+a fourth lens element with positive refractive power 
+of the second lens element is R4 , and the following condi 
+having an image - side surface being convex in a 
+tion is satisfied : 
+paraxial region thereof ; and 
+0 . 60 < ( R3 + R4 ) / ( R3 - R4 ) < 2 . 0 . 
+a fifth lens element with negative refractive power having 
+an image - side surface being concave in a paraxial 5 
+8 . The imaging optical system of claim 6 , wherein a sum 
+region thereof , wherein an object - side surface and the 
+of central thicknesses of the first lens element , the second 
+image - side surface of the fifth lens elementare 
+lens element , the third lens element , the fourth lens element 
+lens element , the third lens element , the 
+aspheric , and the image - side surface of the fifth lens 
+and the fifth lens element is ECT , an axial distance between 
+element comprises at least one convex shape in an 
+an object - side surface of the first lens element and the 
+off - axial region thereof ; 
+10 image - side surface of the fifth lens element is Td , and the 
+wherein the imaging optical system has a total of five lens 
+following condition is satisfied : 
+elements , an axial distance between the first lens ele 
+0 . 75 < ECT / Td < 0 . 90 . 
+ment and the second lens element is T12 , an axial 
+9 . The imaging optical system of claim 
+distance between the second lens element and the third 
+1 , wherein the 
+lens element is T23 , an axial distance between the third 15 object - side 
+rd 15 object - side surface of the fifth lens element is convex in a 
+lens element and the fourth lens element is T34 , an 
+paraxial region thereof . 
+axial distance between the fourth lens element and the 
+10 . The imaging optical system of claim 1 , wherein the 
+fifth lens element is T45 , a curvature radius of an 
+third lens element has an image - side surface being concave 
+object - side surface of the second lens element is R3 , a 
+in a paraxial region thereof . 
+curvature radius of an image - side surface of the second 20 
+11 . The imaging optical system of claim 10 , wherein an 
+object - side surface and the image - side surface of the third 
+lens element is R4 
+, an Abbe number of the first lens 
+lens element are aspheric , and the image - side surface of the 
+element is V1 
+, an Abbe number of the second lens 
+element is V2 , and the following conditions are satis 
+third lens element comprises at least one convex shape in an 
+fied : 
+off - axial region thereof . 
+12 . The imaging optical system of claim 10 , wherein a 
+0 . 60 < 712 / ( 123 + 734 + T45 ) ; 
+focal length of the second lens element is f2 , a focal length 
+of the fourth lens element is f4 , and the following condition 
+0 . 40 < ( R3 + R4 ) / ( R3 - R4 ) ; and 
+is satisfied : 
+1 . 25 < f2 / f4 < 3 . 0 . 
+0 . 2 < V1 / V2 < 0 . 5 . 
+30 
+13 . The imaging optical system of claim 10 , wherein an 
+2 . The imaging optical system of claim 1 , wherein the 
+axial distance between an object - side surface of the first lens 
+image - side surface of the second lens element is convex in 
+element and an image plane is TTL , a maximum image 
+a paraxial region thereof , and the imaging optical system 
+height of the imaging optical system 
+is ImgH , and the 
+further comprises : 
+following condition is satisfied : 
+an aperture stop disposed between the first lens element 33 
+TTL / ImgH < 3 . 0 . 
+and the second lens element . 
+3 . The imaging optical system of claim 
+2 , wherein a 
+14 . The imaging optical system of claim 1 , wherein a 
+maximal field of view of the imaging optical system is FOV 
+, 
+focal length of the imaging optical system is f , a curvature 
+and the following condition is satisfied : 
+radius of the image - side surface of the fifth lens element is 
+40 R10 , and the following condition is satisfied : 
+80 degrees < FOV < 110 degrees . 
+0 . 20 < R10 / f < 0 . 50 . 
+4 . The imaging optical system of claim 2 , wherein a focal 
+15 . An image capturing device , comprising : 
+length of the fourth lens element is f4 , a focal length of the 
+the imaging optical system of claim 
+1 ; and 
+fifth lens element is f5 , and the following condition is 
+an image sensor , wherein the image sensor is located on 
+satisfied : 
+or near an image plane of the imaging optical system . 
+- 0 . 65 < f4 / f5 < - 0 . 20 . 
+16 . A mobile terminal , comprising : 
+the image capturing device of claim 15 . 
+5 . The imaging optical system of claim 1 , wherein the 
+17 . An imaging optical system comprising , in order from 
+axial distance between the first lens element and the second 50 an object side to an image side : 
+lens element is T12 , the axial distance between the second 
+a first lens element ; 
+lens element and the third lens element is T23 , the axial 
+a second lens element having positive refractive power ; 
+distance between the third lens element and the fourth lens 
+a third lens element with negative refractive power having 
+element is T34 , the axial distance between the fourth lens 
+an image - side surface being concave in a paraxial 
+element and the fifth lens element is T45 , and the following 55 
+region thereof ; 
+condition is satisfied : 
+a fourth lens element with positive refractive power 
+having an image - side surface being convex in 
+a 
+1 . 8 < 712 / ( 723 + 734 + T45 ) < 6 . 0 . 
+paraxial region thereof ; and 
+6 . The imaging optical system of claim 1 , wherein a focal 
+a fifth lens element with negative refractive power having 
+length of the first lens element is fl , a focal length of the 60 
+an image - side surface being concave in a paraxial 
+second lens element is f2 , and the following condition is 
+region thereof , wherein an object - side surface and the 
+satisfied : 
+image - side surface of the fifth lens elementare 
+aspheric , and the image - side surface of the fifth lens 
+1 / 2 / f1 | < 0 . 70 . 
+element comprises at least one convex shape in an 
+7 . The imaging optical system of claim 6 , wherein the 65 
+off - axial region thereof ; 
+curvature radius of the object - side surface of the second lens 
+wherein the imaging optical system has a total of five lens 
+element is R3 
+, the curvature radius of the image - side surface 
+elements , a focal length of the first lens element is fi , 
+
+15 
+25 
+US 10 , 222 , 585 B2 
+37 
+38 
+a focal length of the second lens element is f2 , an axial 
+lens element are aspheric , and the image - side surface of the 
+distance between the first lens element and the second 
+third lens element comprises at least one convex shape in an 
+lens element is T12 , an axial distance between the 
+off - axial region thereof . 
+second lens element and the third lens element is T23 , 
+26 . An image capturing device , comprising : 
+an axial distance between the third lens element and the 5 
+the imaging optical system of claim 17 ; and 
+fourth lens element is T34 , an axial distance between 
+an image sensor , wherein the image sensor is located on 
+the fourth lens element and the fifth lens element is 
+or near an image plane of the imaging optical system . 
+T45 , a curvature radius of an object - side surface of the 
+27 . A mobile terminal , comprising : 
+second lens element is R3 , a curvature radius of the 
+the image capturing device of claim 
+26 . 
+image - side surface of the second lens element is R4 , 10 
+28 . An imaging optical system comprising , in order from 
+and the following conditions are satisfied : 
+an object side to an image side : 
+a first lens element having positive refractive power ; 
+1 / 2 / ?1 | < 0 . 70 ; 
+a second lens element having positive refractive power ; 
+0 . 60 < 712 / ( 723 + 734 + T45 ) ; and 
+a third lens element with negative refractive power having 
+an image - side surface being concave in a paraxial 
+0 . 60 < ( R3 + R4 ) / ( R3 - R4 ) < 2 . 0 . 
+region thereof ; 
+18 . The imaging optical system of claim 17 , wherein the 
+a fourth lens element with positive refractive power 
+axial distance between the first lens element and the second 
+having an image - side surface being convex in 
+a 
+lens element is T12 , the axial distance between the second 
+paraxial region thereof ; and 
+lens element and the third lens element is T23 , the axial 20 
+a fifth lens element with negative refractive power having 
+distance between the third lens element and the fourth lens 
+an image - side surface being concave in a paraxial 
+region thereof , wherein an object - side surface and the 
+element is T34 , the axial distance between the fourth lens 
+image - side surface of the fifth lens elementare 
+element and the fifth lens element is T45 , and the following 
+condition is satisfied : 
+aspheric , and the image - side surface of the fifth lens 
+element comprises at least one convex shape in an 
+1 . 8 < 712 / ( 123 + 734 + T45 ) < 6 . 0 . 
+off - axial region thereof ; 
+19 . The imaging optical system of claim 17 , wherein the 
+wherein the imaging optical system has a total of five lens 
+object - side surface of the fifth lens element is convex in a 
+elements , a focal length of the first lens element is fi , 
+paraxial region thereof . 
+a focal length of the second lens element is f2 , an axial 
+20 . The imaging optical system of claim 19 , wherein a 30 
+distance between the first lens element and the second 
+sum of central thicknesses of the first lens element , the 
+lens element is T12 , an axial distance between the 
+second lens element , the third lens element , the fourth lens 
+second lens element and the third lens element is T23 , 
+element and the fifth lens element is ECT 
+, an axial distance 
+an axial distance between the third lens element and the 
+between an object - side surface of the first lens element and 
+fourth lens element is T34 , an axial distance between 
+the image - side surface of the fifth lens element is Td , and the 35 
+the fourth lens element and the fifth lens element is 
+following condition is satisfied : 
+T45 , a curvature radius of an object - side surface of the 
+second lens element is R3 
+, a curvature radius of the 
+0 . 75 < 2CT / Td < 0 . 90 . 
+image - side surface of the second lens element is R4 , 
+21 . The imaging optical system of claim 19 , wherein the 
+and the following conditions are satisfied : 
+focal length of the first lens element is f1 , the focal length 40 
+\ 21f1 < 0 . 70 ; 
+of the second lens element is f2 , and the following condition 
+is satisfied : 
+0 . 60 < 712 / ( 723 + 734 + 745 ) ; and 
+1 / 21f1 | < 0 . 50 . 
+0 . 40 < ( R3 + R4 ) / ( R3 - R4 ) . 
+22 . The imaging optical system of claim 17 , wherein a 45 
+maximal field of view of the imaging optical system is FOV 
+, 
+29 . The imaging optical system of claim 28 , wherein the 
+an axial distance between an object - side surface of the first 
+curvature radius of the object - side surface of the second lens 
+element is R3 , the curvature radius of the image - side surface 
+lens element and an image plane is TTL , a maximum image 
+height of the imaging optical system 
+is ImgH , and the 
+of the second lens element is R4 , and the following condi 
+following conditions are satisfied : 
+tion is satisfied : 
+0 . 60 < ( R3 + R4 ) / ( R3 - R4 ) < 2 . 0 . 
+80 degrees < FOV < 110 degrees ; and 
+30 . The imaging optical system of claim 28 , wherein the 
+TTL / ImgH < 3 . 0 . 
+object - side surface of the fifth lens element is convex in a 
+23 . The imaging optical system of claim 17 , wherein a 
+paraxial region thereof . 
+focal length of the imaging optical system is f a curvature 55 
+31 . The imaging optical system of claim 30 , wherein a 
+radius of the image - side surface of the fifth lens element is 
+sum of central thicknesses of the first lens element , the 
+R10 , and the following condition is satisfied : 
+second lens element , the third lens element , the fourth lens 
+element and the fifth lens element is ECT 
+, an axial distance 
+0 . 20 < R10 / f < 0 . 50 . 
+between an object - side surface of the first lens element and 
+24 . The imaging optical system of claim 17 , wherein the 60 the image - side surface of the fifth lens element is Td , and the 
+focal length of the second lens element is f2 , a focal length 
+following condition is satisfied : 
+of the fourth lens element is f4 , and the following condition 
+0 . 75 < 2CT / Td < 0 . 90 . 
+is satisfied : 
+32 . The imaging optical system of claim 30 , wherein the 
+1 . 25 < / 2 / f4 < 3 . 0 . 
+65 first lens element has an object - side surface being convex in 
+25 . The imaging optical system of claim 17 , wherein an 
+a paraxial region thereof and an image - side surface being 
+object - side surface and the image - side surface of the third 
+concave in a paraxial region thereof . 
+50 
+
+40 
+US 10 , 222 , 585 B2 
+39 
+33 . The imaging optical system of claim 28 , wherein a 
+maximal field of view of the imaging optical system is FOV 
+, 
+an axial distance between an object - side surface of the first 
+lens element and an image plane is TTL , a maximum image 
+height of the imaging optical system 
+is ImgH , and the 5 
+following conditions are satisfied : 
+80 degrees < FOV < 110 degrees ; and 
+10 
+TTL / ImgH < 3 . 0 . 
+34 . The imaging optical system of claim 28 , wherein an 
+object - side surface and the image - side surface of the third 
+lens element are aspheric , and the image - side surface of the 
+third lens element comprises at least one convex shape in an 
+off - axial region thereof . 
+35 . An image capturing device , comprising : 
+the imaging optical system of claim 28 ; and 
+an image sensor , wherein the image sensor is located on 
+or near an image plane of the imaging optical system . 
+36 . A mobile terminal , comprising : 
+the image capturing device of claim 35 . 
+15 
+20 
+* 
+* 
+* 
+* 
+* 

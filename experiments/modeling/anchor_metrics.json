@@ -1,0 +1,229 @@
+{
+  "anchor_file": "experiments\\ep-patent\\candidates\\ep4148478b1-emb2-anchor.json",
+  "frequency_lp_mm": 125.0,
+  "note": "Engine IR shape: stop at L1, internal stops approximated by L3/L5 front clear apertures, filter omitted with air-equivalent back focus. Metrics are for the anchor as encoded, not the faithful three-stop/filter model.",
+  "aimers": {
+    "paraxial": {
+      "fields": {
+        "0.0": {
+          "n_launched": 91,
+          "n_finite": 91,
+          "n_live": 91,
+          "live_fraction_hex": 1.0,
+          "rms_all_um": 0.9563948019681296,
+          "rms_live_um": 0.9563948019681296,
+          "live_image_y_mean": 1.335129446713166e-16,
+          "live_image_y_max": 0.0016655059060678157,
+          "pupil_area_fraction": 1.0,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.270289179272297
+        },
+        "0.3": {
+          "n_launched": 91,
+          "n_finite": 91,
+          "n_live": 79,
+          "live_fraction_hex": 0.8681318681318682,
+          "rms_all_um": 66.36343868247094,
+          "rms_live_um": 3.8957457228806676,
+          "live_image_y_mean": 1.263001940602859,
+          "live_image_y_max": 1.2738285530247506,
+          "pupil_area_fraction": 0.9552715654952076,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.26417522436136326
+        },
+        "0.5": {
+          "n_launched": 91,
+          "n_finite": 83,
+          "n_live": 76,
+          "live_fraction_hex": 0.9156626506024096,
+          "rms_all_um": 142.09886591639093,
+          "rms_live_um": 7.495111167069104,
+          "live_image_y_mean": 2.172513287489762,
+          "live_image_y_max": 2.187224490534908,
+          "pupil_area_fraction": 0.8849840255591054,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.2542707331751977
+        },
+        "0.7": {
+          "n_launched": 91,
+          "n_finite": 74,
+          "n_live": 68,
+          "live_fraction_hex": 0.918918918918919,
+          "rms_all_um": 20.917356148219156,
+          "rms_live_um": 7.07908812560006,
+          "live_image_y_mean": 3.2067208185093246,
+          "live_image_y_max": 3.2197314156718604,
+          "pupil_area_fraction": 0.8178913738019169,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.24444236304593286
+        },
+        "0.8": {
+          "n_launched": 91,
+          "n_finite": 13,
+          "n_live": 11,
+          "live_fraction_hex": 0.8461538461538461,
+          "rms_all_um": 329.6070075566538,
+          "rms_live_um": 3.831558513823484,
+          "live_image_y_mean": 3.8106985616750406,
+          "live_image_y_max": 3.8133586690514893,
+          "pupil_area_fraction": 0.07028753993610223,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.07165851949994523
+        },
+        "1.0": {
+          "n_launched": 91,
+          "n_finite": 0,
+          "n_live": 0,
+          "live_fraction_hex": 0.0,
+          "rms_all_um": null,
+          "rms_live_um": null,
+          "live_image_y_mean": null,
+          "live_image_y_max": null,
+          "pupil_area_fraction": 0.0,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.0
+        }
+      },
+      "mtf": {
+        "0.0": {
+          "sagittal": 0.7287658445487206,
+          "tangential": 0.7287658445487206,
+          "pupil_fill": 1.0,
+          "n_samples": 740
+        },
+        "0.3": {
+          "sagittal": 0.45011381483940965,
+          "tangential": 0.2903898533176282,
+          "pupil_fill": 0.9567567567567568,
+          "n_samples": 740
+        },
+        "0.5": {
+          "sagittal": 0.028473694558430674,
+          "tangential": 0.020147554975777388,
+          "pupil_fill": 0.8918918918918919,
+          "n_samples": 740
+        },
+        "0.7": {
+          "sagittal": 0.16202448763662128,
+          "tangential": 0.020644059474771003,
+          "pupil_fill": 0.827027027027027,
+          "n_samples": 740
+        },
+        "0.8": {
+          "error": "ValueError: No valid ray samples found for chief-ray wavefront."
+        }
+      }
+    },
+    "robust": {
+      "fields": {
+        "0.0": {
+          "n_launched": 91,
+          "n_finite": 91,
+          "n_live": 91,
+          "live_fraction_hex": 1.0,
+          "rms_all_um": 0.9563948019681296,
+          "rms_live_um": 0.9563948019681296,
+          "live_image_y_mean": 1.335129446713166e-16,
+          "live_image_y_max": 0.0016655059060678157,
+          "pupil_area_fraction": 1.0,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.270289179272297
+        },
+        "0.3": {
+          "n_launched": 91,
+          "n_finite": 91,
+          "n_live": 85,
+          "live_fraction_hex": 0.9340659340659341,
+          "rms_all_um": 3.714282248918876,
+          "rms_live_um": 3.3903730027601746,
+          "live_image_y_mean": 1.26270377728409,
+          "live_image_y_max": 1.269455767513969,
+          "pupil_area_fraction": 0.9968051118210862,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.26985706200272175
+        },
+        "0.5": {
+          "n_launched": 91,
+          "n_finite": 87,
+          "n_live": 81,
+          "live_fraction_hex": 0.9310344827586207,
+          "rms_all_um": 7.507456934897011,
+          "rms_live_um": 7.161577403630303,
+          "live_image_y_mean": 2.1734933710119435,
+          "live_image_y_max": 2.1891665740459314,
+          "pupil_area_fraction": 0.9744408945686901,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.26681264640208335
+        },
+        "0.7": {
+          "n_launched": 91,
+          "n_finite": 81,
+          "n_live": 79,
+          "live_fraction_hex": 0.9753086419753086,
+          "rms_all_um": 9.072029255310216,
+          "rms_live_um": 8.865010459931941,
+          "live_image_y_mean": 3.2076262176921544,
+          "live_image_y_max": 3.2293699915877805,
+          "pupil_area_fraction": 0.9329073482428115,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.26106455817233976
+        },
+        "0.8": {
+          "n_launched": 91,
+          "n_finite": 15,
+          "n_live": 15,
+          "live_fraction_hex": 1.0,
+          "rms_all_um": 9.137532173550186,
+          "rms_live_um": 9.137532173550186,
+          "live_image_y_mean": 3.818901655137053,
+          "live_image_y_max": 3.832248943599362,
+          "pupil_area_fraction": 0.1501597444089457,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.10473827567179698
+        },
+        "1.0": {
+          "n_launched": 91,
+          "n_finite": 0,
+          "n_live": 0,
+          "live_fraction_hex": 0.0,
+          "rms_all_um": null,
+          "rms_live_um": null,
+          "live_image_y_mean": null,
+          "live_image_y_max": null,
+          "pupil_area_fraction": 0.0,
+          "na_nominal": 0.270289179272297,
+          "na_effective_area": 0.0
+        }
+      },
+      "mtf": {
+        "0.0": {
+          "sagittal": 0.7287658445487206,
+          "tangential": 0.7287658445487206,
+          "pupil_fill": 1.0,
+          "n_samples": 740
+        },
+        "0.3": {
+          "sagittal": 0.40732101628797274,
+          "tangential": 0.31570804665760505,
+          "pupil_fill": 0.9972972972972973,
+          "n_samples": 740
+        },
+        "0.5": {
+          "sagittal": 0.19669488263313756,
+          "tangential": 0.19720051072763708,
+          "pupil_fill": 0.972972972972973,
+          "n_samples": 740
+        },
+        "0.7": {
+          "sagittal": 0.12333765565501653,
+          "tangential": 0.1099271890476161,
+          "pupil_fill": 0.9297297297297298,
+          "n_samples": 740
+        },
+        "0.8": {
+          "error": "ValueError: No valid ray samples found for chief-ray wavefront."
+        }
+      }
+    }
+  }
+}

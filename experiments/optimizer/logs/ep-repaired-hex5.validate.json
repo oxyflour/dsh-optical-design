@@ -1,0 +1,400 @@
+{
+  "candidate": "experiments\\optimizer\\candidates\\ep-repaired-hex5",
+  "name": "7P patent seed · EP4148478B1 Emb2 adapted · aperture-repaired (hex5)",
+  "geometry": {
+    "ttl_mm": 6.603405658372823,
+    "min_gap_mm": 0.020100000000000007,
+    "valid": true
+  },
+  "standalone": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.519381596629604,
+      "f_number": 1.8497927452472405,
+      "ttl_mm": 6.603405658372823,
+      "min_gap_mm": 0.020100000000000007,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.05305508309757875
+    },
+    "image_height": {
+      "image_height_real_mm": null,
+      "chief_ray_valid": false
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 26.245186527740096,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09081016374690887,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 26.72806756276594,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.06374674627880017,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 30.181474717755723,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.03252605304743139,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 26.41678533088123,
+        "n_rays": 91,
+        "n_valid": 84,
+        "coverage": 0.9230769230769231,
+        "coverage_trace": 0.9340659340659341,
+        "coverage_clear": 0.989010989010989,
+        "max_relative_excess": 0.0008045778023912931,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "n_rays": 91,
+        "n_valid": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.0,
+        "coverage_clear": 0.7692307692307693,
+        "max_relative_excess": 1.16935801677843,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "trace"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.02961625075116492,
+        "tangential": 0.02961625075116511,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.028854948024802034,
+        "tangential": 0.11837954750883418,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.08781733914610947,
+        "tangential": 0.21320743284536334,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "error": "ValueError: No valid ray samples found for chief-ray wavefront.",
+        "sagittal": null,
+        "tangential": null,
+        "strict": false,
+        "coverage": 0.06486486486486487,
+        "n_rays": 740,
+        "n_valid": 48
+      }
+    ],
+    "elapsed_s": 3.161921099992469,
+    "spot_with_08": [
+      {
+        "field": 0.0,
+        "rms_um": 26.245186527740096,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09081016374690887,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 26.72806756276594,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.06374674627880017,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 30.181474717755723,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.03252605304743139,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 26.41678533088123,
+        "n_rays": 91,
+        "n_valid": 84,
+        "coverage": 0.9230769230769231,
+        "coverage_trace": 0.9340659340659341,
+        "coverage_clear": 0.989010989010989,
+        "max_relative_excess": 0.0008045778023912931,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 31.59775970705224,
+        "n_rays": 91,
+        "n_valid": 11,
+        "coverage": 0.12087912087912088,
+        "coverage_trace": 0.12087912087912088,
+        "coverage_clear": 0.9560439560439561,
+        "max_relative_excess": 0.004638634642246453,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "trace"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "n_rays": 91,
+        "n_valid": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.0,
+        "coverage_clear": 0.7692307692307693,
+        "max_relative_excess": 1.16935801677843,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "trace"
+      }
+    ]
+  },
+  "engine": {
+    "first_order": {
+      "efl_mm": 5.519381596629604,
+      "f_number": 1.8497927452472405,
+      "ttl_mm": 6.603405658372823,
+      "paraxial_focus_offset_mm": -0.05305508309757875
+    },
+    "spot": {
+      "error": "ValueError: non-finite optical result (invalid ray or system)"
+    },
+    "mtf": {
+      "error": "ValueError: non-finite optical result (invalid ray or system)"
+    }
+  },
+  "engine_paraxial_aimer_fields": [
+    {
+      "field": 0.0,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.3,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.5,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "field": 0.7,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        10,
+        10,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        15,
+        17,
+        17,
+        17,
+        17
+      ]
+    },
+    {
+      "field": 0.8,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        15,
+        15,
+        15,
+        15,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        19,
+        85,
+        85,
+        85,
+        85
+      ]
+    },
+    {
+      "field": 1.0,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        21,
+        21,
+        21,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        29,
+        91,
+        91,
+        91,
+        91,
+        91
+      ]
+    }
+  ]
+}

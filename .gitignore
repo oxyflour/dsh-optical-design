@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.sqlite3*
+*.tgz
+pip-*/
+
+# Local optical-service token and downloaded patent/cache artifacts are not source.
+experiments/service.json
+experiments/**/cache/
+experiments/**/*.pdf
+experiments/**/*.html
+experiments/**/*.png
+experiments/**/*.jpg
+experiments/**/*.jpeg
+experiments/**/*.webp

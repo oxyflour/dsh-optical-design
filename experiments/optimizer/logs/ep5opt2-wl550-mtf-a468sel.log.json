@@ -1,0 +1,1933 @@
+{
+  "name": "ep5opt2-wl550-mtf-a468sel",
+  "seed": "ep4148478b1-emb5-opt2",
+  "seed_path": "experiments\\ep-patent\\candidates\\ep4148478b1-emb5-opt2.json",
+  "varset": "a468_sel",
+  "mode": "mtf",
+  "n_variables": 15,
+  "wavelength_optimized": 0.55,
+  "onaxis_weight": 3.0,
+  "spot_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.7,
+    0.8,
+    1.0
+  ],
+  "mtf_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "mtf_grid": 16,
+  "max_nfev": 12,
+  "max_nfev_effective": 12,
+  "weights": {
+    "efl": 0.02,
+    "fno": 0.015,
+    "ttl": 0.01,
+    "focus": 0.02,
+    "ih": 0.1,
+    "geo": 0.003,
+    "spot": 10.0,
+    "coverage": 0.05,
+    "aperture": 0.1,
+    "mtf": 0.02
+  },
+  "residual_names": [
+    "efl",
+    "fno",
+    "ttl",
+    "focus",
+    "ih",
+    "geo",
+    "mtf_sag[0.0]",
+    "mtf_tan[0.0]",
+    "mtf_cov[0.0]",
+    "mtf_apx[0.0]",
+    "mtf_sag[0.3]",
+    "mtf_tan[0.3]",
+    "mtf_cov[0.3]",
+    "mtf_apx[0.3]",
+    "mtf_sag[0.5]",
+    "mtf_tan[0.5]",
+    "mtf_cov[0.5]",
+    "mtf_apx[0.5]",
+    "mtf_sag[0.8]",
+    "mtf_tan[0.8]",
+    "mtf_cov[0.8]",
+    "mtf_apx[0.8]"
+  ],
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "A4",
+      "raw0": -0.0012127212401325754,
+      "scale": 0.009321319998699484,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 1,
+      "parameter": "A6",
+      "raw0": 0.002054496842347133,
+      "scale": 0.0040246778541513355,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 1,
+      "parameter": "A8",
+      "raw0": -0.0006579451433635293,
+      "scale": 0.0017377401303630988,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 2,
+      "parameter": "A4",
+      "raw0": -0.017164714117007106,
+      "scale": 0.00866353227257197,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 2,
+      "parameter": "A6",
+      "raw0": 0.0031980814761376005,
+      "scale": 0.003606263814248525,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 2,
+      "parameter": "A8",
+      "raw0": 0.0075786038263736255,
+      "scale": 0.001501135828757921,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 7,
+      "parameter": "A4",
+      "raw0": -0.14440374853236607,
+      "scale": 0.008045604312015845,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 7,
+      "parameter": "A6",
+      "raw0": 0.13270559824770822,
+      "scale": 0.0032274015456132694,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 7,
+      "parameter": "A8",
+      "raw0": -0.196669084121887,
+      "scale": 0.0012946349749105592,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 8,
+      "parameter": "A4",
+      "raw0": -0.08844656416340285,
+      "scale": 0.004863043884929007,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 8,
+      "parameter": "A6",
+      "raw0": 0.05615357296343831,
+      "scale": 0.0015166217534292644,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 8,
+      "parameter": "A8",
+      "raw0": -0.08128206855857191,
+      "scale": 0.00047298391653490814,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 14,
+      "parameter": "A4",
+      "raw0": -0.0850693063406797,
+      "scale": 0.00015606238288489474,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 14,
+      "parameter": "A6",
+      "raw0": 0.0615240776316849,
+      "scale": 8.718913087287143e-06,
+      "zmin": -1.5,
+      "zmax": 1.5
+    },
+    {
+      "surface": 14,
+      "parameter": "A8",
+      "raw0": -0.033063504235449445,
+      "scale": 4.871093470342296e-07,
+      "zmin": -1.5,
+      "zmax": 1.5
+    }
+  ],
+  "initial_merit": 1249.393080778993,
+  "best_merit": 847.2953685076727,
+  "initial_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.496067725744042,
+      "f_number": 1.84197921967871,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.03538956179215191,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.024867480926891335
+    },
+    "image_height": {
+      "image_height_real_mm": 5.308618175469403,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 0.5907365506686975,
+        "rms_um_finite_all": 0.5907365506686975,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.445858091773724,
+        "rms_um_finite_all": 5.59670568861708,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.003866367723666553,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 9.269584712248252,
+        "rms_um_finite_all": 9.286574603864269,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.4370468089247428,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 16.1516282584435,
+        "rms_um_finite_all": 76.32449292832743,
+        "n_rays": 91,
+        "n_valid": 55,
+        "n_live": 55,
+        "coverage": 0.6043956043956044,
+        "coverage_trace": 0.7362637362637363,
+        "coverage_clear": 0.6043956043956044,
+        "coverage_live": 0.6043956043956044,
+        "max_relative_excess": 0.4290487690937703,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 24.335457809630487,
+        "rms_um_finite_all": 148.10811542710104,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.4210285754227703,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 40.739720177307106,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.7209278481598287,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8206939548946861,
+        "tangential": 0.8206939548946861,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.030857069178427746,
+        "opd_rms_waves_no_nan": 0.030857069178427746,
+        "opd_pv_waves_live": 0.09746418633292044,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7456570955574775,
+        "tangential": 0.6655355448520061,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.1853429600475619,
+        "opd_rms_waves_no_nan": 0.1853429600475619,
+        "opd_pv_waves_live": 1.0234012881065784,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7327231620856598,
+        "tangential": 0.7913598122315667,
+        "n_masked_samples": 610,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 610,
+        "n_live": 610,
+        "coverage": 0.8243243243243243,
+        "coverage_trace": 0.8513513513513513,
+        "coverage_clear": 0.8243243243243243,
+        "coverage_live": 0.8243243243243243,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.22857781008019082,
+        "opd_rms_waves_no_nan": 0.22743558190379107,
+        "opd_pv_waves_live": 1.3058405637296615,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.5741185104717654,
+        "tangential": 0.16690880729434787,
+        "n_masked_samples": 218,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 218,
+        "n_live": 218,
+        "coverage": 0.2945945945945946,
+        "coverage_trace": 0.8189189189189189,
+        "coverage_clear": 0.2945945945945946,
+        "coverage_live": 0.2945945945945946,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.6559248480230844,
+        "opd_rms_waves_no_nan": 2.38510341578065,
+        "opd_pv_waves_live": 2.903051914764567,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 13.594238099991344
+  },
+  "final_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.496067725744042,
+      "f_number": 1.84197921967871,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.03538956179215191,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.024867480926891335
+    },
+    "image_height": {
+      "image_height_real_mm": 5.285028202106431,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 4.453403101109761,
+        "rms_um_finite_all": 4.453403101109761,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.719000554982952,
+        "rms_um_finite_all": 6.4370402917317335,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.004751902065363689,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 6.697687902690384,
+        "rms_um_finite_all": 6.935424771741072,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.437070762308444,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 12.657930507269043,
+        "rms_um_finite_all": 85.39904570787026,
+        "n_rays": 91,
+        "n_valid": 58,
+        "n_live": 58,
+        "coverage": 0.6373626373626373,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.6373626373626373,
+        "coverage_live": 0.6373626373626373,
+        "max_relative_excess": 0.42269454952075036,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 18.17984650555368,
+        "rms_um_finite_all": 159.45823587318617,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.4449766993869171,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 58.05589898334024,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7912087912087912,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.7199733176505698,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8118811358410547,
+        "tangential": 0.8118811358410546,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.051816601657557075,
+        "opd_rms_waves_no_nan": 0.051816601657557075,
+        "opd_pv_waves_live": 0.2726986878895135,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7475553738523091,
+        "tangential": 0.7822025240395768,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.09331994393505189,
+        "opd_rms_waves_no_nan": 0.09331994393505189,
+        "opd_pv_waves_live": 0.5425052674984892,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7208813483720264,
+        "tangential": 0.746991138960907,
+        "n_masked_samples": 616,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 616,
+        "n_live": 616,
+        "coverage": 0.8324324324324325,
+        "coverage_trace": 0.8594594594594595,
+        "coverage_clear": 0.8324324324324325,
+        "coverage_live": 0.8324324324324325,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.15660085661412754,
+        "opd_rms_waves_no_nan": 0.1568407294078196,
+        "opd_pv_waves_live": 0.9590947612087513,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.5277277090784633,
+        "tangential": 0.245265418260404,
+        "n_masked_samples": 222,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 222,
+        "n_live": 222,
+        "coverage": 0.3,
+        "coverage_trace": 0.8162162162162162,
+        "coverage_clear": 0.3,
+        "coverage_live": 0.3,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.8185561498978519,
+        "opd_rms_waves_no_nan": 2.9351468999285437,
+        "opd_pv_waves_live": 3.3542083335740873,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 13.55059319990687
+  },
+  "final_eval_055": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.496067725744042,
+      "f_number": 1.84197921967871,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.03538956179215191,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.024867480926891335
+    },
+    "image_height": {
+      "image_height_real_mm": 5.285028202106431,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 4.453403101109761,
+        "rms_um_finite_all": 4.453403101109761,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.719000554982952,
+        "rms_um_finite_all": 6.4370402917317335,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.004751902065363689,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 6.697687902690384,
+        "rms_um_finite_all": 6.935424771741072,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.437070762308444,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 12.657930507269043,
+        "rms_um_finite_all": 85.39904570787026,
+        "n_rays": 91,
+        "n_valid": 58,
+        "n_live": 58,
+        "coverage": 0.6373626373626373,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.6373626373626373,
+        "coverage_live": 0.6373626373626373,
+        "max_relative_excess": 0.42269454952075036,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 18.17984650555368,
+        "rms_um_finite_all": 159.45823587318617,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.4449766993869171,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 58.05589898334024,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7912087912087912,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.7199733176505698,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8118811358410547,
+        "tangential": 0.8118811358410546,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.051816601657557075,
+        "opd_rms_waves_no_nan": 0.051816601657557075,
+        "opd_pv_waves_live": 0.2726986878895135,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7475553738523091,
+        "tangential": 0.7822025240395768,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.09331994393505189,
+        "opd_rms_waves_no_nan": 0.09331994393505189,
+        "opd_pv_waves_live": 0.5425052674984892,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7208813483720264,
+        "tangential": 0.746991138960907,
+        "n_masked_samples": 616,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 616,
+        "n_live": 616,
+        "coverage": 0.8324324324324325,
+        "coverage_trace": 0.8594594594594595,
+        "coverage_clear": 0.8324324324324325,
+        "coverage_live": 0.8324324324324325,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.15660085661412754,
+        "opd_rms_waves_no_nan": 0.1568407294078196,
+        "opd_pv_waves_live": 0.9590947612087513,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.5277277090784633,
+        "tangential": 0.245265418260404,
+        "n_masked_samples": 222,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 222,
+        "n_live": 222,
+        "coverage": 0.3,
+        "coverage_trace": 0.8162162162162162,
+        "coverage_clear": 0.3,
+        "coverage_live": 0.3,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.8185561498978519,
+        "opd_rms_waves_no_nan": 2.9351468999285437,
+        "opd_pv_waves_live": 3.3542083335740873,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 13.55059319990687
+  },
+  "final_eval_0588": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.514251617273346,
+      "f_number": 1.8480734586876253,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.03538956179215191,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.015269354048056972
+    },
+    "image_height": {
+      "image_height_real_mm": 5.284879663860696,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 5.190325390992969,
+        "rms_um_finite_all": 5.190325390992969,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.980750934637212,
+        "rms_um_finite_all": 6.7063794642986165,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.005396516880618929,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 6.5357482266618145,
+        "rms_um_finite_all": 6.828603304466398,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.437070762308444,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 12.334116608761873,
+        "rms_um_finite_all": 88.75144474707422,
+        "n_rays": 91,
+        "n_valid": 58,
+        "n_live": 58,
+        "coverage": 0.6373626373626373,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.6373626373626373,
+        "coverage_live": 0.6373626373626373,
+        "max_relative_excess": 0.42269454952075036,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 17.95986520166909,
+        "rms_um_finite_all": 165.70623645230287,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.4581515183814666,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 79.01035914473799,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7912087912087912,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.7247209362315545,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7341757181274886,
+        "tangential": 0.7341757181274884,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.09875673216647507,
+        "opd_rms_waves_no_nan": 0.09875673216647507,
+        "opd_pv_waves_live": 0.4425239437473894,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7222825712196755,
+        "tangential": 0.7626494787111796,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.09721599448898223,
+        "opd_rms_waves_no_nan": 0.09721599448898223,
+        "opd_pv_waves_live": 0.5072516745416821,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7192461704093508,
+        "tangential": 0.7369594525549955,
+        "n_masked_samples": 616,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 616,
+        "n_live": 616,
+        "coverage": 0.8324324324324325,
+        "coverage_trace": 0.8594594594594595,
+        "coverage_clear": 0.8324324324324325,
+        "coverage_live": 0.8324324324324325,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.12973747008628514,
+        "opd_rms_waves_no_nan": 0.13439222070648818,
+        "opd_pv_waves_live": 0.6914310951906669,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.584773889129424,
+        "tangential": 0.21935839009581487,
+        "n_masked_samples": 222,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 222,
+        "n_live": 222,
+        "coverage": 0.3,
+        "coverage_trace": 0.8162162162162162,
+        "coverage_clear": 0.3,
+        "coverage_live": 0.3,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.7256233854513423,
+        "opd_rms_waves_no_nan": 2.8876358296336218,
+        "opd_pv_waves_live": 2.98268595542796,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 13.637042499962263
+  },
+  "scipy": {
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 12,
+    "njev": null,
+    "fun_norm_sq": 847.2956357996056,
+    "optimality": 2542.2120670369695,
+    "x": [
+      -0.011042261248229565,
+      0.0025363991096238846,
+      0.0031164035725692817,
+      -0.002754717430955262,
+      0.006498746327261597,
+      0.014987717764954537,
+      0.009428633850997084,
+      0.004257283798685874,
+      -0.01302610916006484,
+      -0.022774302569876226,
+      -0.025892326838194746,
+      -0.011652555792537425,
+      0.1643060669657553,
+      -0.23292823199523655,
+      -0.13702384962160394
+    ],
+    "success": false
+  },
+  "evaluations": 147,
+  "invalid": 0,
+  "robust_asphere": true,
+  "elapsed_s": 727.2948907000246,
+  "best_z": [
+    -0.011042261248229565,
+    0.0025363991096238846,
+    0.0031164035725692817,
+    -0.002754717430955262,
+    0.006498746327261597,
+    0.014987717764954537,
+    0.009428728137335593,
+    0.004257283798685874,
+    -0.01302610916006484,
+    -0.022774302569876226,
+    -0.025892326838194746,
+    -0.011652555792537425,
+    0.1643060669657553,
+    -0.23292823199523655,
+    -0.13702384962160394
+  ],
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\optimizer\\candidates\\ep5opt2-wl550-mtf-a468sel.json",
+  "history_summary": [
+    {
+      "eval": 1,
+      "merit": 1249.393080778993,
+      "best_merit": 1249.393080778993
+    },
+    {
+      "eval": 2,
+      "merit": 1249.3930196825409,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 3,
+      "merit": 1249.3930265055287,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 4,
+      "merit": 1249.3930351545464,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 5,
+      "merit": 1249.3931829595633,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 6,
+      "merit": 1249.3930680359254,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 7,
+      "merit": 1249.393022675555,
+      "best_merit": 1249.3930196825409
+    },
+    {
+      "eval": 8,
+      "merit": 1249.3929913517632,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 9,
+      "merit": 1249.3930206712544,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 10,
+      "merit": 1249.393046569993,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 11,
+      "merit": 1249.3931841332403,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 12,
+      "merit": 1249.3931646076092,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 13,
+      "merit": 1249.3931274494862,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 14,
+      "merit": 1249.3930787281577,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 15,
+      "merit": 1249.3930820302369,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 16,
+      "merit": 1249.3930866906464,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 17,
+      "merit": 1798.247050560582,
+      "best_merit": 1249.3929913517632
+    },
+    {
+      "eval": 18,
+      "merit": 1124.812870081877,
+      "best_merit": 1124.812870081877
+    },
+    {
+      "eval": 19,
+      "merit": 1124.8127778702537,
+      "best_merit": 1124.8127778702537
+    },
+    {
+      "eval": 20,
+      "merit": 1124.812740584908,
+      "best_merit": 1124.812740584908
+    },
+    {
+      "eval": 21,
+      "merit": 1124.8127221053744,
+      "best_merit": 1124.8127221053744
+    },
+    {
+      "eval": 22,
+      "merit": 1124.8130006525912,
+      "best_merit": 1124.8127221053744
+    },
+    {
+      "eval": 23,
+      "merit": 1124.8124883202258,
+      "best_merit": 1124.8124883202258
+    },
+    {
+      "eval": 24,
+      "merit": 1124.8122745604376,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 25,
+      "merit": 1124.8130605378758,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 26,
+      "merit": 1124.8130600369875,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 27,
+      "merit": 1124.8130628692747,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 28,
+      "merit": 1124.813103043262,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 29,
+      "merit": 1124.8131164761644,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 30,
+      "merit": 1124.8131236727372,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 31,
+      "merit": 1124.8128593057031,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 32,
+      "merit": 1124.8128595494313,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 33,
+      "merit": 1124.8128464207605,
+      "best_merit": 1124.8122745604376
+    },
+    {
+      "eval": 34,
+      "merit": 1042.322997154813,
+      "best_merit": 1042.322997154813
+    },
+    {
+      "eval": 35,
+      "merit": 1042.3228577425148,
+      "best_merit": 1042.3228577425148
+    },
+    {
+      "eval": 36,
+      "merit": 1042.3230166087017,
+      "best_merit": 1042.3228577425148
+    },
+    {
+      "eval": 37,
+      "merit": 1042.3230002900493,
+      "best_merit": 1042.3228577425148
+    },
+    {
+      "eval": 38,
+      "merit": 1042.3230076598995,
+      "best_merit": 1042.3228577425148
+    },
+    {
+      "eval": 39,
+      "merit": 1042.3227514531557,
+      "best_merit": 1042.3227514531557
+    },
+    {
+      "eval": 40,
+      "merit": 1042.3224714818584,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 41,
+      "merit": 1042.3230789083411,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 42,
+      "merit": 1042.3230565510771,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 43,
+      "merit": 1042.3229731827644,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 44,
+      "merit": 1042.3230007115149,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 45,
+      "merit": 1042.3230333549966,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 46,
+      "merit": 1042.3230954937508,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 47,
+      "merit": 1042.3229776042856,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 48,
+      "merit": 1042.3229578700655,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 49,
+      "merit": 1042.322950214589,
+      "best_merit": 1042.3224714818584
+    },
+    {
+      "eval": 50,
+      "merit": 965.4651308543434,
+      "best_merit": 965.4651308543434
+    },
+    {
+      "eval": 51,
+      "merit": 965.4649628295854,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 52,
+      "merit": 965.4651148249125,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 53,
+      "merit": 965.4651467291674,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 54,
+      "merit": 965.4651137023009,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 55,
+      "merit": 965.4651390564236,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 56,
+      "merit": 965.4650148555713,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 57,
+      "merit": 965.4652079530708,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 58,
+      "merit": 965.4651736424103,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 59,
+      "merit": 965.4649840796203,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 60,
+      "merit": 965.4651625969038,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 61,
+      "merit": 965.4652408267323,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 62,
+      "merit": 965.4652765166445,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 63,
+      "merit": 965.4650914165591,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 64,
+      "merit": 965.4650595539483,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 65,
+      "merit": 965.4650678653322,
+      "best_merit": 965.4649628295854
+    },
+    {
+      "eval": 66,
+      "merit": 929.1407721185433,
+      "best_merit": 929.1407721185433
+    },
+    {
+      "eval": 67,
+      "merit": 929.1372798614643,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 68,
+      "merit": 929.1420547821772,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 69,
+      "merit": 929.142192512316,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 70,
+      "merit": 929.1423712576836,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 71,
+      "merit": 929.1392233291606,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 72,
+      "merit": 929.1382036689388,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 73,
+      "merit": 929.1414640213744,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 74,
+      "merit": 929.1408000131255,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 75,
+      "merit": 929.1402068489999,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 76,
+      "merit": 929.1428537106594,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 77,
+      "merit": 929.1424399755493,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 78,
+      "merit": 929.1413499113712,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 79,
+      "merit": 929.1407756674682,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 80,
+      "merit": 929.140874580748,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 81,
+      "merit": 929.1408606938762,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 82,
+      "merit": 4300.910808652266,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 83,
+      "merit": 1197.9146913920986,
+      "best_merit": 929.1372798614643
+    },
+    {
+      "eval": 84,
+      "merit": 891.1429406836979,
+      "best_merit": 891.1429406836979
+    },
+    {
+      "eval": 85,
+      "merit": 891.1419130976064,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 86,
+      "merit": 891.143291661899,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 87,
+      "merit": 891.1433394517189,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 88,
+      "merit": 891.143432690847,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 89,
+      "merit": 891.1425995428958,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 90,
+      "merit": 891.1427706695621,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 91,
+      "merit": 891.1430045428722,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 92,
+      "merit": 891.1429348598007,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 93,
+      "merit": 891.142891266907,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 94,
+      "merit": 891.1435101048072,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 95,
+      "merit": 891.1435365006432,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 96,
+      "merit": 891.1431697568497,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 97,
+      "merit": 891.1429536449459,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 98,
+      "merit": 891.1430144991157,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 99,
+      "merit": 891.1430089708565,
+      "best_merit": 891.1419130976064
+    },
+    {
+      "eval": 100,
+      "merit": 879.0580859663971,
+      "best_merit": 879.0580859663971
+    },
+    {
+      "eval": 101,
+      "merit": 879.0584300457408,
+      "best_merit": 879.0580859663971
+    },
+    {
+      "eval": 102,
+      "merit": 879.0580086274738,
+      "best_merit": 879.0580086274738
+    },
+    {
+      "eval": 103,
+      "merit": 879.057996890454,
+      "best_merit": 879.057996890454
+    },
+    {
+      "eval": 104,
+      "merit": 879.0580505540047,
+      "best_merit": 879.057996890454
+    },
+    {
+      "eval": 105,
+      "merit": 879.0584070350073,
+      "best_merit": 879.057996890454
+    },
+    {
+      "eval": 106,
+      "merit": 879.0591345439437,
+      "best_merit": 879.057996890454
+    },
+    {
+      "eval": 107,
+      "merit": 879.0578486546931,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 108,
+      "merit": 879.0580500346207,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 109,
+      "merit": 879.0582245870285,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 110,
+      "merit": 879.0579654024018,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 111,
+      "merit": 879.0582740162989,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 112,
+      "merit": 879.0582036699698,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 113,
+      "merit": 879.0581050450579,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 114,
+      "merit": 879.0581502636006,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 115,
+      "merit": 879.0581480502427,
+      "best_merit": 879.0578486546931
+    },
+    {
+      "eval": 116,
+      "merit": 867.2466371108173,
+      "best_merit": 867.2466371108173
+    },
+    {
+      "eval": 117,
+      "merit": 867.2465655935712,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 118,
+      "merit": 867.2466878025213,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 119,
+      "merit": 867.2467079071101,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 120,
+      "merit": 867.2467379086971,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 121,
+      "merit": 867.2467100682031,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 122,
+      "merit": 867.2471344412114,
+      "best_merit": 867.2465655935712
+    },
+    {
+      "eval": 123,
+      "merit": 867.2464865923398,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 124,
+      "merit": 867.2466091455932,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 125,
+      "merit": 867.2467178639481,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 126,
+      "merit": 867.2467030062768,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 127,
+      "merit": 867.2468926712593,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 128,
+      "merit": 867.2467564378851,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 129,
+      "merit": 867.2466554090556,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 130,
+      "merit": 867.2466953985788,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 131,
+      "merit": 867.2466968910767,
+      "best_merit": 867.2464865923398
+    },
+    {
+      "eval": 132,
+      "merit": 847.2956357996056,
+      "best_merit": 847.2956357996056
+    },
+    {
+      "eval": 133,
+      "merit": 847.2958561022552,
+      "best_merit": 847.2956357996056
+    },
+    {
+      "eval": 134,
+      "merit": 847.2956159408535,
+      "best_merit": 847.2956159408535
+    },
+    {
+      "eval": 135,
+      "merit": 847.2956323248183,
+      "best_merit": 847.2956159408535
+    },
+    {
+      "eval": 136,
+      "merit": 847.2956436375463,
+      "best_merit": 847.2956159408535
+    },
+    {
+      "eval": 137,
+      "merit": 847.2957746303803,
+      "best_merit": 847.2956159408535
+    },
+    {
+      "eval": 138,
+      "merit": 847.2961388641813,
+      "best_merit": 847.2956159408535
+    },
+    {
+      "eval": 139,
+      "merit": 847.2953685076727,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 140,
+      "merit": 847.2955766238148,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 141,
+      "merit": 847.2957293097284,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 142,
+      "merit": 847.2955337706588,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 143,
+      "merit": 847.2957534430602,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 144,
+      "merit": 847.2956986939329,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 145,
+      "merit": 847.2956502042058,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 146,
+      "merit": 847.2956767504778,
+      "best_merit": 847.2953685076727
+    },
+    {
+      "eval": 147,
+      "merit": 847.2956794029609,
+      "best_merit": 847.2953685076727
+    }
+  ],
+  "note": "No claim of reaching the target; strict and tolerant metrics are reported separately."
+}

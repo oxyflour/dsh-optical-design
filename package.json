@@ -1,0 +1,39 @@
+{
+  "name": "dsh-optical-design",
+  "version": "0.1.0",
+  "description": "DSH optical design tools and local browser workbench with replaceable optical backends",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "lib",
+    "engine",
+    "ui",
+    "examples",
+    "skills",
+    "cordis.patch.yml",
+    "requirements.txt",
+    "README.md",
+    "tests"
+  ],
+  "scripts": {
+    "test": "node --test tests/bridge.test.mjs"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.2"
+  }
+}

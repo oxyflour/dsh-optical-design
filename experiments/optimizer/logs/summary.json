@@ -1,0 +1,2963 @@
+[
+  {
+    "path": "examples/7p-seed.json",
+    "name": "7P mobile · synthetic seed",
+    "geometry": {
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.0550000015625,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.494697307928154,
+          "f_number": 1.8482163672121972,
+          "ttl_mm": 7.0,
+          "min_gap_mm": 0.0550000015625,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.003927601793196881
+        },
+        "image_height": {
+          "image_height_real_mm": 4.572067770815061,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 70.79017745593148,
+            "finite_all_rms_um": 70.79017745593148,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.09909909909909898
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 182.48363947306407,
+            "finite_all_rms_um": 182.48363947306407,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.09621718843874483
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 451.8563602266926,
+            "finite_all_rms_um": 451.8563602266926,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.08376920356562956
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 731.1438446268052,
+            "finite_all_rms_um": 731.1438446268052,
+            "coverage_live": 0.9120879120879121,
+            "coverage_trace": 0.9120879120879121,
+            "coverage_clear": 0.978021978021978,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.07728648431205798
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 650.9023515690441,
+            "finite_all_rms_um": 875.2073297102446,
+            "coverage_live": 0.7912087912087912,
+            "coverage_trace": 0.8351648351648352,
+            "coverage_clear": 0.9230769230769231,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.13215057900877225
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": 656.6051974536564,
+            "finite_all_rms_um": 816.987858021927,
+            "coverage_live": 0.5824175824175825,
+            "coverage_trace": 0.6263736263736264,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.24812398601421282
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.06454036171375409,
+            "tangential": 0.06454036171375224,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 3.2538449268834695,
+            "opd_rms_waves_no_nan": 3.2538449268834695,
+            "opd_pv_waves_live": 11.330719351676711,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.036555565672091436,
+            "tangential": 0.016433235344590322,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 12.017651553458089,
+            "opd_rms_waves_no_nan": 12.017651553458089,
+            "opd_pv_waves_live": 56.75177023469111,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.028251446193428842,
+            "tangential": 0.038169923124176955,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 28.08815973722029,
+            "opd_rms_waves_no_nan": 28.08815973722029,
+            "opd_pv_waves_live": 142.24212134223532,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.030156623480780707,
+            "tangential": 0.040052784625261385,
+            "coverage_live": 0.8486486486486486,
+            "coverage_trace": 0.8594594594594595,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 38.16839241195397,
+            "opd_rms_waves_no_nan": 54.16749906259167,
+            "opd_pv_waves_live": 160.88462319989685,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.499012744659889,
+          "f_number": 1.849667923203781,
+          "ttl_mm": 7.0,
+          "min_gap_mm": 0.0550000015625,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.000806491076988427
+        },
+        "image_height": {
+          "image_height_real_mm": 4.5667690948704065,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 69.67040210807266,
+            "finite_all_rms_um": 69.67040210807266,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.09909909909909898
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 180.78513430246215,
+            "finite_all_rms_um": 180.78513430246215,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.09614796779306567
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 447.5435504911487,
+            "finite_all_rms_um": 447.5435504911487,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.083684406453154
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 721.5546000727277,
+            "finite_all_rms_um": 721.5546000727277,
+            "coverage_live": 0.9120879120879121,
+            "coverage_trace": 0.9120879120879121,
+            "coverage_clear": 0.978021978021978,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.05699372925842261
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 734.5014827118904,
+            "finite_all_rms_um": 845.1249382405125,
+            "coverage_live": 0.8131868131868132,
+            "coverage_trace": 0.8351648351648352,
+            "coverage_clear": 0.945054945054945,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.0720407113882966
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": 651.1968924241673,
+            "finite_all_rms_um": 803.4236339092688,
+            "coverage_live": 0.5824175824175825,
+            "coverage_trace": 0.6263736263736264,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.2375136860105138
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.0623155130452416,
+            "tangential": 0.062315513045241355,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 2.97414826964489,
+            "opd_rms_waves_no_nan": 2.97414826964489,
+            "opd_pv_waves_live": 10.348161381809815,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.04398644253081795,
+            "tangential": 0.03175107785488319,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 11.151998821260396,
+            "opd_rms_waves_no_nan": 11.151998821260396,
+            "opd_pv_waves_live": 52.65896301773342,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.023590847370282404,
+            "tangential": 0.053275779973818084,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 26.05111351006295,
+            "opd_rms_waves_no_nan": 26.05111351006295,
+            "opd_pv_waves_live": 131.71387523080853,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.026539724991186116,
+            "tangential": 0.07871052434744981,
+            "coverage_live": 0.8540540540540541,
+            "coverage_trace": 0.8648648648648649,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 35.611582582830266,
+            "opd_rms_waves_no_nan": 60.06998196497781,
+            "opd_pv_waves_live": 149.86224314366305,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/ep-patent/candidates/ep4148478b1-emb2-anchor.json",
+    "name": "7P EP4148478B1 Emb2 anchor-adapted",
+    "geometry": {
+      "ttl_mm": 6.528566681810896,
+      "min_gap_mm": 0.056928683454297024,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.511140152103966,
+          "f_number": 1.8470306669189018,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.056928683454297024,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.023555171769291797
+        },
+        "image_height": {
+          "image_height_real_mm": 5.179459112495863,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.1841662858276518,
+            "finite_all_rms_um": 1.1841662858276518,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.03324428205053076
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 3.6266495196788426,
+            "finite_all_rms_um": 3.865460628259207,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.011791533290913092
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 6.158232895267134,
+            "finite_all_rms_um": 404.7530306225169,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33134447529240263
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 8.979793419853918,
+            "finite_all_rms_um": 44.284444565018006,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.3235245064274852
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 9.842798100822696,
+            "finite_all_rms_um": 193.39068619424714,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.641474587057987
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 211.8708013089299,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8571428571428571,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.6944626637351565
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.7130911468505406,
+            "tangential": 0.7130911468505406,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.0963308806517993,
+            "opd_rms_waves_no_nan": 0.0963308806517993,
+            "opd_pv_waves_live": 0.319915628100954,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.34943973759455327,
+            "tangential": 0.27360164095387113,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.529833228536497,
+            "opd_rms_waves_no_nan": 0.529833228536497,
+            "opd_pv_waves_live": 2.334813011088954,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.17407451255819104,
+            "tangential": 0.19824806697094247,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.9702702702702702,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.6371003550375659,
+            "opd_rms_waves_no_nan": 13.746650343710169,
+            "opd_pv_waves_live": 2.7572467292522806,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.2117361139987509,
+            "tangential": 0.19999131675784734,
+            "coverage_live": 0.3027027027027027,
+            "coverage_trace": 0.9513513513513514,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.6466419989928498,
+            "opd_rms_waves_no_nan": 48.97858948283896,
+            "opd_pv_waves_live": 2.9099529906353245,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.519712983481711,
+          "f_number": 1.8499038078697767,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.056928683454297024,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.018694444620022312
+        },
+        "image_height": {
+          "image_height_real_mm": 5.17882438166974,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 0.9524748382271216,
+            "finite_all_rms_um": 0.9524748382271216,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.03324428205053076
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 3.3853194765230676,
+            "finite_all_rms_um": 3.7097262401028734,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.01233581329571165
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 5.963324038470768,
+            "finite_all_rms_um": 402.8850377217732,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33134447529240263
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 8.86025711837181,
+            "finite_all_rms_um": 44.93382299171377,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.32300346597059804
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 9.991945136909573,
+            "finite_all_rms_um": 256.4350790016301,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.978021978021978,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.6534799277373593
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 222.3878201763438,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8351648351648352,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.685239577698433
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.7283685075212345,
+            "tangential": 0.7283685075212345,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.07246684629094537,
+            "opd_rms_waves_no_nan": 0.07246684629094537,
+            "opd_pv_waves_live": 0.2434750005660134,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.40805109690835345,
+            "tangential": 0.3164315088122179,
+            "coverage_live": 0.9972972972972973,
+            "coverage_trace": 1.0,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "opd_rms_waves_live": 0.46682728646731986,
+            "opd_rms_waves_no_nan": 0.4662102506454726,
+            "opd_pv_waves_live": 2.083198821345671,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.2103748966886988,
+            "tangential": 0.20323245039998178,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5711249989060154,
+            "opd_rms_waves_no_nan": 22.269820515922532,
+            "opd_pv_waves_live": 2.4570516780449903,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.18141086705345227,
+            "tangential": 0.1939470772177382,
+            "coverage_live": 0.3027027027027027,
+            "coverage_trace": 0.9486486486486486,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.588935943477018,
+            "opd_rms_waves_no_nan": 46.33717961072994,
+            "opd_pv_waves_live": 2.624723495935321,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/ep-patent/candidates/ep4148478b1-emb5-anchor.json",
+    "name": "7P EP4148478B1 Emb5 anchor-adapted",
+    "geometry": {
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.0639539392895232,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.496067725744042,
+          "f_number": 1.84197921967871,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.0639539392895232,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.024867480926891335
+        },
+        "image_height": {
+          "image_height_real_mm": 5.1658927310670215,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.9025582910088037,
+            "finite_all_rms_um": 1.9025582910088037,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 6.433408285812545,
+            "finite_all_rms_um": 6.29890304727782,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.0038351068567099578
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 13.4688292611676,
+            "finite_all_rms_um": 13.783338819959974,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4370468089247428
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 18.15802392844883,
+            "finite_all_rms_um": 73.90936052648826,
+            "coverage_live": 0.6043956043956044,
+            "coverage_trace": 0.7362637362637363,
+            "coverage_clear": 0.6043956043956044,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4290487690937703
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 25.268515032066723,
+            "finite_all_rms_um": 136.68433644038078,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.41624266650160857
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 35.063542959776306,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.6753394550547545
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.6833222182347617,
+            "tangential": 0.6833222182347618,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.10722627810213081,
+            "opd_rms_waves_no_nan": 0.10722627810213081,
+            "opd_pv_waves_live": 0.370213726367555,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.4844208310306869,
+            "tangential": 0.359805972631179,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.25893214412286136,
+            "opd_rms_waves_no_nan": 0.25893214412286136,
+            "opd_pv_waves_live": 1.3918622381225985,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.24559877052114434,
+            "tangential": 0.13918842225520114,
+            "coverage_live": 0.8243243243243243,
+            "coverage_trace": 0.8513513513513513,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.47716121201188816,
+            "opd_rms_waves_no_nan": 0.47444606026913955,
+            "opd_pv_waves_live": 2.7186257588596163,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.04942741085153009,
+            "tangential": 0.14122340780484385,
+            "coverage_live": 0.2972972972972973,
+            "coverage_trace": 0.8189189189189189,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5995918896461883,
+            "opd_rms_waves_no_nan": 2.2653313965759043,
+            "opd_pv_waves_live": 2.3552963053642304,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.514251617273346,
+          "f_number": 1.8480734586876253,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.0639539392895232,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.015269354048056972
+        },
+        "image_height": {
+          "image_height_real_mm": 5.165591470282606,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.3532831314354454,
+            "finite_all_rms_um": 1.3532831314354454,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 5.950332665938139,
+            "finite_all_rms_um": 5.831915636337016,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.004482970885467674
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 12.99402716595388,
+            "finite_all_rms_um": 13.337863865970457,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4370468089247428
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 17.735742292758896,
+            "finite_all_rms_um": 76.99234720509517,
+            "coverage_live": 0.6043956043956044,
+            "coverage_trace": 0.7362637362637363,
+            "coverage_clear": 0.6043956043956044,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4290487690937703
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 25.034491803207466,
+            "finite_all_rms_um": 141.95612663871404,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.425887483024862
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 43.85512346595108,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.677311705560496
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.7083096418194647,
+            "tangential": 0.7083096418194649,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.07308080967143235,
+            "opd_rms_waves_no_nan": 0.07308080967143235,
+            "opd_pv_waves_live": 0.24962415800624344,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.5950886261043725,
+            "tangential": 0.40557626196641017,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.20771092797742946,
+            "opd_rms_waves_no_nan": 0.20771092797742946,
+            "opd_pv_waves_live": 1.0078455446652337,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.34313459343322206,
+            "tangential": 0.09474629874032447,
+            "coverage_live": 0.8243243243243243,
+            "coverage_trace": 0.8513513513513513,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.3983954204979356,
+            "opd_rms_waves_no_nan": 0.4006404641624739,
+            "opd_pv_waves_live": 2.287433289068933,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.018646933868862056,
+            "tangential": 0.12886389131878345,
+            "coverage_live": 0.2945945945945946,
+            "coverage_trace": 0.8189189189189189,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5288180083176235,
+            "opd_rms_waves_no_nan": 2.245589324134474,
+            "opd_pv_waves_live": 2.0623489765380976,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/ep-patent/candidates/ep4148478b1-emb2-opt2.json",
+    "name": "7P EP4148478B1 Emb2 anchor-adapted",
+    "geometry": {
+      "ttl_mm": 6.528566681810896,
+      "min_gap_mm": 0.06296329525153255,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.511140152103966,
+          "f_number": 1.8470306669189018,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.06296329525153255,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.023555171769291797
+        },
+        "image_height": {
+          "image_height_real_mm": 5.35421883129699,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.289066958035143,
+            "finite_all_rms_um": 1.289066958035143,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.03324428205053076
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 2.4436712231822244,
+            "finite_all_rms_um": 2.4227674277820435,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.011712528334285155
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 3.5908030591002165,
+            "finite_all_rms_um": 406.99916010075236,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33134447529240263
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 4.677721016685762,
+            "finite_all_rms_um": 45.09573350444295,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.3236899035140821
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 6.882023573746749,
+            "finite_all_rms_um": 233.5785145475733,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.708928997507329
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 313.82503039376843,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.8533955356415683
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8380862144631205,
+            "tangential": 0.8380862144631205,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.016964415252587513,
+            "opd_rms_waves_no_nan": 0.016964415252587513,
+            "opd_pv_waves_live": 0.045473953397974616,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.5388058076065088,
+            "tangential": 0.5091775458218628,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.6242778338422726,
+            "opd_rms_waves_no_nan": 0.6242778338422726,
+            "opd_pv_waves_live": 2.8756067361128275,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.4307569681836391,
+            "tangential": 0.4283350330986467,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.9702702702702702,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5979697883524704,
+            "opd_rms_waves_no_nan": 13.699686640997465,
+            "opd_pv_waves_live": 2.5926229550389155,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.3997327974773464,
+            "tangential": 0.36656924965411103,
+            "coverage_live": 0.2891891891891892,
+            "coverage_trace": 0.9513513513513514,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.2247500976825733,
+            "opd_rms_waves_no_nan": 50.55379171235119,
+            "opd_pv_waves_live": 1.0410803414761072,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.519712983481711,
+          "f_number": 1.8499038078697767,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.06296329525153255,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.018694444620022312
+        },
+        "image_height": {
+          "image_height_real_mm": 5.351697004533212,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.661058039624211,
+            "finite_all_rms_um": 1.661058039624211,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.03324428205053076
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 2.371682206755433,
+            "finite_all_rms_um": 2.3334762212712543,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.012257083591300066
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 3.458807426720141,
+            "finite_all_rms_um": 405.110456539875,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33134447529240263
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 4.5650419784407115,
+            "finite_all_rms_um": 45.75223382072009,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.32316862586800643
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 7.0468598280717565,
+            "finite_all_rms_um": 251.92898619860105,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.759395513743691
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 970.2602748549292,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8571428571428571,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.8730194327847607
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8161468186346753,
+            "tangential": 0.8161468186346751,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.03211480965291397,
+            "opd_rms_waves_no_nan": 0.03211480965291397,
+            "opd_pv_waves_live": 0.11820875689027971,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.5539882289628714,
+            "tangential": 0.507184080367567,
+            "coverage_live": 0.9972972972972973,
+            "coverage_trace": 1.0,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "opd_rms_waves_live": 0.5597003859177734,
+            "opd_rms_waves_no_nan": 0.5605994275757309,
+            "opd_pv_waves_live": 2.5982235108204996,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.4476628648168877,
+            "tangential": 0.4457510358614467,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5401507055632881,
+            "opd_rms_waves_no_nan": 22.237437423108826,
+            "opd_pv_waves_live": 2.3621189384829187,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.3837266853085969,
+            "tangential": 0.34795109583789036,
+            "coverage_live": 0.2891891891891892,
+            "coverage_trace": 0.9486486486486486,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.2019378220015034,
+            "opd_rms_waves_no_nan": 47.573358693450764,
+            "opd_pv_waves_live": 0.9307858407804748,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/ep-patent/candidates/ep4148478b1-emb2-round3-opt2.json",
+    "name": "7P EP4148478B1 Emb2 round3 (opt2 start)",
+    "geometry": {
+      "ttl_mm": 6.528906157157538,
+      "min_gap_mm": 0.06296656924524646,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.511426722848312,
+          "f_number": 1.8471267096502497,
+          "ttl_mm": 6.528906157157538,
+          "min_gap_mm": 0.06296656924524646,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.023556396601707892
+        },
+        "image_height": {
+          "image_height_real_mm": 5.354497242468536,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.28750935319469,
+            "finite_all_rms_um": 1.28750935319469,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0332945492353498
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 2.4429639753441346,
+            "finite_all_rms_um": 2.4217634442260993,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.011667988090824588
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 3.5898332453560964,
+            "finite_all_rms_um": 406.94785938561836,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33135672358963664
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 4.674622162277122,
+            "finite_all_rms_um": 44.988690307061304,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.3237233851855006
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 6.8761473512483695,
+            "finite_all_rms_um": 250.87127684025162,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.978021978021978,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.7055530727685919
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 313.46111433504643,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.8533847651756468
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8380850275761441,
+            "tangential": 0.8380850275761441,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.016965919051841402,
+            "opd_rms_waves_no_nan": 0.016965919051841402,
+            "opd_pv_waves_live": 0.04547616453914378,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.538788237744926,
+            "tangential": 0.5091675312221164,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.6242359342905951,
+            "opd_rms_waves_no_nan": 0.6242359342905951,
+            "opd_pv_waves_live": 2.8755537307712973,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.43075698229155024,
+            "tangential": 0.42833717308685315,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.9702702702702702,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.597912677828802,
+            "opd_rms_waves_no_nan": 13.706630032914086,
+            "opd_pv_waves_live": 2.592377881860195,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.3997675178196968,
+            "tangential": 0.36661099522576746,
+            "coverage_live": 0.2891891891891892,
+            "coverage_trace": 0.9513513513513514,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.2247026787355758,
+            "opd_rms_waves_no_nan": 50.49859817493705,
+            "opd_pv_waves_live": 1.0408429692629086,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.5200000000000005,
+          "f_number": 1.8500000000000003,
+          "ttl_mm": 6.528906157157538,
+          "min_gap_mm": 0.06296656924524646,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.018695416702160548
+        },
+        "image_height": {
+          "image_height_real_mm": 5.351975283549936,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.6592242559989039,
+            "finite_all_rms_um": 1.6592242559989039,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0332945492353498
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 2.3709909532057023,
+            "finite_all_rms_um": 2.33259229407113,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.01221253168205605
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 3.457953905957067,
+            "finite_all_rms_um": 405.05984274387146,
+            "coverage_live": 0.8241758241758241,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8241758241758241,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33135672358963664
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 4.562001838707485,
+            "finite_all_rms_um": 45.64329217813557,
+            "coverage_live": 0.8681318681318682,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.8681318681318682,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.32320231051454584
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 7.04099067013351,
+            "finite_all_rms_um": 249.26748682941587,
+            "coverage_live": 0.37362637362637363,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.37362637362637363,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.7533896104865281
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 970.0602778522647,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.8571428571428571,
+            "coverage_clear": 0.06593406593406594,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.8730161964394434
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8161440130989591,
+            "tangential": 0.8161440130989591,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.03211652951025188,
+            "opd_rms_waves_no_nan": 0.03211652951025188,
+            "opd_pv_waves_live": 0.11815483629137925,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.5539741644896916,
+            "tangential": 0.5071759238229904,
+            "coverage_live": 0.9972972972972973,
+            "coverage_trace": 1.0,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "opd_rms_waves_live": 0.5596627110089786,
+            "opd_rms_waves_no_nan": 0.560561668902608,
+            "opd_pv_waves_live": 2.5981843342401523,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.44766411773289133,
+            "tangential": 0.44575349532932107,
+            "coverage_live": 0.9405405405405406,
+            "coverage_trace": 0.972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.540098585144427,
+            "opd_rms_waves_no_nan": 22.24491991101016,
+            "opd_pv_waves_live": 2.362009716947097,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.3837672700376057,
+            "tangential": 0.34800710497912446,
+            "coverage_live": 0.2891891891891892,
+            "coverage_trace": 0.9513513513513514,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.2018936571869117,
+            "opd_rms_waves_no_nan": 47.54824719533454,
+            "opd_pv_waves_live": 0.9305605841628835,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/us-patent/seeds/ex3-field08.json",
+    "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+    "geometry": {
+      "ttl_mm": 6.1959526249176005,
+      "min_gap_mm": 0.02001409437264895,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.518869219823108,
+          "f_number": 1.8496210247595561,
+          "ttl_mm": 6.1959526249176005,
+          "min_gap_mm": 0.02001409437264895,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.02402647697519203
+        },
+        "image_height": {
+          "image_height_real_mm": 4.904396789685988,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.9669904433327967,
+            "finite_all_rms_um": 1.9669904433327967,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.047619047619048116
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 17.744713604070153,
+            "finite_all_rms_um": 17.744713604070153,
+            "coverage_live": 0.8131868131868132,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.8131868131868132,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.17801695294775444
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 59.32872879030845,
+            "finite_all_rms_um": 59.32872879030845,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0013801161688004049
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 48.40527566718019,
+            "finite_all_rms_um": 105.03028861879685,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.18253202335052277
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 12.710486127609665,
+            "finite_all_rms_um": 121.19974058030901,
+            "coverage_live": 0.4835164835164835,
+            "coverage_trace": 0.7582417582417582,
+            "coverage_clear": 0.4835164835164835,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.33329695453836683
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 102.70502714375549,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.07692307692307693,
+            "coverage_clear": 0.12087912087912088,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.5482214938578747
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8235217448417584,
+            "tangential": 0.8235217448417587,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.03127133243930647,
+            "opd_rms_waves_no_nan": 0.03127133243930647,
+            "opd_pv_waves_live": 0.09408212770461494,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.6497435805252867,
+            "tangential": 0.2895587321745949,
+            "coverage_live": 0.8972972972972973,
+            "coverage_trace": 0.8972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.6975170512417216,
+            "opd_rms_waves_no_nan": 0.6975170512417216,
+            "opd_pv_waves_live": 3.2486059612905773,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.2949463983122234,
+            "tangential": 0.18445767153417028,
+            "coverage_live": 0.8621621621621621,
+            "coverage_trace": 0.8621621621621621,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 1.0357434584494003,
+            "opd_rms_waves_no_nan": 1.0357434584494003,
+            "opd_pv_waves_live": 6.930773572090164,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.08784480651380885,
+            "tangential": 0.22338720749154367,
+            "coverage_live": 0.3945945945945946,
+            "coverage_trace": 0.6891891891891891,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.6360397967212248,
+            "opd_rms_waves_no_nan": 0.5918994303334916,
+            "opd_pv_waves_live": 2.4485983182807236,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.527868880050027,
+          "f_number": 1.852637215234158,
+          "ttl_mm": 6.1959526249176005,
+          "min_gap_mm": 0.02001409437264895,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.018474264165294314
+        },
+        "image_height": {
+          "image_height_real_mm": null,
+          "chief_ray_valid": false
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 2.2305634582386427,
+            "finite_all_rms_um": 2.2305634582386427,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.047619047619048116
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 18.139515104659825,
+            "finite_all_rms_um": 18.139515104659825,
+            "coverage_live": 0.8131868131868132,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.8131868131868132,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.17801695294775444
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 60.86827218428562,
+            "finite_all_rms_um": 60.86827218428562,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0008838482681188253
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 50.32613323439182,
+            "finite_all_rms_um": 50.32613323439182,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 0.9340659340659341,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.3025552198720265
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 12.395776679292888,
+            "finite_all_rms_um": 11.33003844766929,
+            "coverage_live": 0.4835164835164835,
+            "coverage_trace": 0.7362637362637363,
+            "coverage_clear": 0.4835164835164835,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.305196526211291
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 217.76799220129917,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.13186813186813187,
+            "coverage_clear": 0.12087912087912088,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.547906083813366
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.7867716182345527,
+            "tangential": 0.7867716182345528,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.04095969406564828,
+            "opd_rms_waves_no_nan": 0.04095969406564828,
+            "opd_pv_waves_live": 0.12056053349593725,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.6289786453154058,
+            "tangential": 0.30457643042372884,
+            "coverage_live": 0.8972972972972973,
+            "coverage_trace": 0.8972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.6105594328244414,
+            "opd_rms_waves_no_nan": 0.6105594328244414,
+            "opd_pv_waves_live": 2.858731008552773,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.31763313465632403,
+            "tangential": 0.16948609023832,
+            "coverage_live": 0.8621621621621621,
+            "coverage_trace": 0.8621621621621621,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.9061607544379381,
+            "opd_rms_waves_no_nan": 0.9061607544379381,
+            "opd_pv_waves_live": 6.325759961462765,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.06087533106646932,
+            "tangential": 0.19483983190211848,
+            "coverage_live": 0.3945945945945946,
+            "coverage_trace": 0.7,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5852455616397269,
+            "opd_rms_waves_no_nan": 0.5344887942023521,
+            "opd_pv_waves_live": 2.2490697378185915,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/optimizer/candidates/emb5-mtf0-asp16.json",
+    "name": "7P optimizer candidate · emb5-mtf0-asp16",
+    "geometry": {
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.0639539392895232,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.496067725744042,
+          "f_number": 1.84197921967871,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.0639539392895232,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.024867480926891335
+        },
+        "image_height": {
+          "image_height_real_mm": 5.161993704669168,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 2.286504329549007,
+            "finite_all_rms_um": 2.286504329549007,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 5.510591288083377,
+            "finite_all_rms_um": 5.814616356619223,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.004288347389028724
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 10.89729176545477,
+            "finite_all_rms_um": 10.469571849291816,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.43692933957516855
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 14.712203608116072,
+            "finite_all_rms_um": 81.5772898467309,
+            "coverage_live": 0.6043956043956044,
+            "coverage_trace": 0.7362637362637363,
+            "coverage_clear": 0.6043956043956044,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4289315172364494
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 20.775500463048893,
+            "finite_all_rms_um": 143.65020185502476,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4310145950995019
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 51.38195431069329,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7912087912087912,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.8182398673846598
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8264918374025549,
+            "tangential": 0.8264918374025549,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.03060357770291474,
+            "opd_rms_waves_no_nan": 0.03060357770291474,
+            "opd_pv_waves_live": 0.10685766940551647,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.6765355715654505,
+            "tangential": 0.4622559452340512,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.19754471264260876,
+            "opd_rms_waves_no_nan": 0.19754471264260876,
+            "opd_pv_waves_live": 1.153501034487838,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.4498640452528526,
+            "tangential": 0.20836971652031724,
+            "coverage_live": 0.8324324324324325,
+            "coverage_trace": 0.8594594594594595,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.4518755999892957,
+            "opd_rms_waves_no_nan": 0.44493684301455455,
+            "opd_pv_waves_live": 2.45764834600754,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.04149409153538706,
+            "tangential": 0.12452096599502423,
+            "coverage_live": 0.2972972972972973,
+            "coverage_trace": 0.8243243243243243,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5194438063965962,
+            "opd_rms_waves_no_nan": 2.7128693959510572,
+            "opd_pv_waves_live": 2.0569279674634537,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.514251617273346,
+          "f_number": 1.8480734586876253,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.0639539392895232,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.015269354048056972
+        },
+        "image_height": {
+          "image_height_real_mm": 5.1617018580764285,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 2.97229317782522,
+            "finite_all_rms_um": 2.97229317782522,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 5.365340429158499,
+            "finite_all_rms_um": 5.717461397639866,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.004934874655669885
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 10.491859619303815,
+            "finite_all_rms_um": 10.099077901181234,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.43692933957516855
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 14.31495621306032,
+            "finite_all_rms_um": 84.79174876544158,
+            "coverage_live": 0.6043956043956044,
+            "coverage_trace": 0.7362637362637363,
+            "coverage_clear": 0.6043956043956044,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4289315172364494
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 20.556048438329256,
+            "finite_all_rms_um": 149.020050114143,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4433948735419644
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 104.73821711368926,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7912087912087912,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.720779589484345
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8023586380102832,
+            "tangential": 0.8023586380102832,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.04279341171971921,
+            "opd_rms_waves_no_nan": 0.04279341171971921,
+            "opd_pv_waves_live": 0.1903713257782013,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.752187476124186,
+            "tangential": 0.5376059060365579,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.14056230629981326,
+            "opd_rms_waves_no_nan": 0.14056230629981326,
+            "opd_pv_waves_live": 0.7882109491265132,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.545123087101787,
+            "tangential": 0.18699258614744788,
+            "coverage_live": 0.8324324324324325,
+            "coverage_trace": 0.8594594594594595,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.36932914951206797,
+            "opd_rms_waves_no_nan": 0.36435228880148185,
+            "opd_pv_waves_live": 2.0454870027767575,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.0862796625265842,
+            "tangential": 0.13355030068419008,
+            "coverage_live": 0.2972972972972973,
+            "coverage_trace": 0.8243243243243243,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.45097117736629383,
+            "opd_rms_waves_no_nan": 2.679932444661449,
+            "opd_pv_waves_live": 1.7836268582245356,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/optimizer/candidates/emb5-mtf0-curvasp.json",
+    "name": "7P optimizer candidate · emb5-mtf0-curvasp",
+    "geometry": {
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.06472654782964149,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.4881528268849475,
+          "f_number": 1.839326581474122,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.06472654782964149,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.027661938634379504
+        },
+        "image_height": {
+          "image_height_real_mm": 5.159207981395,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 2.281849854118361,
+            "finite_all_rms_um": 2.281849854118361,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 5.666748667689745,
+            "finite_all_rms_um": 6.024464062644688,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.0043399547144580275
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 10.859850802412549,
+            "finite_all_rms_um": 10.397756628904434,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4369250620315528
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 14.57484638777229,
+            "finite_all_rms_um": 82.64423894937151,
+            "coverage_live": 0.6153846153846154,
+            "coverage_trace": 0.7472527472527473,
+            "coverage_clear": 0.6153846153846154,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4273237367495337
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 20.775804293498794,
+            "finite_all_rms_um": 144.80111215795256,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4342317948992809
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 44.463321140592655,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.6807019805039396
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.820280605011603,
+            "tangential": 0.8202806050116032,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.04302543720452392,
+            "opd_rms_waves_no_nan": 0.04302543720452392,
+            "opd_pv_waves_live": 0.16825008016625856,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.655593017122523,
+            "tangential": 0.4855627747071488,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.20220244285723812,
+            "opd_rms_waves_no_nan": 0.20220244285723812,
+            "opd_pv_waves_live": 1.1895277820883619,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.44743521243977236,
+            "tangential": 0.21438938071626523,
+            "coverage_live": 0.8405405405405405,
+            "coverage_trace": 0.8675675675675676,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.46508293019701036,
+            "opd_rms_waves_no_nan": 0.4583148719382058,
+            "opd_pv_waves_live": 2.421418574908397,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.059185996685797986,
+            "tangential": 0.1424263112327497,
+            "coverage_live": 0.3,
+            "coverage_trace": 0.827027027027027,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.5016170119433786,
+            "opd_rms_waves_no_nan": 2.7812223067392594,
+            "opd_pv_waves_live": 1.9986283672065754,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.5063035755111684,
+          "f_number": 1.8454097128071854,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.06472654782964149,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.01808101189295815
+        },
+        "image_height": {
+          "image_height_real_mm": 5.158925888310872,
+          "chief_ray_valid": true
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 2.947667077587941,
+            "finite_all_rms_um": 2.947667077587941,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.019688252647800608
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 5.523251680721032,
+            "finite_all_rms_um": 5.931009818446272,
+            "coverage_live": 0.9560439560439561,
+            "coverage_trace": 1.0,
+            "coverage_clear": 0.9560439560439561,
+            "strict": false,
+            "strict_no_nan": true,
+            "live_all": false,
+            "failure": "aperture",
+            "max_relative_excess": 0.00498641328570093
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 10.45258921251406,
+            "finite_all_rms_um": 10.030258673521935,
+            "coverage_live": 0.7032967032967034,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.7032967032967034,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4369250620315528
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 14.18970939597066,
+            "finite_all_rms_um": 85.85625787569359,
+            "coverage_live": 0.6153846153846154,
+            "coverage_trace": 0.7472527472527473,
+            "coverage_clear": 0.6153846153846154,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.4273237367495337
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 20.555851854334325,
+            "finite_all_rms_um": 150.15246739837283,
+            "coverage_live": 0.27472527472527475,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.27472527472527475,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.446629599633116
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 66.33893417314425,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.7692307692307693,
+            "coverage_clear": 0.04395604395604396,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.6823065560151338
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8137972656098194,
+            "tangential": 0.8137972656098194,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.029371431875683664,
+            "opd_rms_waves_no_nan": 0.029371431875683664,
+            "opd_pv_waves_live": 0.14058439281035673,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.7387524116443089,
+            "tangential": 0.5611478208740667,
+            "coverage_live": 0.9081081081081082,
+            "coverage_trace": 0.9081081081081082,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.13667950821260108,
+            "opd_rms_waves_no_nan": 0.13667950821260108,
+            "opd_pv_waves_live": 0.8126795612274688,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.5426401810471776,
+            "tangential": 0.20832828990505536,
+            "coverage_live": 0.8405405405405405,
+            "coverage_trace": 0.8675675675675676,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.37873657003709904,
+            "opd_rms_waves_no_nan": 0.3730718735528883,
+            "opd_pv_waves_live": 2.009718453481232,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.10496870554934032,
+            "tangential": 0.1584296026611588,
+            "coverage_live": 0.3,
+            "coverage_trace": 0.827027027027027,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.4341539617907464,
+            "opd_rms_waves_no_nan": 2.745819622031446,
+            "opd_pv_waves_live": 1.72945438078792,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "experiments/optimizer/candidates/usex3-mtf0-asp16.json",
+    "name": "7P optimizer candidate · usex3-mtf0-asp16",
+    "geometry": {
+      "ttl_mm": 6.1959526249176005,
+      "min_gap_mm": 0.02001409437264895,
+      "valid": true
+    },
+    "by_wavelength": {
+      "0.55": {
+        "wavelength_um": 0.55,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.518869219823108,
+          "f_number": 1.8496210247595561,
+          "ttl_mm": 6.1959526249176005,
+          "min_gap_mm": 0.02001409437264895,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.02402647697519203
+        },
+        "image_height": {
+          "image_height_real_mm": null,
+          "chief_ray_valid": false
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.023111457632081,
+            "finite_all_rms_um": 1.023111457632081,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.047619047619048116
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 16.688419629607246,
+            "finite_all_rms_um": 16.688419629607246,
+            "coverage_live": 0.8131868131868132,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.8131868131868132,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.1780207064634458
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 57.90397730577233,
+            "finite_all_rms_um": 57.90397730577233,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0014624525503679209
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 48.66873633748905,
+            "finite_all_rms_um": 78.59292091759171,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.18293521115911737
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 12.109485336952579,
+            "finite_all_rms_um": 10.572006732532934,
+            "coverage_live": 0.4835164835164835,
+            "coverage_trace": 0.6483516483516484,
+            "coverage_clear": 0.4835164835164835,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.31802721667975087
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": null,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.0,
+            "coverage_clear": 0.12087912087912088,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.5477394722313882
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8387037046606668,
+            "tangential": 0.8387037046606668,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.024209213080004413,
+            "opd_rms_waves_no_nan": 0.024209213080004413,
+            "opd_pv_waves_live": 0.11627885878404888,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.6944641034145778,
+            "tangential": 0.3446099718236336,
+            "coverage_live": 0.8945945945945946,
+            "coverage_trace": 0.8945945945945946,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.6819364663689287,
+            "opd_rms_waves_no_nan": 0.6819364663689287,
+            "opd_pv_waves_live": 3.259994405475843,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.2936195897552257,
+            "tangential": 0.20870966922426185,
+            "coverage_live": 0.8594594594594595,
+            "coverage_trace": 0.8594594594594595,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 1.0106872872115935,
+            "opd_rms_waves_no_nan": 1.0106872872115935,
+            "opd_pv_waves_live": 6.8035991600432695,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.6761295601397704,
+            "tangential": 0.4404133458922926,
+            "coverage_live": 0.3945945945945946,
+            "coverage_trace": 0.6,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.3954532881770344,
+            "opd_rms_waves_no_nan": 0.38549128324531856,
+            "opd_pv_waves_live": 1.3798648997529674,
+            "mtf_error": null
+          }
+        ]
+      },
+      "0.588": {
+        "wavelength_um": 0.588,
+        "robust_solver": true,
+        "first_order": {
+          "efl_mm": 5.527868880050027,
+          "f_number": 1.852637215234158,
+          "ttl_mm": 6.1959526249176005,
+          "min_gap_mm": 0.02001409437264895,
+          "geometry_valid": true,
+          "paraxial_focus_offset_mm": -0.018474264165294314
+        },
+        "image_height": {
+          "image_height_real_mm": null,
+          "chief_ray_valid": false
+        },
+        "error": null,
+        "spot": [
+          {
+            "field": 0.0,
+            "live_rms_um": 1.278809580476514,
+            "finite_all_rms_um": 1.278809580476514,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.047619047619048116
+          },
+          {
+            "field": 0.3,
+            "live_rms_um": 17.066933591352573,
+            "finite_all_rms_um": 17.066933591352573,
+            "coverage_live": 0.8131868131868132,
+            "coverage_trace": 0.8131868131868132,
+            "coverage_clear": 0.8131868131868132,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "max_relative_excess": 0.1780207064634458
+          },
+          {
+            "field": 0.5,
+            "live_rms_um": 59.43491629813989,
+            "finite_all_rms_um": 59.43491629813989,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "coverage_clear": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "max_relative_excess": -0.0009651274838441415
+          },
+          {
+            "field": 0.7,
+            "live_rms_um": 50.70980062637705,
+            "finite_all_rms_um": 82.15682852562173,
+            "coverage_live": 0.9340659340659341,
+            "coverage_trace": 0.9560439560439561,
+            "coverage_clear": 0.9340659340659341,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.29039668229773596
+          },
+          {
+            "field": 0.8,
+            "live_rms_um": 11.722662673748106,
+            "finite_all_rms_um": 10.21172089871533,
+            "coverage_live": 0.4835164835164835,
+            "coverage_trace": 0.6593406593406593,
+            "coverage_clear": 0.4835164835164835,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.2941062053018235
+          },
+          {
+            "field": 1.0,
+            "live_rms_um": null,
+            "finite_all_rms_um": 1255.3659162978333,
+            "coverage_live": 0.0,
+            "coverage_trace": 0.04395604395604396,
+            "coverage_clear": 0.12087912087912088,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "max_relative_excess": 0.5474504254060755
+          }
+        ],
+        "mtf": [
+          {
+            "field": 0.0,
+            "sagittal": 0.8126977999444811,
+            "tangential": 0.8126977999444811,
+            "coverage_live": 1.0,
+            "coverage_trace": 1.0,
+            "strict": true,
+            "strict_no_nan": true,
+            "live_all": true,
+            "failure": "none",
+            "opd_rms_waves_live": 0.033394620918040074,
+            "opd_rms_waves_no_nan": 0.033394620918040074,
+            "opd_pv_waves_live": 0.14459129555646558,
+            "mtf_error": null
+          },
+          {
+            "field": 0.3,
+            "sagittal": 0.6769619675196654,
+            "tangential": 0.36945145250009537,
+            "coverage_live": 0.8945945945945946,
+            "coverage_trace": 0.8945945945945946,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.5954815268785558,
+            "opd_rms_waves_no_nan": 0.5954815268785558,
+            "opd_pv_waves_live": 2.8692696332075,
+            "mtf_error": null
+          },
+          {
+            "field": 0.5,
+            "sagittal": 0.3189530304556551,
+            "tangential": 0.19697403718474565,
+            "coverage_live": 0.8594594594594595,
+            "coverage_trace": 0.8594594594594595,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "trace",
+            "opd_rms_waves_live": 0.8819778863174642,
+            "opd_rms_waves_no_nan": 0.8819778863174642,
+            "opd_pv_waves_live": 6.201743794059309,
+            "mtf_error": null
+          },
+          {
+            "field": 0.8,
+            "sagittal": 0.6240679020812616,
+            "tangential": 0.43343618177791327,
+            "coverage_live": 0.3945945945945946,
+            "coverage_trace": 0.5972972972972973,
+            "strict": false,
+            "strict_no_nan": false,
+            "live_all": false,
+            "failure": "both",
+            "opd_rms_waves_live": 0.39718926811749233,
+            "opd_rms_waves_no_nan": 0.7678709364320973,
+            "opd_pv_waves_live": 1.3385666748990033,
+            "mtf_error": null
+          }
+        ]
+      }
+    }
+  }
+]

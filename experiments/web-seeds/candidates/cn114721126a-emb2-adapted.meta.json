@@ -1,0 +1,111 @@
+{
+  "scale": 0.9863666274647394,
+  "raw_efl_555": 5.5884916413612515,
+  "raw_efl_588": 5.594896602165748,
+  "epd_mm": 2.9837837837837835,
+  "semis": [
+    1.65,
+    1.45,
+    1.42,
+    1.36,
+    1.48,
+    1.79,
+    1.98,
+    2.1,
+    2.43,
+    2.78,
+    3.18,
+    3.5491,
+    3.85,
+    4.7296
+  ],
+  "geometry": {
+    "ttl_mm": 6.736322935459251,
+    "min_gap_mm": 0.09291396454192391,
+    "gaps": [
+      {
+        "after": "S1",
+        "kind": "plastic",
+        "min_mm": 0.3661795656282934
+      },
+      {
+        "after": "S2",
+        "kind": "air",
+        "min_mm": 0.12579436139801345
+      },
+      {
+        "after": "S3",
+        "kind": "plastic",
+        "min_mm": 0.27618265569012707
+      },
+      {
+        "after": "S4",
+        "kind": "air",
+        "min_mm": 0.4144490063117586
+      },
+      {
+        "after": "S5",
+        "kind": "plastic",
+        "min_mm": 0.44893315512467596
+      },
+      {
+        "after": "S6",
+        "kind": "air",
+        "min_mm": 0.18574757967793748
+      },
+      {
+        "after": "S7",
+        "kind": "plastic",
+        "min_mm": 0.22686432431689005
+      },
+      {
+        "after": "S8",
+        "kind": "air",
+        "min_mm": 0.18415793156747998
+      },
+      {
+        "after": "S9",
+        "kind": "plastic",
+        "min_mm": 0.21421283118898954
+      },
+      {
+        "after": "S10",
+        "kind": "air",
+        "min_mm": 0.09291396454192391
+      },
+      {
+        "after": "S11",
+        "kind": "plastic",
+        "min_mm": 0.16234762530533797
+      },
+      {
+        "after": "S12",
+        "kind": "air",
+        "min_mm": 0.4348229331348674
+      },
+      {
+        "after": "S13",
+        "kind": "plastic",
+        "min_mm": 0.37876478494645993
+      },
+      {
+        "after": "S14",
+        "kind": "image_space",
+        "min_mm": 0.5615567322256785
+      }
+    ],
+    "valid": true
+  },
+  "paraxial": {
+    "efl_mm": 5.519999999999997,
+    "f_number": 1.8499999999999992,
+    "ttl_mm": 6.736322935459251,
+    "paraxial_focus_offset_mm": 0.01785310276799024,
+    "image_height_real_mm": null,
+    "mtf": [],
+    "notes": [
+      "Paraxial at 587.56 nm; not a real-ray or MTF analysis."
+    ]
+  },
+  "air_equiv_extra_unscaled_mm": 0.48943111404087014
+}

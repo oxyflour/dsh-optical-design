@@ -1,0 +1,152 @@
+{
+  "opt2 anchor semis": {
+    "area": {
+      "n": 313,
+      "finite": 41,
+      "live": 41,
+      "live_area_fraction": 0.13099041533546327,
+      "na_nominal": 0.270289179272297,
+      "na_effective": 0.09782467621717328,
+      "live_rms_um": 5.150878954196374,
+      "live_image_y_mean": 3.818883574177709,
+      "live_image_y_max": 3.8338295605635633
+    },
+    "hex": {
+      "n": 91,
+      "finite": 15,
+      "live": 15,
+      "live_frac": 0.16483516483516483,
+      "all_finite": false,
+      "live_rms_um": 7.491039510705374
+    },
+    "first_clip": {},
+    "first_nan": {
+      "S1": 34,
+      "S12": 238
+    }
+  },
+  "opt2 L1=1.90 only": {
+    "area": {
+      "n": 313,
+      "finite": 41,
+      "live": 0,
+      "live_area_fraction": 0.0,
+      "na_nominal": 0.270289179272297,
+      "na_effective": 0.0
+    },
+    "hex": {
+      "n": 91,
+      "finite": 15,
+      "live": 0,
+      "live_frac": 0.0,
+      "all_finite": false,
+      "live_rms_um": null
+    },
+    "first_clip": {
+      "S6": 34,
+      "S14": 41
+    },
+    "first_nan": {
+      "S1": 34,
+      "S12": 204
+    }
+  },
+  "opt2 all semis x1.2": {
+    "area": {
+      "n": 313,
+      "finite": 41,
+      "live": 10,
+      "live_area_fraction": 0.03194888178913738,
+      "na_nominal": 0.270289179272297,
+      "na_effective": 0.04831216399118263,
+      "live_rms_um": 4.627862989892429,
+      "live_image_y_mean": 3.824538655891147,
+      "live_image_y_max": 3.8338295605635633
+    },
+    "hex": {
+      "n": 91,
+      "finite": 15,
+      "live": 6,
+      "live_frac": 0.06593406593406594,
+      "all_finite": false,
+      "live_rms_um": 4.885701544924214
+    },
+    "first_clip": {
+      "S14": 31
+    },
+    "first_nan": {
+      "S1": 34,
+      "S12": 238
+    }
+  },
+  "opt2 semis domain-capped": {
+    "area": {
+      "n": 313,
+      "finite": 41,
+      "live": 41,
+      "live_area_fraction": 0.13099041533546327,
+      "na_nominal": 0.270289179272297,
+      "na_effective": 0.09782467621717328,
+      "live_rms_um": 5.150878954196374,
+      "live_image_y_mean": 3.818883574177709,
+      "live_image_y_max": 3.8338295605635633
+    },
+    "hex": {
+      "n": 91,
+      "finite": 15,
+      "live": 15,
+      "live_frac": 0.16483516483516483,
+      "all_finite": false,
+      "live_rms_um": 7.491039510705374
+    },
+    "first_clip": {},
+    "first_nan": {
+      "S1": 34,
+      "S12": 238
+    }
+  },
+  "geometry_opt2 all semis x1.2": {
+    "error": "conic sag outside real domain"
+  },
+  "geometry_opt2 semis domain-capped": {
+    "valid": false,
+    "min_gap_mm": -44919186325590.14,
+    "gaps": [
+      {
+        "after": "S1",
+        "kind": "plastic",
+        "min_mm": -0.22690114262668226
+      },
+      {
+        "after": "S2",
+        "kind": "air",
+        "min_mm": -0.08695635199422014
+      },
+      {
+        "after": "S4",
+        "kind": "air",
+        "min_mm": -22.164504513917336
+      },
+      {
+        "after": "S5",
+        "kind": "plastic",
+        "min_mm": -40000771992.283226
+      },
+      {
+        "after": "S6",
+        "kind": "air",
+        "min_mm": -44919186325590.14
+      },
+      {
+        "after": "S10",
+        "kind": "air",
+        "min_mm": -38842.81837501246
+      },
+      {
+        "after": "S12",
+        "kind": "air",
+        "min_mm": 0.06303483116110209
+      }
+    ]
+  }
+}

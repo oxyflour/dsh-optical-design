@@ -1,0 +1,22 @@
+﻿a4-fields5                           seed=7p-seed                          vars=a4                 mode=spot  wl=0.588 nv= 14 evals= 130 merit=   13540.4->    8546.1 axisS=0.03549539911645865
+a46-low                              seed=7p-seed                          vars=a46                mode=spot  wl=0.588 nv= 28 evals= 908 merit=    2414.6->     185.0 axisS=0.03281001993724692
+check-merit                          seed=7p-seed                          vars=curv               mode=spot  wl=0.588 nv= 14 evals=  30 merit=    2414.6->    1688.3 axisS=0.030571173653668654
+curv-low                             seed=7p-seed                          vars=curv               mode=spot  wl=0.588 nv= 14 evals= 418 merit=    2414.6->     270.1 axisS=0.017251070289080392
+curv-tight                           seed=7p-seed                          vars=curv               mode=spot  wl=0.588 nv= 14 evals= 302 merit=   13540.4->   10365.5 axisS=0.03438469960933285
+curv_a4-low                          seed=7p-seed                          vars=curv_a4            mode=spot  wl=0.588 nv= 28 evals=1048 merit=    2414.6->     141.6 axisS=0.05613790499687035
+curv_conic-low                       seed=7p-seed                          vars=curv_conic         mode=spot  wl=0.588 nv= 28 evals= 880 merit=    2414.6->     242.2 axisS=0.01701890664783951
+emb5-mtf0-asp16                      seed=ep4148478b1-emb5-anchor          vars=asphere16          mode=mtf   wl=0.588 nv= 35 evals= 725 merit=      65.5->       3.7 axisS=0.8023586380102832
+emb5-mtf0-curvasp                    seed=ep4148478b1-emb5-anchor          vars=curv_asphere16     mode=mtf   wl=0.588 nv= 26 evals= 571 merit=      65.5->       2.2 axisS=0.8137972656098194
+ep2opt2-wl550-mtf                    seed=ep4148478b1-emb2-opt2            vars=a468_sel           mode=mtf   wl=0.55  nv= 15 evals= 105 merit=    1386.4->    1035.0 axisS=0.8316378560266398
+ep2opt2-wl550-mtf-highA              seed=ep4148478b1-emb2-opt2            vars=asphere_high       mode=mtf   wl=0.55  nv= 28 evals=  60 merit=       5.4->       2.2 axisS=0.8378192917319883
+opt2-a46-all                         seed=a46-low                          vars=a46                mode=spot  wl=0.588 nv= 28 evals= 156 merit=  583268.7->    6102.2 axisS=0.03281001993829168
+opt2-ca4-all                         seed=curv_a4-low                      vars=curv_a4            mode=spot  wl=0.588 nv= 28 evals=  67 merit=    6807.1->    6137.0 axisS=0.05875997997098725
+opt2-ca4-thick                       seed=curv_a4-low                      vars=curv_thick         mode=spot  wl=0.588 nv= 28 evals=  67 merit=    6807.1->    6045.7 axisS=0.0020665419742439193
+opt2-curv-all                        seed=curv-low                         vars=curv               mode=spot  wl=0.588 nv= 14 evals= 648 merit= 3222947.3->    7350.6 axisS=0.01904822077893738
+opt3-a46-all                         seed=a46-low                          vars=a46                mode=spot  wl=0.588 nv= 28 evals= 151 merit=    6272.1->    5981.1 axisS=0.03280368918204983
+opt3-ca4-all                         seed=curv_a4-low                      vars=curv_a4            mode=spot  wl=0.588 nv= 28 evals= 151 merit=    6529.3->    6152.2 axisS=0.05613791587440549
+opt3-ca4-thick                       seed=curv_a4-low                      vars=curv_thick         mode=spot  wl=0.588 nv= 28 evals= 123 merit=    6529.3->    6016.4 axisS=0.01552832007594241
+opt3-curv-all                        seed=curv-low                         vars=curv               mode=spot  wl=0.588 nv= 14 evals= 299 merit=    9635.3->    4473.2 axisS=0.028648683743862362
+smoke-curv                           seed=7p-seed                          vars=curv               mode=spot  wl=0.588 nv= 14 evals= 197 merit=    3994.1->    1832.2 axisS=0.025064045550284696
+test-emb5-mtf0                       seed=ep4148478b1-emb5-anchor          vars=asphere16          mode=mtf   wl=0.588 nv= 35 evals=  37 merit=      65.5->      65.5 axisS=0.7083099032514225
+usex3-mtf0-asp16                     seed=ex3-field08                      vars=asphere16          mode=mtf   wl=0.588 nv= 35 evals= 690 merit=    2508.1->    2501.9 axisS=0.8126977999444811

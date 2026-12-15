@@ -1,0 +1,1771 @@
+{
+  "name": "curv_conic-low",
+  "seed": "7p-seed",
+  "seed_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\examples\\7p-seed.json",
+  "varset": "curv_conic",
+  "mode": "spot",
+  "n_variables": 28,
+  "spot_fields": [
+    0.0,
+    0.3,
+    0.5
+  ],
+  "mtf_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "mtf_grid": 16,
+  "max_nfev": 40,
+  "max_nfev_effective": 40,
+  "weights": {
+    "efl": 0.02,
+    "fno": 0.015,
+    "ttl": 0.01,
+    "focus": 0.02,
+    "ih": 0.1,
+    "geo": 0.003,
+    "spot": 10.0,
+    "coverage": 0.05,
+    "aperture": 0.1,
+    "mtf": 0.03
+  },
+  "residual_names": [
+    "efl",
+    "fno",
+    "ttl",
+    "focus",
+    "ih",
+    "geo",
+    "spot[0.0]",
+    "cov[0.0]",
+    "apx[0.0]",
+    "spot[0.3]",
+    "cov[0.3]",
+    "apx[0.3]",
+    "spot[0.5]",
+    "cov[0.5]",
+    "apx[0.5]"
+  ],
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "curvature",
+      "raw0": 0.228202838,
+      "scale": 0.0684608514,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 1,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 2,
+      "parameter": "curvature",
+      "raw0": -0.195719473,
+      "scale": 0.058715841899999996,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 2,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "raw0": -0.080573443,
+      "scale": 0.024172032899999998,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 3,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 4,
+      "parameter": "curvature",
+      "raw0": 0.010029282,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 4,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 5,
+      "parameter": "curvature",
+      "raw0": 0.122197283,
+      "scale": 0.0366591849,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 5,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 6,
+      "parameter": "curvature",
+      "raw0": 0.014724574,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 6,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "raw0": -0.060200467,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 7,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 8,
+      "parameter": "curvature",
+      "raw0": 0.035325697,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 8,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 9,
+      "parameter": "curvature",
+      "raw0": 0.054440774,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 9,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 10,
+      "parameter": "curvature",
+      "raw0": 0.019551305,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 10,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "raw0": -0.023052245,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 11,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 12,
+      "parameter": "curvature",
+      "raw0": 0.03998289,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 12,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "raw0": 0.029255673,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 13,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    },
+    {
+      "surface": 14,
+      "parameter": "curvature",
+      "raw0": -0.002513575,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 14,
+      "parameter": "conic",
+      "raw0": -1.0,
+      "scale": 1.0,
+      "zmin": -2.5,
+      "zmax": 2.5
+    }
+  ],
+  "initial_merit": 2414.620162086445,
+  "best_merit": 242.23311467333033,
+  "initial_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.499012744659889,
+      "f_number": 1.849667923203781,
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.0550000015625,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.000806491076988427
+    },
+    "image_height": {
+      "image_height_real_mm": 4.5667690948704065,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 69.67040210807266,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 180.78513430246215,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09614796779306567,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 447.5435504911487,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.083684406453154,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 721.5546000727277,
+        "n_rays": 91,
+        "n_valid": 83,
+        "coverage": 0.9120879120879121,
+        "coverage_trace": 0.9120879120879121,
+        "coverage_clear": 0.978021978021978,
+        "max_relative_excess": 0.05699372925842261,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "trace"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 651.1968924241673,
+        "n_rays": 91,
+        "n_valid": 53,
+        "coverage": 0.5824175824175825,
+        "coverage_trace": 0.6263736263736264,
+        "coverage_clear": 0.8681318681318682,
+        "max_relative_excess": 0.2375136860105138,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.062315513045241584,
+        "tangential": 0.06231551304524135,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.043986442530817946,
+        "tangential": 0.03175107785488319,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.023590847370282407,
+        "tangential": 0.05327577997381809,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.02070271650896521,
+        "tangential": 0.0463647877439866,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 632,
+        "coverage": 0.8540540540540541,
+        "coverage_trace": 0.8648648648648649,
+        "coverage_clear": 0.9594594594594594,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "elapsed_s": 2.0064206999959424
+  },
+  "final_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.490829429280375,
+      "f_number": 1.8469153534852174,
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.019724042959700205,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": 0.04681708918573147
+    },
+    "image_height": {
+      "image_height_real_mm": 4.927456858424824,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 84.00985182144544,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 37.02849595422923,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 120.36618325213668,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09067658876316298,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 386.14973360354105,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.07907494214486177,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 594.7042871756356,
+        "n_rays": 91,
+        "n_valid": 45,
+        "coverage": 0.4945054945054945,
+        "coverage_trace": 0.6043956043956044,
+        "coverage_clear": 0.8571428571428571,
+        "max_relative_excess": 0.30597911005912004,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.01701890664783951,
+        "tangential": 0.017018906647839588,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.03163675701248471,
+        "tangential": 0.03154473891039719,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.05025012676957615,
+        "tangential": 0.12146060756855924,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.052789690964022626,
+        "tangential": 0.03942611280272103,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 728,
+        "coverage": 0.9837837837837838,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9837837837837838,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "failure": "aperture"
+      }
+    ],
+    "elapsed_s": 0.8674398999428377
+  },
+  "scipy": {
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 40,
+    "njev": null,
+    "fun_norm_sq": 242.23324729544467,
+    "optimality": 2.9318781557681244,
+    "x": [
+      1.5056136290937723,
+      -0.3882647701782761,
+      1.999999967380178,
+      1.8644328788227849,
+      1.3747544672133367,
+      -2.4986864048424287,
+      1.9468354847039522,
+      2.4939385519155537,
+      -1.9987582276710167,
+      -2.49691797581416,
+      -1.999034399953441,
+      -2.499999360393585,
+      1.9989327311753597,
+      2.499573255360876,
+      1.9826979729472056,
+      2.4999993349734857,
+      1.9909841861914388,
+      -2.499997711163521,
+      -1.8185450785888684,
+      -2.4196436994339097,
+      -1.8110686223697194,
+      2.4999982834695444,
+      -1.3426159682558783,
+      2.499983964281466,
+      1.9991395547346842,
+      -2.4836119229379165,
+      0.37318157270748337,
+      1.8678792618203433
+    ],
+    "success": false
+  },
+  "evaluations": 880,
+  "invalid": 0,
+  "elapsed_s": 91.86896220000926,
+  "best_z": [
+    1.5056136290937723,
+    -0.3882647701782761,
+    1.999999967380178,
+    1.8644328788227849,
+    1.3747544672133367,
+    -2.4986864048424287,
+    1.9468354847039522,
+    2.4939385519155537,
+    -1.9987582276710167,
+    -2.49691797581416,
+    -1.999034399953441,
+    -2.499999360393585,
+    1.9989327311753597,
+    2.499573255360876,
+    1.9827177999269352,
+    2.4999993349734857,
+    1.9909841861914388,
+    -2.499997711163521,
+    -1.8185450785888684,
+    -2.4196436994339097,
+    -1.8110686223697194,
+    2.4999982834695444,
+    -1.3426159682558783,
+    2.499983964281466,
+    1.9991395547346842,
+    -2.4836119229379165,
+    0.37318157270748337,
+    1.8678792618203433
+  ],
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\optimizer\\candidates\\curv_conic-low.json",
+  "history_summary": [
+    {
+      "eval": 1,
+      "merit": 2414.620162086445,
+      "best_merit": 2414.620162086445
+    },
+    {
+      "eval": 5,
+      "merit": 2414.620170976029,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 9,
+      "merit": 2414.620162086134,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 13,
+      "merit": 2414.620162085899,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 17,
+      "merit": 2414.6201620794454,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 21,
+      "merit": 2414.620162086113,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 25,
+      "merit": 2414.620162096837,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 29,
+      "merit": 2414.620162086441,
+      "best_merit": 2414.6200798488226
+    },
+    {
+      "eval": 33,
+      "merit": 1570.0211792766595,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 37,
+      "merit": 1570.023177586202,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 41,
+      "merit": 1570.0232178827005,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 45,
+      "merit": 1570.02319168148,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 49,
+      "merit": 1570.0231300402534,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 53,
+      "merit": 1570.0230320568435,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 57,
+      "merit": 1570.0231113189425,
+      "best_merit": 1570.0211792766595
+    },
+    {
+      "eval": 61,
+      "merit": 907.78408959639,
+      "best_merit": 907.78408959639
+    },
+    {
+      "eval": 65,
+      "merit": 907.785498592611,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 69,
+      "merit": 907.785458430664,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 73,
+      "merit": 907.7855301432069,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 77,
+      "merit": 907.7855319423727,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 81,
+      "merit": 907.7855397601772,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 85,
+      "merit": 907.7855398898141,
+      "best_merit": 907.7838945402226
+    },
+    {
+      "eval": 89,
+      "merit": 527.8707709738253,
+      "best_merit": 527.8707709738253
+    },
+    {
+      "eval": 93,
+      "merit": 527.8713292767,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 97,
+      "merit": 527.8712596276353,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 101,
+      "merit": 527.8712165142495,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 105,
+      "merit": 527.8712394046929,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 109,
+      "merit": 527.8712473032896,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 113,
+      "merit": 527.8712154779003,
+      "best_merit": 527.8705672689862
+    },
+    {
+      "eval": 117,
+      "merit": 373.87614852775516,
+      "best_merit": 373.87614852775516
+    },
+    {
+      "eval": 121,
+      "merit": 373.8762075950739,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 125,
+      "merit": 373.8761485282798,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 129,
+      "merit": 373.8761485174052,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 133,
+      "merit": 373.8761453011589,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 137,
+      "merit": 373.8761483192202,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 141,
+      "merit": 373.876144556506,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 145,
+      "merit": 373.87614853125183,
+      "best_merit": 373.8753143177408
+    },
+    {
+      "eval": 149,
+      "merit": 308.5028546515583,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 153,
+      "merit": 308.50666745033413,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 157,
+      "merit": 308.5066214772171,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 161,
+      "merit": 308.506229472441,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 165,
+      "merit": 308.5063910852216,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 169,
+      "merit": 308.50637872930304,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 173,
+      "merit": 308.50516345315253,
+      "best_merit": 308.5028546515583
+    },
+    {
+      "eval": 177,
+      "merit": 286.05203077242606,
+      "best_merit": 286.05203077242606
+    },
+    {
+      "eval": 181,
+      "merit": 286.05203781603336,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 185,
+      "merit": 286.052040075925,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 189,
+      "merit": 286.0520403625629,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 193,
+      "merit": 286.0520132240518,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 197,
+      "merit": 286.0520409598115,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 201,
+      "merit": 286.051635797163,
+      "best_merit": 286.05003343925506
+    },
+    {
+      "eval": 205,
+      "merit": 279.9005160766261,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 209,
+      "merit": 279.90079862396766,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 213,
+      "merit": 279.90079768093057,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 217,
+      "merit": 279.900821327816,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 221,
+      "merit": 279.90087367693155,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 225,
+      "merit": 279.90086052978654,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 229,
+      "merit": 279.90327904987555,
+      "best_merit": 279.9005160766261
+    },
+    {
+      "eval": 233,
+      "merit": 275.6967257702906,
+      "best_merit": 275.6967257702906
+    },
+    {
+      "eval": 237,
+      "merit": 275.696719087105,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 241,
+      "merit": 275.6967257702903,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 245,
+      "merit": 275.69672576933897,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 249,
+      "merit": 275.6967172372668,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 253,
+      "merit": 275.69672567566033,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 257,
+      "merit": 275.6967216180131,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 261,
+      "merit": 275.69672577471505,
+      "best_merit": 275.69623005066694
+    },
+    {
+      "eval": 265,
+      "merit": 272.5299936888267,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 269,
+      "merit": 272.5301139215393,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 273,
+      "merit": 272.5301126264892,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 277,
+      "merit": 272.5300765131845,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 281,
+      "merit": 272.5301250556997,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 285,
+      "merit": 272.53013120654145,
+      "best_merit": 272.52979240747163
+    },
+    {
+      "eval": 289,
+      "merit": 272.529762464083,
+      "best_merit": 272.529762464083
+    },
+    {
+      "eval": 293,
+      "merit": 266.416006044392,
+      "best_merit": 266.4159617943443
+    },
+    {
+      "eval": 297,
+      "merit": 266.4159581751019,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 301,
+      "merit": 266.4159596348104,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 305,
+      "merit": 266.415961276542,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 309,
+      "merit": 266.4159316148288,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 313,
+      "merit": 266.4159595338423,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 317,
+      "merit": 266.41578810433805,
+      "best_merit": 266.4150084064813
+    },
+    {
+      "eval": 321,
+      "merit": 265.759012651828,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 325,
+      "merit": 265.7593653048072,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 329,
+      "merit": 265.7594721893814,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 333,
+      "merit": 265.7593876480163,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 337,
+      "merit": 265.7594720872471,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 341,
+      "merit": 265.75947021506767,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 345,
+      "merit": 265.7593970931364,
+      "best_merit": 265.759012651828
+    },
+    {
+      "eval": 349,
+      "merit": 261.8205587716381,
+      "best_merit": 261.8205587716381
+    },
+    {
+      "eval": 353,
+      "merit": 261.8205583831909,
+      "best_merit": 261.82053580449775
+    },
+    {
+      "eval": 357,
+      "merit": 261.8205587988635,
+      "best_merit": 261.82006387996614
+    },
+    {
+      "eval": 361,
+      "merit": 261.82055813733007,
+      "best_merit": 261.81934796640564
+    },
+    {
+      "eval": 365,
+      "merit": 261.8205409128976,
+      "best_merit": 261.81934796640564
+    },
+    {
+      "eval": 369,
+      "merit": 261.82055877145234,
+      "best_merit": 261.81934796640564
+    },
+    {
+      "eval": 373,
+      "merit": 261.82055153601976,
+      "best_merit": 261.81934796640564
+    },
+    {
+      "eval": 377,
+      "merit": 261.8205587726509,
+      "best_merit": 261.81934796640564
+    },
+    {
+      "eval": 381,
+      "merit": 261.02949103291314,
+      "best_merit": 261.0266108527214
+    },
+    {
+      "eval": 385,
+      "merit": 261.02615176010477,
+      "best_merit": 261.02615176010477
+    },
+    {
+      "eval": 389,
+      "merit": 261.0271046181729,
+      "best_merit": 261.02545691188755
+    },
+    {
+      "eval": 393,
+      "merit": 261.026340000389,
+      "best_merit": 261.02545691188755
+    },
+    {
+      "eval": 397,
+      "merit": 261.0267641011094,
+      "best_merit": 261.02545691188755
+    },
+    {
+      "eval": 401,
+      "merit": 261.02665619359425,
+      "best_merit": 261.02545691188755
+    },
+    {
+      "eval": 405,
+      "merit": 261.02658707659083,
+      "best_merit": 261.02545691188755
+    },
+    {
+      "eval": 409,
+      "merit": 260.36840070640255,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 413,
+      "merit": 260.36837055071027,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 417,
+      "merit": 260.3683712572622,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 421,
+      "merit": 260.3683730982503,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 425,
+      "merit": 260.3683262938703,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 429,
+      "merit": 260.36837003171877,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 433,
+      "merit": 260.3683603417056,
+      "best_merit": 260.36811231233304
+    },
+    {
+      "eval": 437,
+      "merit": 255.26236644642523,
+      "best_merit": 255.26236644642523
+    },
+    {
+      "eval": 441,
+      "merit": 255.26247513784128,
+      "best_merit": 255.26236644642523
+    },
+    {
+      "eval": 445,
+      "merit": 255.26235040259195,
+      "best_merit": 255.26235040259195
+    },
+    {
+      "eval": 449,
+      "merit": 255.26247769892757,
+      "best_merit": 255.26235040259195
+    },
+    {
+      "eval": 453,
+      "merit": 255.26246749799145,
+      "best_merit": 255.26235040259195
+    },
+    {
+      "eval": 457,
+      "merit": 255.26247648549437,
+      "best_merit": 255.26235040259195
+    },
+    {
+      "eval": 461,
+      "merit": 255.26232020365106,
+      "best_merit": 255.26232020365106
+    },
+    {
+      "eval": 465,
+      "merit": 286.7423678325112,
+      "best_merit": 255.26232020365106
+    },
+    {
+      "eval": 469,
+      "merit": 252.9194203236917,
+      "best_merit": 252.91865205252748
+    },
+    {
+      "eval": 473,
+      "merit": 252.91856919510178,
+      "best_merit": 252.91856919510178
+    },
+    {
+      "eval": 477,
+      "merit": 252.9186435254973,
+      "best_merit": 252.91849414784664
+    },
+    {
+      "eval": 481,
+      "merit": 252.91855833461784,
+      "best_merit": 252.91849414784664
+    },
+    {
+      "eval": 485,
+      "merit": 252.91865268349846,
+      "best_merit": 252.91849414784664
+    },
+    {
+      "eval": 489,
+      "merit": 252.91866095034862,
+      "best_merit": 252.91849414784664
+    },
+    {
+      "eval": 493,
+      "merit": 252.9186612478269,
+      "best_merit": 252.91840809058633
+    },
+    {
+      "eval": 497,
+      "merit": 249.1083291514738,
+      "best_merit": 249.10832688746842
+    },
+    {
+      "eval": 501,
+      "merit": 249.1083247896726,
+      "best_merit": 249.10831891023005
+    },
+    {
+      "eval": 505,
+      "merit": 249.1083244905019,
+      "best_merit": 249.10821861948023
+    },
+    {
+      "eval": 509,
+      "merit": 249.1083263967552,
+      "best_merit": 249.10821861948023
+    },
+    {
+      "eval": 513,
+      "merit": 249.10824322925356,
+      "best_merit": 249.10821000365732
+    },
+    {
+      "eval": 517,
+      "merit": 249.10831945140242,
+      "best_merit": 249.10821000365732
+    },
+    {
+      "eval": 521,
+      "merit": 249.10832231967504,
+      "best_merit": 249.1080930162175
+    },
+    {
+      "eval": 525,
+      "merit": 248.49828593395364,
+      "best_merit": 248.4981642013463
+    },
+    {
+      "eval": 529,
+      "merit": 248.49818592654697,
+      "best_merit": 248.49815706072712
+    },
+    {
+      "eval": 533,
+      "merit": 248.49803270386735,
+      "best_merit": 248.49803270386735
+    },
+    {
+      "eval": 537,
+      "merit": 248.49811834504027,
+      "best_merit": 248.49803270386735
+    },
+    {
+      "eval": 541,
+      "merit": 248.50104353369193,
+      "best_merit": 248.49801522046053
+    },
+    {
+      "eval": 545,
+      "merit": 248.49815153049022,
+      "best_merit": 248.49801522046053
+    },
+    {
+      "eval": 549,
+      "merit": 248.49840686303494,
+      "best_merit": 248.49801522046053
+    },
+    {
+      "eval": 553,
+      "merit": 10241.675184888967,
+      "best_merit": 248.49801522046053
+    },
+    {
+      "eval": 557,
+      "merit": 243.20726477220472,
+      "best_merit": 243.20668273371956
+    },
+    {
+      "eval": 561,
+      "merit": 243.20663416908747,
+      "best_merit": 243.20663416908747
+    },
+    {
+      "eval": 565,
+      "merit": 243.20663147748417,
+      "best_merit": 243.2066303327253
+    },
+    {
+      "eval": 569,
+      "merit": 243.20657293707524,
+      "best_merit": 243.20657293707524
+    },
+    {
+      "eval": 573,
+      "merit": 243.20662136981815,
+      "best_merit": 243.206548325987
+    },
+    {
+      "eval": 577,
+      "merit": 243.20665239118057,
+      "best_merit": 243.206548325987
+    },
+    {
+      "eval": 581,
+      "merit": 243.20625167359648,
+      "best_merit": 243.20480813744769
+    },
+    {
+      "eval": 585,
+      "merit": 242.3884245118922,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 589,
+      "merit": 242.38842101737006,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 593,
+      "merit": 242.38842040389153,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 597,
+      "merit": 242.38842222254107,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 601,
+      "merit": 242.3885235279687,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 605,
+      "merit": 242.38844096110677,
+      "best_merit": 242.38828466845194
+    },
+    {
+      "eval": 609,
+      "merit": 242.38842319293562,
+      "best_merit": 242.38816567634078
+    },
+    {
+      "eval": 613,
+      "merit": 242.34824888365353,
+      "best_merit": 242.34824888365353
+    },
+    {
+      "eval": 617,
+      "merit": 242.34824643352553,
+      "best_merit": 242.34822557069654
+    },
+    {
+      "eval": 621,
+      "merit": 242.348248155237,
+      "best_merit": 242.34819066585248
+    },
+    {
+      "eval": 625,
+      "merit": 242.34824943171907,
+      "best_merit": 242.3481826667052
+    },
+    {
+      "eval": 629,
+      "merit": 242.34829049565042,
+      "best_merit": 242.3481291919693
+    },
+    {
+      "eval": 633,
+      "merit": 242.34824851820633,
+      "best_merit": 242.34809847398373
+    },
+    {
+      "eval": 637,
+      "merit": 242.34824910115069,
+      "best_merit": 242.34809847398373
+    },
+    {
+      "eval": 641,
+      "merit": 242.348248874509,
+      "best_merit": 242.34809847398373
+    },
+    {
+      "eval": 645,
+      "merit": 242.28030792413898,
+      "best_merit": 242.27969348384383
+    },
+    {
+      "eval": 649,
+      "merit": 242.27961917980815,
+      "best_merit": 242.27961917980815
+    },
+    {
+      "eval": 653,
+      "merit": 242.27963957586908,
+      "best_merit": 242.27960885858553
+    },
+    {
+      "eval": 657,
+      "merit": 242.279562132176,
+      "best_merit": 242.279562132176
+    },
+    {
+      "eval": 661,
+      "merit": 242.27977857929125,
+      "best_merit": 242.279562132176
+    },
+    {
+      "eval": 665,
+      "merit": 242.27965279494478,
+      "best_merit": 242.279562132176
+    },
+    {
+      "eval": 669,
+      "merit": 242.27970301178365,
+      "best_merit": 242.27944772790156
+    },
+    {
+      "eval": 673,
+      "merit": 242.26804037296864,
+      "best_merit": 242.26802920939716
+    },
+    {
+      "eval": 677,
+      "merit": 242.268014820745,
+      "best_merit": 242.268014820745
+    },
+    {
+      "eval": 681,
+      "merit": 242.26794753722302,
+      "best_merit": 242.26794753722302
+    },
+    {
+      "eval": 685,
+      "merit": 242.26796033392637,
+      "best_merit": 242.26794753722302
+    },
+    {
+      "eval": 689,
+      "merit": 242.26788762928578,
+      "best_merit": 242.26788762928578
+    },
+    {
+      "eval": 693,
+      "merit": 242.26802497832128,
+      "best_merit": 242.26788762928578
+    },
+    {
+      "eval": 697,
+      "merit": 242.26812249615065,
+      "best_merit": 242.26788762928578
+    },
+    {
+      "eval": 701,
+      "merit": 242.23400623585388,
+      "best_merit": 242.23400623585388
+    },
+    {
+      "eval": 705,
+      "merit": 242.2340037324795,
+      "best_merit": 242.2340037324795
+    },
+    {
+      "eval": 709,
+      "merit": 242.23400551352375,
+      "best_merit": 242.23393361554668
+    },
+    {
+      "eval": 713,
+      "merit": 242.2340067838532,
+      "best_merit": 242.23392294271736
+    },
+    {
+      "eval": 717,
+      "merit": 242.2340479182571,
+      "best_merit": 242.23387330369684
+    },
+    {
+      "eval": 721,
+      "merit": 242.23400577077342,
+      "best_merit": 242.23387330369684
+    },
+    {
+      "eval": 725,
+      "merit": 242.23400644240644,
+      "best_merit": 242.23387330369684
+    },
+    {
+      "eval": 729,
+      "merit": 242.23400623435725,
+      "best_merit": 242.23376130975709
+    },
+    {
+      "eval": 733,
+      "merit": 242.23326124330293,
+      "best_merit": 242.23326124330293
+    },
+    {
+      "eval": 737,
+      "merit": 242.23325873845164,
+      "best_merit": 242.23325873845164
+    },
+    {
+      "eval": 741,
+      "merit": 242.23326052122644,
+      "best_merit": 242.23318913424444
+    },
+    {
+      "eval": 745,
+      "merit": 242.23326179128046,
+      "best_merit": 242.2331786914528
+    },
+    {
+      "eval": 749,
+      "merit": 242.23330292529334,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 753,
+      "merit": 242.23326078244165,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 757,
+      "merit": 242.23326144975485,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 761,
+      "merit": 242.23326124180716,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 765,
+      "merit": 242.23325755912873,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 769,
+      "merit": 242.2332550542343,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 773,
+      "merit": 242.23325683706116,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 777,
+      "merit": 242.23325810710628,
+      "best_merit": 242.2331286070219
+    },
+    {
+      "eval": 781,
+      "merit": 242.23329924110618,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 785,
+      "merit": 242.23325719609596,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 789,
+      "merit": 242.23325776557775,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 793,
+      "merit": 242.2332575508126,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 797,
+      "merit": 242.2338547866566,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 801,
+      "merit": 242.23318232715212,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 805,
+      "merit": 242.233199955944,
+      "best_merit": 242.23312493189238
+    },
+    {
+      "eval": 809,
+      "merit": 242.23312179194915,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 813,
+      "merit": 242.2332837847389,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 817,
+      "merit": 242.23321457367234,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 821,
+      "merit": 242.23324338066845,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 825,
+      "merit": 242.2332513374492,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 829,
+      "merit": 242.23324931282252,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 833,
+      "merit": 242.2332486480641,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 837,
+      "merit": 242.23325048476624,
+      "best_merit": 242.23312179194915
+    },
+    {
+      "eval": 841,
+      "merit": 242.2333233135929,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 845,
+      "merit": 242.2332693012361,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 849,
+      "merit": 242.23323147243565,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 853,
+      "merit": 242.23325639398752,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 857,
+      "merit": 242.23323287593786,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 861,
+      "merit": 242.23316477949686,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 865,
+      "merit": 242.2331793095355,
+      "best_merit": 242.23311832553355
+    },
+    {
+      "eval": 869,
+      "merit": 242.23319536468435,
+      "best_merit": 242.23311467333033
+    },
+    {
+      "eval": 873,
+      "merit": 242.2332421454965,
+      "best_merit": 242.23311467333033
+    },
+    {
+      "eval": 877,
+      "merit": 242.2332103807722,
+      "best_merit": 242.23311467333033
+    }
+  ],
+  "note": "No claim of reaching the target; strict and tolerant metrics are reported separately."
+}

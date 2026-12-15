@@ -1,0 +1,5 @@
+﻿{
+  "ok": false,
+  "http_status": 400,
+  "error": "{\"error\":\"non-finite optical result (invalid ray or system)\",\"ok\":false}"
+}

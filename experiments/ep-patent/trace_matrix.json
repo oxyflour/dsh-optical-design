@@ -1,0 +1,290 @@
+[
+  {
+    "embodiment": 1,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 91,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 79,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 81,
+        "unvignetted_at_image": 77,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.7": {
+        "finite_at_image": 74,
+        "unvignetted_at_image": 70,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 11,
+        "unvignetted_at_image": 11,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 2,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 91,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 79,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 83,
+        "unvignetted_at_image": 76,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.7": {
+        "finite_at_image": 74,
+        "unvignetted_at_image": 68,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 13,
+        "unvignetted_at_image": 11,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 3,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 91,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 79,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 81,
+        "unvignetted_at_image": 76,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.7": {
+        "finite_at_image": 74,
+        "unvignetted_at_image": 68,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 11,
+        "unvignetted_at_image": 11,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 4,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 61,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 85,
+        "unvignetted_at_image": 73,
+        "first_surface_with_failed_ray": 3
+      },
+      "0.5": {
+        "finite_at_image": 79,
+        "unvignetted_at_image": 72,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.7": {
+        "finite_at_image": 72,
+        "unvignetted_at_image": 66,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 9,
+        "unvignetted_at_image": 9,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.3
+  },
+  {
+    "embodiment": 5,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 91,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 77,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 83,
+        "unvignetted_at_image": 77,
+        "first_surface_with_failed_ray": 3
+      },
+      "0.7": {
+        "finite_at_image": 76,
+        "unvignetted_at_image": 68,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 22,
+        "unvignetted_at_image": 19,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 6,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 85,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 75,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 81,
+        "unvignetted_at_image": 75,
+        "first_surface_with_failed_ray": 3
+      },
+      "0.7": {
+        "finite_at_image": 72,
+        "unvignetted_at_image": 68,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 23,
+        "unvignetted_at_image": 21,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 7,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 91,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 81,
+        "first_surface_with_failed_ray": null
+      },
+      "0.5": {
+        "finite_at_image": 85,
+        "unvignetted_at_image": 79,
+        "first_surface_with_failed_ray": 3
+      },
+      "0.7": {
+        "finite_at_image": 78,
+        "unvignetted_at_image": 70,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 11,
+        "unvignetted_at_image": 11,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.5
+  },
+  {
+    "embodiment": 8,
+    "fields": {
+      "0.0": {
+        "finite_at_image": 91,
+        "unvignetted_at_image": 85,
+        "first_surface_with_failed_ray": null
+      },
+      "0.3": {
+        "finite_at_image": 83,
+        "unvignetted_at_image": 75,
+        "first_surface_with_failed_ray": 3
+      },
+      "0.5": {
+        "finite_at_image": 79,
+        "unvignetted_at_image": 75,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.7": {
+        "finite_at_image": 75,
+        "unvignetted_at_image": 68,
+        "first_surface_with_failed_ray": 1
+      },
+      "0.8": {
+        "finite_at_image": 15,
+        "unvignetted_at_image": 13,
+        "first_surface_with_failed_ray": 1
+      },
+      "1.0": {
+        "finite_at_image": 0,
+        "unvignetted_at_image": 0,
+        "first_surface_with_failed_ray": 1
+      }
+    },
+    "engine_spot_first_failing_field": 0.3
+  }
+]

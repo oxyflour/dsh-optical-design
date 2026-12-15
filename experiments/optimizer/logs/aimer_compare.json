@@ -1,0 +1,1161 @@
+[
+  {
+    "name": "7P mobile · synthetic seed",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 69.67040210807265,
+          "live_rms_um": 69.67040210807265,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 69.67040210807265,
+          "live_rms_um": 69.67040210807265,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 69.67040210807265,
+          "live_rms_um": 69.67040210807265,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 69.67040210807266,
+          "live_rms_um": 69.67040210807266,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 167.8532114040774,
+          "live_rms_um": 167.8532114040774,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 180.78511306177543,
+          "live_rms_um": 180.78511306177543,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 180.785113039284,
+          "live_rms_um": 180.785113039284,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 180.78513430246215,
+          "live_rms_um": 180.78513430246215,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 383.56150575434543,
+          "live_rms_um": 383.56150575434543,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 447.5435279987187,
+          "live_rms_um": 447.5435279987187,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 447.5435278815539,
+          "live_rms_um": 447.5435278815539,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 447.5435504911487,
+          "live_rms_um": 447.5435504911487,
+          "n_trace_fail": 0
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.9340659340659341,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 668.01749362584,
+          "live_rms_um": 666.7001506364275,
+          "n_trace_fail": 6
+        },
+        "robust": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.9120879120879121,
+          "clear_frac": 0.978021978021978,
+          "finite_rms_um": 721.5545723432124,
+          "live_rms_um": 721.5545723432124,
+          "n_trace_fail": 8
+        },
+        "iterative": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.9120879120879121,
+          "clear_frac": 0.978021978021978,
+          "finite_rms_um": 721.5545723428517,
+          "live_rms_um": 721.5545723428517,
+          "n_trace_fail": 8
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.9120879120879121,
+          "clear_frac": 0.978021978021978,
+          "finite_rms_um": 721.5546000727277,
+          "live_rms_um": 721.5546000727277,
+          "n_trace_fail": 8
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.8571428571428571,
+          "live_frac": 0.7472527472527473,
+          "clear_frac": 0.8461538461538461,
+          "finite_rms_um": 792.9759565453132,
+          "live_rms_um": 663.4208509054745,
+          "n_trace_fail": 13
+        },
+        "robust": {
+          "trace_valid_frac": 0.8351648351648352,
+          "live_frac": 0.8131868131868132,
+          "clear_frac": 0.945054945054945,
+          "finite_rms_um": 845.124667236321,
+          "live_rms_um": 734.5011498138232,
+          "n_trace_fail": 15
+        },
+        "iterative": {
+          "trace_valid_frac": 0.8351648351648352,
+          "live_frac": 0.8131868131868132,
+          "clear_frac": 0.945054945054945,
+          "finite_rms_um": 845.1246670413584,
+          "live_rms_um": 734.5011496671907,
+          "n_trace_fail": 15
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.8351648351648352,
+          "live_frac": 0.8131868131868132,
+          "clear_frac": 0.945054945054945,
+          "finite_rms_um": 845.1249382405125,
+          "live_rms_um": 734.5014827118904,
+          "n_trace_fail": 15
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.6703296703296703,
+          "live_frac": 0.5384615384615384,
+          "clear_frac": 0.7362637362637363,
+          "finite_rms_um": 839.7474217588567,
+          "live_rms_um": 739.6347899519608,
+          "n_trace_fail": 30
+        },
+        "robust": {
+          "trace_valid_frac": 0.6263736263736264,
+          "live_frac": 0.5824175824175825,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 803.423484921787,
+          "live_rms_um": 651.1967597340748,
+          "n_trace_fail": 34
+        },
+        "iterative": {
+          "trace_valid_frac": 0.6263736263736264,
+          "live_frac": 0.5824175824175825,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 803.4234851098922,
+          "live_rms_um": 651.1967600738441,
+          "n_trace_fail": 34
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.6263736263736264,
+          "live_frac": 0.5824175824175825,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 803.4236339092688,
+          "live_rms_um": 651.1968924241673,
+          "n_trace_fail": 34
+        }
+      }
+    }
+  },
+  {
+    "name": "7P patent seed · US11635587B2 Ex1 scaled",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 10.186139526841869,
+          "live_rms_um": 10.186139526841869,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 10.186139526841869,
+          "live_rms_um": 10.186139526841869,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 10.186139526841869,
+          "live_rms_um": 10.186139526841869,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 10.18613952684201,
+          "live_rms_um": 10.18613952684201,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 0.8681318681318682,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 70.33846653148996,
+          "live_rms_um": null,
+          "n_trace_fail": 12
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 27.399916746213204,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 27.399916746263422,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 27.399926398519952,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 0.8461538461538461,
+          "live_frac": 0.0,
+          "clear_frac": 0.08791208791208792,
+          "finite_rms_um": 47.39779266538561,
+          "live_rms_um": null,
+          "n_trace_fail": 14
+        },
+        "robust": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.0,
+          "clear_frac": 0.08791208791208792,
+          "finite_rms_um": 12.74490546604203,
+          "live_rms_um": null,
+          "n_trace_fail": 8
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9560439560439561,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 20.777687841234247,
+          "live_rms_um": null,
+          "n_trace_fail": 4
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.7472527472527473,
+          "live_frac": 0.0,
+          "clear_frac": 0.18681318681318682,
+          "finite_rms_um": 8.767553949027091,
+          "live_rms_um": null,
+          "n_trace_fail": 23
+        },
+        "robust": {
+          "trace_valid_frac": 0.8131868131868132,
+          "live_frac": 0.0,
+          "clear_frac": 0.18681318681318682,
+          "finite_rms_um": 12.860468504995982,
+          "live_rms_um": null,
+          "n_trace_fail": 17
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.8901098901098901,
+          "live_frac": 0.0,
+          "clear_frac": 0.02197802197802198,
+          "finite_rms_um": 13.562740613040953,
+          "live_rms_um": null,
+          "n_trace_fail": 10
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.7252747252747253,
+          "live_frac": 0.0,
+          "clear_frac": 0.23076923076923078,
+          "finite_rms_um": 11.50593022831452,
+          "live_rms_um": null,
+          "n_trace_fail": 25
+        },
+        "robust": {
+          "trace_valid_frac": 0.7692307692307693,
+          "live_frac": 0.0,
+          "clear_frac": 0.23076923076923078,
+          "finite_rms_um": 18.13843559134378,
+          "live_rms_um": null,
+          "n_trace_fail": 21
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.8901098901098901,
+          "live_frac": 0.0,
+          "clear_frac": 0.02197802197802198,
+          "finite_rms_um": 30.45620960712316,
+          "live_rms_um": null,
+          "n_trace_fail": 10
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.02197802197802198,
+          "live_frac": 0.0,
+          "clear_frac": 0.34065934065934067,
+          "finite_rms_um": 2098.7316467551445,
+          "live_rms_um": null,
+          "n_trace_fail": 89
+        },
+        "robust": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.2967032967032967,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.07692307692307693,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        }
+      }
+    }
+  },
+  {
+    "name": "7P patent seed · EP4148478B1 Emb2 adapted",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545043755,
+          "live_rms_um": 0.9523733545043755,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545043755,
+          "live_rms_um": 0.9523733545043755,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545043755,
+          "live_rms_um": 0.9523733545043755,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545042875,
+          "live_rms_um": 0.9523733545042875,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 66.36356803212125,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 3.7096492633064324,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 3.7096492633122287,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 3.709652257309544,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.0,
+          "clear_frac": 0.04395604395604396,
+          "finite_rms_um": 142.08143290299702,
+          "live_rms_um": null,
+          "n_trace_fail": 8
+        },
+        "robust": {
+          "trace_valid_frac": 0.9560439560439561,
+          "live_frac": 0.0,
+          "clear_frac": 0.04395604395604396,
+          "finite_rms_um": 7.503523002752726,
+          "live_rms_um": null,
+          "n_trace_fail": 4
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 7.849282450859956,
+          "live_rms_um": null,
+          "n_trace_fail": 0
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.8131868131868132,
+          "live_frac": 0.0,
+          "clear_frac": 0.10989010989010989,
+          "finite_rms_um": 20.91251594351379,
+          "live_rms_um": null,
+          "n_trace_fail": 17
+        },
+        "robust": {
+          "trace_valid_frac": 0.8901098901098901,
+          "live_frac": 0.0,
+          "clear_frac": 0.10989010989010989,
+          "finite_rms_um": 9.067502183122803,
+          "live_rms_um": null,
+          "n_trace_fail": 10
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9340659340659341,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 15.211330895091741,
+          "live_rms_um": null,
+          "n_trace_fail": 6
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.14285714285714285,
+          "live_frac": 0.0,
+          "clear_frac": 0.16483516483516483,
+          "finite_rms_um": 329.5278599200203,
+          "live_rms_um": null,
+          "n_trace_fail": 78
+        },
+        "robust": {
+          "trace_valid_frac": 0.16483516483516483,
+          "live_frac": 0.0,
+          "clear_frac": 0.16483516483516483,
+          "finite_rms_um": 9.138223962028338,
+          "live_rms_um": null,
+          "n_trace_fail": 76
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.16483516483516483,
+          "live_frac": 0.0,
+          "clear_frac": 0.0,
+          "finite_rms_um": 9.138242315837703,
+          "live_rms_um": null,
+          "n_trace_fail": 76
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.23076923076923078,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "robust": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.15384615384615385,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.02197802197802198,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        }
+      }
+    }
+  },
+  {
+    "name": "7P EP4148478B1 Emb2 anchor-adapted",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545040659,
+          "live_rms_um": 0.9523733545040659,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545040659,
+          "live_rms_um": 0.9523733545040659,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545040659,
+          "live_rms_um": 0.9523733545040659,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 0.9523733545042277,
+          "live_rms_um": 0.9523733545042277,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 66.36356803212796,
+          "live_rms_um": 3.8912477564318304,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9340659340659341,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 3.709649263308837,
+          "live_rms_um": 3.385276418073129,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9340659340659341,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 3.7096492633174694,
+          "live_rms_um": 3.385276418072804,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9340659340659341,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 3.709652257307943,
+          "live_rms_um": 3.3852784444225827,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.8351648351648352,
+          "clear_frac": 0.8791208791208791,
+          "finite_rms_um": 142.08143290296314,
+          "live_rms_um": 7.491502294301264,
+          "n_trace_fail": 8
+        },
+        "robust": {
+          "trace_valid_frac": 0.9560439560439561,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 7.503523002761123,
+          "live_rms_um": 7.156698600836021,
+          "n_trace_fail": 4
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": 7.849282450874302,
+          "live_rms_um": 7.156702479088506,
+          "n_trace_fail": 0
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.8131868131868132,
+          "live_frac": 0.7472527472527473,
+          "clear_frac": 0.8571428571428571,
+          "finite_rms_um": 20.912515943466605,
+          "live_rms_um": 7.0748423648287035,
+          "n_trace_fail": 17
+        },
+        "robust": {
+          "trace_valid_frac": 0.8901098901098901,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.978021978021978,
+          "finite_rms_um": 9.067502183100569,
+          "live_rms_um": 8.86021775787596,
+          "n_trace_fail": 10
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9340659340659341,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 15.211330895179957,
+          "live_rms_um": 8.860221029319334,
+          "n_trace_fail": 6
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.14285714285714285,
+          "live_frac": 0.12087912087912088,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": 329.5278599200271,
+          "live_rms_um": 3.8311782310946443,
+          "n_trace_fail": 78
+        },
+        "robust": {
+          "trace_valid_frac": 0.16483516483516483,
+          "live_frac": 0.16483516483516483,
+          "clear_frac": 1.0,
+          "finite_rms_um": 9.138223962057639,
+          "live_rms_um": 9.138223962057639,
+          "n_trace_fail": 76
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.16483516483516483,
+          "live_frac": 0.16483516483516483,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 9.138242315946194,
+          "live_rms_um": 9.138242315946194,
+          "n_trace_fail": 76
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8351648351648352,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "robust": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.7802197802197802,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        }
+      }
+    }
+  },
+  {
+    "name": "7P EP4148478B1 Emb5 anchor-adapted",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 1.353148993125757,
+          "live_rms_um": 1.353148993125757,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 1.353148993125757,
+          "live_rms_um": 1.353148993125757,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 1.353148993125757,
+          "live_rms_um": 1.353148993125757,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 1.3531489931257583,
+          "live_rms_um": 1.3531489931257583,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8461538461538461,
+          "clear_frac": 0.8461538461538461,
+          "finite_rms_um": 39.74859609875455,
+          "live_rms_um": 3.6746841052730685,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9560439560439561,
+          "clear_frac": 0.9560439560439561,
+          "finite_rms_um": 5.831884206269451,
+          "live_rms_um": 5.95030067263873,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9560439560439561,
+          "clear_frac": 0.9560439560439561,
+          "finite_rms_um": 5.831884206268147,
+          "live_rms_um": 5.950300672637793,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.9560439560439561,
+          "clear_frac": 0.9560439560439561,
+          "finite_rms_um": 5.83188852509569,
+          "live_rms_um": 5.950305512656757,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.8461538461538461,
+          "clear_frac": 0.8461538461538461,
+          "finite_rms_um": 237.90644525117807,
+          "live_rms_um": 5.818875421997981,
+          "n_trace_fail": 8
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": 12.210014181267908,
+          "live_rms_um": 11.768621930567916,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": 12.210014181211667,
+          "live_rms_um": 11.768621930572841,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": 12.210018218696662,
+          "live_rms_um": 11.768621670785839,
+          "n_trace_fail": 0
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.8351648351648352,
+          "live_frac": 0.7472527472527473,
+          "clear_frac": 0.8351648351648352,
+          "finite_rms_um": 28.70534887337022,
+          "live_rms_um": 5.457577117703921,
+          "n_trace_fail": 15
+        },
+        "robust": {
+          "trace_valid_frac": 0.9120879120879121,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.9560439560439561,
+          "finite_rms_um": 15.501324831601895,
+          "live_rms_um": 15.842137867728503,
+          "n_trace_fail": 8
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9560439560439561,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 26.892107825138538,
+          "live_rms_um": 15.842135264297427,
+          "n_trace_fail": 4
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.24175824175824176,
+          "live_frac": 0.2087912087912088,
+          "clear_frac": 0.8351648351648352,
+          "finite_rms_um": 956.1795490736985,
+          "live_rms_um": 4.288947211127736,
+          "n_trace_fail": 69
+        },
+        "robust": {
+          "trace_valid_frac": 0.27472527472527475,
+          "live_frac": 0.27472527472527475,
+          "clear_frac": 0.945054945054945,
+          "finite_rms_um": 22.296913223156192,
+          "live_rms_um": 22.296913223156192,
+          "n_trace_fail": 66
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.27472527472527475,
+          "live_frac": 0.27472527472527475,
+          "clear_frac": 0.8351648351648352,
+          "finite_rms_um": 22.296922662307644,
+          "live_rms_um": 22.296922662307644,
+          "n_trace_fail": 66
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8901098901098901,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "robust": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.9010989010989011,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8351648351648352,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        }
+      }
+    }
+  },
+  {
+    "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+    "fields": {
+      "0.0": {
+        "paraxial": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 2.2305873045753137,
+          "live_rms_um": 2.2305873045753137,
+          "n_trace_fail": 0
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 2.2305873045753137,
+          "live_rms_um": 2.2305873045753137,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 2.2305873045753137,
+          "live_rms_um": 2.2305873045753137,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 2.230587304575148,
+          "live_rms_um": 2.230587304575148,
+          "n_trace_fail": 0
+        }
+      },
+      "0.3": {
+        "paraxial": {
+          "trace_valid_frac": 0.8681318681318682,
+          "live_frac": 0.8681318681318682,
+          "clear_frac": 0.8681318681318682,
+          "finite_rms_um": 51.517583665924455,
+          "live_rms_um": 51.517583665924455,
+          "n_trace_fail": 12
+        },
+        "robust": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 16.47844040024147,
+          "live_rms_um": 16.47844040024147,
+          "n_trace_fail": 0
+        },
+        "iterative": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 16.47844039904555,
+          "live_rms_um": 16.47844039904555,
+          "n_trace_fail": 0
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 16.47823355450077,
+          "live_rms_um": 16.47823355450077,
+          "n_trace_fail": 0
+        }
+      },
+      "0.5": {
+        "paraxial": {
+          "trace_valid_frac": 0.8461538461538461,
+          "live_frac": 0.8461538461538461,
+          "clear_frac": 0.9560439560439561,
+          "finite_rms_um": 26.46624646553625,
+          "live_rms_um": 26.46624646553625,
+          "n_trace_fail": 14
+        },
+        "robust": {
+          "trace_valid_frac": 0.8901098901098901,
+          "live_frac": 0.8901098901098901,
+          "clear_frac": 1.0,
+          "finite_rms_um": 8.262506228293308,
+          "live_rms_um": 8.262506228293308,
+          "n_trace_fail": 10
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 1.0,
+          "live_frac": 1.0,
+          "clear_frac": 1.0,
+          "finite_rms_um": 60.868311692828414,
+          "live_rms_um": 60.868311692828414,
+          "n_trace_fail": 0
+        }
+      },
+      "0.7": {
+        "paraxial": {
+          "trace_valid_frac": 0.7472527472527473,
+          "live_frac": 0.7472527472527473,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 8.674086298127406,
+          "live_rms_um": 8.674086298127406,
+          "n_trace_fail": 23
+        },
+        "robust": {
+          "trace_valid_frac": 0.8131868131868132,
+          "live_frac": 0.8131868131868132,
+          "clear_frac": 1.0,
+          "finite_rms_um": 15.039388033948475,
+          "live_rms_um": 15.039388033948475,
+          "n_trace_fail": 17
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.9560439560439561,
+          "live_frac": 0.9340659340659341,
+          "clear_frac": 0.9340659340659341,
+          "finite_rms_um": 80.0472446007882,
+          "live_rms_um": 50.32612462788725,
+          "n_trace_fail": 4
+        }
+      },
+      "0.8": {
+        "paraxial": {
+          "trace_valid_frac": 0.6263736263736264,
+          "live_frac": 0.43956043956043955,
+          "clear_frac": 0.6923076923076923,
+          "finite_rms_um": 4.667221766985676,
+          "live_rms_um": 4.482862985574899,
+          "n_trace_fail": 34
+        },
+        "robust": {
+          "trace_valid_frac": 0.7142857142857143,
+          "live_frac": 0.4835164835164835,
+          "clear_frac": 0.7252747252747253,
+          "finite_rms_um": 11.500380796555323,
+          "live_rms_um": 12.395649167829509,
+          "n_trace_fail": 26
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.7362637362637363,
+          "live_frac": 0.4835164835164835,
+          "clear_frac": 0.5164835164835165,
+          "finite_rms_um": 11.330003617076219,
+          "live_rms_um": 12.395661506201678,
+          "n_trace_fail": 24
+        }
+      },
+      "1.0": {
+        "paraxial": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8241758241758241,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "robust": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.8791208791208791,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        },
+        "iterative": {
+          "error": "ValueError: Initial ray aiming guess produced NaNs. Consider using the 'robust' method instead."
+        },
+        "stop_surface": {
+          "trace_valid_frac": 0.0,
+          "live_frac": 0.0,
+          "clear_frac": 0.6593406593406593,
+          "finite_rms_um": null,
+          "live_rms_um": null,
+          "n_trace_fail": 91
+        }
+      }
+    }
+  }
+]

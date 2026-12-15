@@ -1,0 +1,250 @@
+{
+  "embodiment": 5,
+  "source": "ep4148478b1-emb5-optimized.json",
+  "output": "ep4148478b1-emb5-opt2.json",
+  "algorithm": "bounded coordinate search on conic (6 lens rear surfaces)",
+  "budget": 80,
+  "evaluations": 80,
+  "variables": [
+    {
+      "surface": 2,
+      "parameter": "conic",
+      "min": -4.244504,
+      "max": -3.4727759999999996,
+      "initial": -3.85864
+    },
+    {
+      "surface": 4,
+      "parameter": "conic",
+      "min": 6.8979870000000005,
+      "max": 8.430873,
+      "initial": 7.66443
+    },
+    {
+      "surface": 6,
+      "parameter": "conic",
+      "min": -108.9,
+      "max": -89.1,
+      "initial": -99.0
+    },
+    {
+      "surface": 8,
+      "parameter": "conic",
+      "min": -7.51223,
+      "max": -6.14637,
+      "initial": -6.8293
+    },
+    {
+      "surface": 10,
+      "parameter": "conic",
+      "min": -12.64857,
+      "max": -10.34883,
+      "initial": -11.4987
+    },
+    {
+      "surface": 12,
+      "parameter": "conic",
+      "min": -0.05,
+      "max": 0.05,
+      "initial": 0.0
+    }
+  ],
+  "initial_metrics": {
+    "score": -0.7730667860735319,
+    "mtf_axis_s": 0.7870840784644315,
+    "mtf_axis_t": 0.7870840784644316,
+    "rms_03_um": 2.322567816068141,
+    "live_03": 434,
+    "rms_05_um": 1.987596622480926,
+    "live_05": 401,
+    "efl_mm": 5.5140700005000145,
+    "f_number": 1.8480125907472877,
+    "ttl_mm": 6.633814527500939,
+    "min_gap_mm": 0.030795579085093006
+  },
+  "best_metrics": {
+    "score": -0.7759576748475201,
+    "mtf_axis_s": 0.7893432943809532,
+    "mtf_axis_t": 0.7893432943809532,
+    "rms_03_um": 2.3148563002247515,
+    "live_03": 434,
+    "rms_05_um": 1.8881701896099972,
+    "live_05": 401,
+    "efl_mm": 5.5140700005000145,
+    "f_number": 1.8480125907472877,
+    "ttl_mm": 6.633814527500939,
+    "min_gap_mm": 0.03538956179215191
+  },
+  "elapsed_s": 95.46550989151001,
+  "accepted_moves": [
+    {
+      "evaluation": 9,
+      "surface": 8,
+      "parameter": "conic",
+      "from": -6.8293,
+      "to": -6.4878350000000005,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7735928554933843,
+        "mtf_axis_s": 0.7879930502232634,
+        "mtf_axis_t": 0.7879930502232634,
+        "rms_03_um": 2.3508753905586897,
+        "live_03": 434,
+        "rms_05_um": 2.0182950027151425,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.030795579085093006
+      }
+    },
+    {
+      "evaluation": 12,
+      "surface": 12,
+      "parameter": "conic",
+      "from": 0.0,
+      "to": -0.025,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7739414599275387,
+        "mtf_axis_s": 0.7872201120699465,
+        "mtf_axis_t": 0.7872201120699466,
+        "rms_03_um": 2.29197338896584,
+        "live_03": 434,
+        "rms_05_um": 1.8971802091202667,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03343492648215951
+      }
+    },
+    {
+      "evaluation": 21,
+      "surface": 8,
+      "parameter": "conic",
+      "from": -6.4878350000000005,
+      "to": -6.146370000000001,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7745865619177831,
+        "mtf_axis_s": 0.7881648768995253,
+        "mtf_axis_t": 0.7881648768995253,
+        "rms_03_um": 2.3175694705419194,
+        "live_03": 434,
+        "rms_05_um": 1.9186145358148898,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03343492648215951
+      }
+    },
+    {
+      "evaluation": 46,
+      "surface": 12,
+      "parameter": "conic",
+      "from": -0.025,
+      "to": -0.037500000000000006,
+      "accepted": true,
+      "metrics": {
+        "score": -0.774641331416406,
+        "mtf_axis_s": 0.787799049465543,
+        "mtf_axis_t": 0.7877990494655431,
+        "rms_03_um": 2.2907661759522293,
+        "live_03": 434,
+        "rms_05_um": 1.8772859025388713,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03474035304879497
+      }
+    },
+    {
+      "evaluation": 60,
+      "surface": 2,
+      "parameter": "conic",
+      "from": -3.85864,
+      "to": -3.8104069999999997,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7756712393133305,
+        "mtf_axis_s": 0.7894411334946497,
+        "mtf_axis_t": 0.7894411334946498,
+        "rms_03_um": 2.3442944198366957,
+        "live_03": 434,
+        "rms_05_um": 1.9194304174247538,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03474035304879497
+      }
+    },
+    {
+      "evaluation": 65,
+      "surface": 8,
+      "parameter": "conic",
+      "from": -6.146370000000001,
+      "to": -6.231736250000001,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7757198424961451,
+        "mtf_axis_s": 0.7894046695012444,
+        "mtf_axis_t": 0.7894046695012444,
+        "rms_03_um": 2.3369125765887597,
+        "live_03": 434,
+        "rms_05_um": 1.9136503371255804,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03474035304879497
+      }
+    },
+    {
+      "evaluation": 69,
+      "surface": 12,
+      "parameter": "conic",
+      "from": -0.037500000000000006,
+      "to": -0.043750000000000004,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7759526791918554,
+        "mtf_axis_s": 0.7894137473260997,
+        "mtf_axis_t": 0.7894137473260998,
+        "rms_03_um": 2.3218219301186354,
+        "live_03": 434,
+        "rms_05_um": 1.8929311523797403,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03538956179215191
+      }
+    },
+    {
+      "evaluation": 77,
+      "surface": 8,
+      "parameter": "conic",
+      "from": -6.231736250000001,
+      "to": -6.317102500000001,
+      "accepted": true,
+      "metrics": {
+        "score": -0.7759576748475201,
+        "mtf_axis_s": 0.7893432943809532,
+        "mtf_axis_t": 0.7893432943809532,
+        "rms_03_um": 2.3148563002247515,
+        "live_03": 434,
+        "rms_05_um": 1.8881701896099972,
+        "live_05": 401,
+        "efl_mm": 5.5140700005000145,
+        "f_number": 1.8480125907472877,
+        "ttl_mm": 6.633814527500939,
+        "min_gap_mm": 0.03538956179215191
+      }
+    }
+  ],
+  "note": "Second round; conic leaves paraxial EFL/F-number unchanged. Off-axis MTF remains unreliable; live-ray spots used as proxy."
+}

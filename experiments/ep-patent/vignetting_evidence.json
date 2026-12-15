@@ -1,0 +1,96 @@
+[
+  {
+    "embodiment": 2,
+    "fields": {
+      "0.0": {
+        "total_rays": 91,
+        "finite": 91,
+        "live": 91,
+        "engine_style_rms_um": 0.9563948019681296,
+        "live_rms_um": 0.9563948019681296
+      },
+      "0.3": {
+        "total_rays": 91,
+        "finite": 91,
+        "live": 79,
+        "engine_style_rms_um": 66.36343868247094,
+        "live_rms_um": 3.8957457228806676
+      },
+      "0.5": {
+        "total_rays": 91,
+        "finite": 83,
+        "live": 76,
+        "engine_style_rms_um": 142.09886591639093,
+        "live_rms_um": 7.495111167069104
+      },
+      "0.7": {
+        "total_rays": 91,
+        "finite": 74,
+        "live": 68,
+        "engine_style_rms_um": 20.917356148219156,
+        "live_rms_um": 7.07908812560006
+      },
+      "0.8": {
+        "total_rays": 91,
+        "finite": 13,
+        "live": 11,
+        "engine_style_rms_um": 329.6070075566538,
+        "live_rms_um": 3.831558513823484
+      },
+      "1.0": {
+        "total_rays": 91,
+        "finite": 0,
+        "live": 0,
+        "engine_style_rms_um": null,
+        "live_rms_um": null
+      }
+    }
+  },
+  {
+    "embodiment": 5,
+    "fields": {
+      "0.0": {
+        "total_rays": 91,
+        "finite": 91,
+        "live": 91,
+        "engine_style_rms_um": 1.3595924614838208,
+        "live_rms_um": 1.3595924614838208
+      },
+      "0.3": {
+        "total_rays": 91,
+        "finite": 91,
+        "live": 77,
+        "engine_style_rms_um": 39.743994899835776,
+        "live_rms_um": 3.6798318167711224
+      },
+      "0.5": {
+        "total_rays": 91,
+        "finite": 83,
+        "live": 77,
+        "engine_style_rms_um": 237.88539248981746,
+        "live_rms_um": 5.823071110879873
+      },
+      "0.7": {
+        "total_rays": 91,
+        "finite": 76,
+        "live": 68,
+        "engine_style_rms_um": 28.698879085073536,
+        "live_rms_um": 5.461610975375962
+      },
+      "0.8": {
+        "total_rays": 91,
+        "finite": 22,
+        "live": 19,
+        "engine_style_rms_um": 955.9943680360725,
+        "live_rms_um": 4.291013945300023
+      },
+      "1.0": {
+        "total_rays": 91,
+        "finite": 0,
+        "live": 0,
+        "engine_style_rms_um": null,
+        "live_rms_um": null
+      }
+    }
+  }
+]

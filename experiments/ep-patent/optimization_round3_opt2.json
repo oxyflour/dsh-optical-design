@@ -1,0 +1,399 @@
+{
+  "start": "opt2",
+  "source": "ep4148478b1-emb2-opt2.json",
+  "output": "ep4148478b1-emb2-round3-opt2.json",
+  "budget": 3,
+  "evaluations": 3,
+  "algorithm": "bounded coordinate search with uniform EFL renormalization",
+  "variables": [
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "rel": 0.15,
+      "min_abs": 0.005,
+      "initial": 0.0563447762572586,
+      "min": 0.047893059818669814,
+      "max": 0.06479649269584739
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "rel": 0.15,
+      "min_abs": 0.005,
+      "initial": -0.04888193064093223,
+      "min": -0.056214220237072066,
+      "max": -0.04154964104479239
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "rel": 0.15,
+      "min_abs": 0.005,
+      "initial": 0.2269613376887701,
+      "min": 0.1929171370354546,
+      "max": 0.2610055383420856
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "rel": 0.15,
+      "min_abs": 0.005,
+      "initial": -0.1840230479915688,
+      "min": -0.21162650519030413,
+      "max": -0.15641959079283346
+    },
+    {
+      "surface": 4,
+      "parameter": "thickness_mm",
+      "rel": 0.1,
+      "min_abs": 0.01,
+      "initial": 0.28358330088398537,
+      "min": 0.2552249707955868,
+      "max": 0.3119416309723839
+    },
+    {
+      "surface": 8,
+      "parameter": "thickness_mm",
+      "rel": 0.1,
+      "min_abs": 0.01,
+      "initial": 0.4612013114020684,
+      "min": 0.4150811802618615,
+      "max": 0.5073214425422752
+    },
+    {
+      "surface": 12,
+      "parameter": "thickness_mm",
+      "rel": 0.1,
+      "min_abs": 0.01,
+      "initial": 0.9890093767484179,
+      "min": 0.8901084390735762,
+      "max": 1.0879103144232598
+    },
+    {
+      "surface": 14,
+      "parameter": "thickness_mm",
+      "rel": 0.1,
+      "min_abs": 0.01,
+      "initial": 0.8077896706404122,
+      "min": 0.727010703576371,
+      "max": 0.8885686377044534
+    },
+    {
+      "surface": 2,
+      "parameter": "conic",
+      "rel": 0.1,
+      "min_abs": 0.05,
+      "initial": 3.7490894999999997,
+      "min": 3.3741805499999997,
+      "max": 4.12399845
+    },
+    {
+      "surface": 8,
+      "parameter": "conic",
+      "rel": 0.1,
+      "min_abs": 0.05,
+      "initial": -77.9427,
+      "min": -85.73697,
+      "max": -70.14843
+    },
+    {
+      "surface": 12,
+      "parameter": "conic",
+      "rel": 0.1,
+      "min_abs": 0.05,
+      "initial": 0.05,
+      "min": 0.0,
+      "max": 0.1
+    },
+    {
+      "surface": 14,
+      "parameter": "conic",
+      "rel": 0.1,
+      "min_abs": 0.05,
+      "initial": -13.5363,
+      "min": -14.889930000000001,
+      "max": -12.18267
+    },
+    {
+      "surface": 2,
+      "parameter": "A6",
+      "rel": 0.4,
+      "min_abs": 0.0001,
+      "initial": 0.011707804239256311,
+      "min": 0.007024682543553787,
+      "max": 0.016390925934958837
+    },
+    {
+      "surface": 12,
+      "parameter": "A6",
+      "rel": 0.4,
+      "min_abs": 0.0001,
+      "initial": 0.0381810890583956,
+      "min": 0.02290865343503736,
+      "max": 0.05345352468175384
+    }
+  ],
+  "floor_mtf588": 0.8163233225691847,
+  "initial_metrics": {
+    "score": 1.043265832056992,
+    "mtf_axis_0.55": 0.8384662265625452,
+    "mtf_axis_0.588": 0.8163233225691847,
+    "axis_0.55_raw": {
+      "s": 0.8384662265625452,
+      "t": 0.8384662265625452
+    },
+    "axis_0.588_raw": {
+      "s": 0.8163233225691847,
+      "t": 0.8163233225691847
+    },
+    "live": {
+      "0.3": {
+        "total": 91,
+        "finite": 91,
+        "live": 85,
+        "live_fraction": 0.9340659340659341,
+        "rms_um": 2.4429889215083507,
+        "centroid_y_mm": 1.2650203663291246
+      },
+      "0.5": {
+        "total": 91,
+        "finite": 87,
+        "live": 81,
+        "live_fraction": 0.8901098901098901,
+        "rms_um": 5.0771740024891745,
+        "centroid_y_mm": 2.1770719959794738
+      },
+      "0.8": {
+        "total": 91,
+        "finite": 15,
+        "live": 15,
+        "live_fraction": 0.16483516483516483,
+        "rms_um": 7.21987028753758,
+        "centroid_y_mm": 3.8226386161531156
+      }
+    },
+    "efl_mm": 5.520000000000001,
+    "f_number": 1.8500000000000005,
+    "ttl_mm": 6.528906157157537,
+    "min_gap_mm": 0.06296656924528243,
+    "normalization_q": 0.9999999999999999,
+    "efl_before_normalize_mm": 5.5200000000000005
+  },
+  "best_metrics": {
+    "score": 1.043265832056992,
+    "mtf_axis_0.55": 0.8384662265625452,
+    "mtf_axis_0.588": 0.8163233225691847,
+    "axis_0.55_raw": {
+      "s": 0.8384662265625452,
+      "t": 0.8384662265625452
+    },
+    "axis_0.588_raw": {
+      "s": 0.8163233225691847,
+      "t": 0.8163233225691847
+    },
+    "live": {
+      "0.3": {
+        "total": 91,
+        "finite": 91,
+        "live": 85,
+        "live_fraction": 0.9340659340659341,
+        "rms_um": 2.4429889215083507,
+        "centroid_y_mm": 1.2650203663291246
+      },
+      "0.5": {
+        "total": 91,
+        "finite": 87,
+        "live": 81,
+        "live_fraction": 0.8901098901098901,
+        "rms_um": 5.0771740024891745,
+        "centroid_y_mm": 2.1770719959794738
+      },
+      "0.8": {
+        "total": 91,
+        "finite": 15,
+        "live": 15,
+        "live_fraction": 0.16483516483516483,
+        "rms_um": 7.21987028753758,
+        "centroid_y_mm": 3.8226386161531156
+      }
+    },
+    "efl_mm": 5.520000000000001,
+    "f_number": 1.8500000000000005,
+    "ttl_mm": 6.528906157157537,
+    "min_gap_mm": 0.06296656924528243,
+    "normalization_q": 0.9999999999999999,
+    "efl_before_normalize_mm": 5.5200000000000005
+  },
+  "elapsed_s": 12.494707584381104,
+  "accepted_moves": [],
+  "history": [
+    {
+      "evaluation": 1,
+      "start": "opt2",
+      "best_score": 1.043265832056992,
+      "metrics": {
+        "score": 1.043265832056992,
+        "mtf_axis_0.55": 0.8384662265625452,
+        "mtf_axis_0.588": 0.8163233225691847,
+        "axis_0.55_raw": {
+          "s": 0.8384662265625452,
+          "t": 0.8384662265625452
+        },
+        "axis_0.588_raw": {
+          "s": 0.8163233225691847,
+          "t": 0.8163233225691847
+        },
+        "live": {
+          "0.3": {
+            "total": 91,
+            "finite": 91,
+            "live": 85,
+            "live_fraction": 0.9340659340659341,
+            "rms_um": 2.4429889215083507,
+            "centroid_y_mm": 1.2650203663291246
+          },
+          "0.5": {
+            "total": 91,
+            "finite": 87,
+            "live": 81,
+            "live_fraction": 0.8901098901098901,
+            "rms_um": 5.0771740024891745,
+            "centroid_y_mm": 2.1770719959794738
+          },
+          "0.8": {
+            "total": 91,
+            "finite": 15,
+            "live": 15,
+            "live_fraction": 0.16483516483516483,
+            "rms_um": 7.21987028753758,
+            "centroid_y_mm": 3.8226386161531156
+          }
+        },
+        "efl_mm": 5.520000000000001,
+        "f_number": 1.8500000000000005,
+        "ttl_mm": 6.528906157157537,
+        "min_gap_mm": 0.06296656924528243,
+        "normalization_q": 0.9999999999999999,
+        "efl_before_normalize_mm": 5.5200000000000005
+      },
+      "normalization_q": 1.000051998449765,
+      "efl_before": 5.519712983481711
+    },
+    {
+      "evaluation": 2,
+      "surface": 3,
+      "parameter": "curvature",
+      "from": 0.0563447762572586,
+      "to": 0.05296408968182309,
+      "accepted": false,
+      "metrics": {
+        "score": 33486.004267100645,
+        "mtf_axis_0.55": 0.007966801757408912,
+        "mtf_axis_0.588": 0.0012531372565286435,
+        "axis_0.55_raw": {
+          "s": 0.00796680175740938,
+          "t": 0.007966801757408912
+        },
+        "axis_0.588_raw": {
+          "s": 0.0012531372565286435,
+          "t": 0.001253137256528749
+        },
+        "live": {
+          "0.3": {
+            "total": 91,
+            "finite": 91,
+            "live": 83,
+            "live_fraction": 0.9120879120879121,
+            "rms_um": 32.1714836464442,
+            "centroid_y_mm": 1.2439418287647153
+          },
+          "0.5": {
+            "total": 91,
+            "finite": 87,
+            "live": 79,
+            "live_fraction": 0.8681318681318682,
+            "rms_um": 28.152065947515986,
+            "centroid_y_mm": 2.14225417001451
+          },
+          "0.8": {
+            "total": 91,
+            "finite": 15,
+            "live": 15,
+            "live_fraction": 0.16483516483516483,
+            "rms_um": 21.08346960969264,
+            "centroid_y_mm": 3.724298847814813
+          }
+        },
+        "efl_mm": 5.52,
+        "f_number": 1.85,
+        "ttl_mm": 6.425696596748518,
+        "min_gap_mm": 0.061971187817213114,
+        "normalization_q": 0.9841919062819009,
+        "efl_before_normalize_mm": 5.608662258617389
+      },
+      "in_bounds": true
+    },
+    {
+      "evaluation": 3,
+      "surface": 3,
+      "parameter": "curvature",
+      "from": 0.0563447762572586,
+      "to": 0.059725462832694115,
+      "accepted": false,
+      "metrics": {
+        "score": 32613.776953656656,
+        "mtf_axis_0.55": 0.013828874965595506,
+        "mtf_axis_0.588": 0.016038471383089933,
+        "axis_0.55_raw": {
+          "s": 0.013828874965595506,
+          "t": 0.013828874965595686
+        },
+        "axis_0.588_raw": {
+          "s": 0.016038471383089958,
+          "t": 0.016038471383089933
+        },
+        "live": {
+          "0.3": {
+            "total": 91,
+            "finite": 91,
+            "live": 91,
+            "live_fraction": 1.0,
+            "rms_um": 41.65092542108187,
+            "centroid_y_mm": 1.279216741716683
+          },
+          "0.5": {
+            "total": 91,
+            "finite": 89,
+            "live": 83,
+            "live_fraction": 0.9120879120879121,
+            "rms_um": 40.97278933490257,
+            "centroid_y_mm": 2.209287574775545
+          },
+          "0.8": {
+            "total": 91,
+            "finite": 11,
+            "live": 11,
+            "live_fraction": 0.12087912087912088,
+            "rms_um": 30.112816397762067,
+            "centroid_y_mm": 3.927620891152424
+          }
+        },
+        "efl_mm": 5.5200000000000005,
+        "f_number": 1.8500000000000003,
+        "ttl_mm": 6.632115717566558,
+        "min_gap_mm": 0.06396195067271038,
+        "normalization_q": 1.015808093718099,
+        "efl_before_normalize_mm": 5.434097280910105
+      },
+      "in_bounds": true
+    }
+  ],
+  "weights": {
+    "axis55_penalty": 2.0,
+    "axis588_floor_penalty": 3.0,
+    "axis55_reward": 0.2,
+    "live_rms": 0.02,
+    "live_coverage": 0.15
+  },
+  "note": "Heuristic merit; no claim of convergence or strict qualification."
+}

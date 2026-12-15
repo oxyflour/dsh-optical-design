@@ -1,0 +1,411 @@
+{
+  "candidate": "experiments\\optimizer\\candidates\\us-repaired-hex5",
+  "name": "7P patent seed · US11635587B2 Ex1 scaled · aperture-repaired (hex5)",
+  "geometry": {
+    "ttl_mm": 6.170071539867105,
+    "min_gap_mm": 0.020100000000000007,
+    "valid": true
+  },
+  "standalone": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.5038601191108265,
+      "f_number": 1.8445908007889547,
+      "ttl_mm": 6.170071539867105,
+      "min_gap_mm": 0.020100000000000007,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.060674512096131346
+    },
+    "image_height": {
+      "image_height_real_mm": null,
+      "chief_ray_valid": false
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 17.685566220970856,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.04760791782843765,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 43.23759777970378,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.033277902026193296,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 296.1623752717114,
+        "n_rays": 91,
+        "n_valid": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 0.9560439560439561,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.0011281942478214013,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": true,
+        "failure": "trace"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 72.66843963149135,
+        "n_rays": 91,
+        "n_valid": 81,
+        "coverage": 0.8901098901098901,
+        "coverage_trace": 0.8901098901098901,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.022471457888301294,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": true,
+        "failure": "trace"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "n_rays": 91,
+        "n_valid": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.02197802197802198,
+        "coverage_clear": 0.2857142857142857,
+        "max_relative_excess": 0.5884980960391568,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.054989681809667186,
+        "tangential": 0.054989681809666825,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.033106236701096435,
+        "tangential": 0.10738315285611635,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.06314852491290855,
+        "tangential": 0.05219142270020111,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.0062162030407755375,
+        "tangential": 0.06782181526849841,
+        "n_masked_samples": 650,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 650,
+        "coverage": 0.8783783783783784,
+        "coverage_trace": 0.9256756756756757,
+        "coverage_clear": 0.9162162162162162,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "elapsed_s": 4.071985400049016,
+    "spot_with_08": [
+      {
+        "field": 0.0,
+        "rms_um": 17.685566220970856,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.04760791782843765,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 43.23759777970378,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.033277902026193296,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 296.1623752717114,
+        "n_rays": 91,
+        "n_valid": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 0.9560439560439561,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.0011281942478214013,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": true,
+        "failure": "trace"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 72.66843963149135,
+        "n_rays": 91,
+        "n_valid": 81,
+        "coverage": 0.8901098901098901,
+        "coverage_trace": 0.8901098901098901,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.022471457888301294,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": true,
+        "failure": "trace"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 141.80645114508948,
+        "n_rays": 91,
+        "n_valid": 75,
+        "coverage": 0.8241758241758241,
+        "coverage_trace": 0.8681318681318682,
+        "coverage_clear": 0.9340659340659341,
+        "max_relative_excess": 0.047054107980126325,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "n_rays": 91,
+        "n_valid": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.02197802197802198,
+        "coverage_clear": 0.2857142857142857,
+        "max_relative_excess": 0.5884980960391568,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ]
+  },
+  "engine": {
+    "first_order": {
+      "efl_mm": 5.5038601191108265,
+      "f_number": 1.8445908007889547,
+      "ttl_mm": 6.170071539867105,
+      "paraxial_focus_offset_mm": -0.060674512096131346
+    },
+    "spot": {
+      "error": "ValueError: non-finite optical result (invalid ray or system)"
+    },
+    "mtf": {
+      "error": "ValueError: non-finite optical result (invalid ray or system)"
+    }
+  },
+  "engine_paraxial_aimer_fields": [
+    {
+      "field": 0.0,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.3,
+      "first_nan_surface": 3,
+      "nan_counts": [
+        0,
+        0,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "field": 0.5,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        8,
+        11,
+        13,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "field": 0.7,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        17,
+        17,
+        19,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "field": 0.8,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        21,
+        23,
+        23,
+        23,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    {
+      "field": 1.0,
+      "first_nan_surface": 1,
+      "nan_counts": [
+        27,
+        27,
+        27,
+        27,
+        33,
+        51,
+        51,
+        51,
+        59,
+        59,
+        90,
+        90,
+        90,
+        90,
+        90
+      ]
+    }
+  ]
+}

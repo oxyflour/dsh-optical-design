@@ -1,0 +1,4613 @@
+US011543627B2 
+( 12 ) United States Patent 
+Huang et al . 
+( 10 ) Patent No .: 
+US 11,543,627 B2 
+( 45 ) Date of Patent : 
+Jan. 3 , 2023 
+( 54 ) OPTICAL IMAGING LENS ASSEMBLY 
+( 56 ) 
+References Cited 
+U.S. PATENT DOCUMENTS 
+( 71 ) Applicant : Zhejiang Sunny Optical Co. , Ltd , 
+Ningbo ( CN 
+) 
+8,830,595 B2 
+9,103,962 B2 
+9,400,373 B2 
+( 72 ) Inventors : Lin Huang 
+, Ningbo ( CN ) ; Fujian Dai , 
+Ningbo ( CN ) ; Liefeng Zhao , Ningbo 
+( CN 
+) 
+9/2014 Huang 
+8/2015 Liao et al . 
+7/2016 Huang 
+( Continued ) 
+FOREIGN PATENT DOCUMENTS 
+( 73 ) Assignee : Zhejiang Sunny Optical Co. , Ltd , 
+Ningbo ( CN ) 
+CN 
+CN 
+102486570 A 
+6/2012 
+204065534 U 
+12/2014 
+( Continued ) 
+( * ) Notice : 
+Subject to any disclaimer , the term of this 
+patent is extended or adjusted under 35 
+U.S.C. 154 ( b ) by 301 days . 
+OTHER PUBLICATIONS 
+( 21 ) Appl 
+. No .: 15 / 930,991 
+Office Action dated Jun . 29 , 2021 issued by the Indian Patent Office 
+in Indian Application No. 202044020207 . 
+( Continued ) 
+( 22 ) 
+Filed : 
+May 13 , 2020 
+( 65 ) 
+Prior Publication Data 
+Primary Examiner — James C. Jones 
+( 74 ) Attorney , Agent 
+, or Firm 
+Sughrue Mion , PLLC 
+US 2020/0363611 A1 
+Nov. 19 , 2020 
+( 30 ) 
+Foreign Application Priority Data 
+May 16 , 2019 
+( CN 
+) 
+201910406719.8 
+( 51 ) 
+( 57 ) 
+ABSTRACT 
+The present disclosure discloses an optical imaging lens 
+assembly including , sequentially from an object side to an 
+image side along an optical axis , a first lens having a positive 
+refractive power ; a second lens having a refractive power ; a 
+third lens having a refractive power ; a fourth lens having a 
+refractive power 
+, a fifth lens having a refractive power 
+, of 
+which an image - side surface is a concave surface ; a sixth 
+lens having a refractive power ; and a seventh lens having a 
+negative refractive power . An effective focal length f of the 
+optical imaging lens assembly and half of a maximal field 
+of - view angle HFOV of the optical imaging lens assembly 
+satisfy : 5.5 mm < tan ( HFOV ) * f < 6.5 mm . The optical imag 
+ing lens assembly of the present disclosure has at least one 
+of the advantages of a large imaging plane , a large wide 
+angle , a large aperture and ultra - thinness . 
+Int . Ci . 
+GO2B 13/00 
+( 2006.01 ) 
+GO2B 9/64 
+( 2006.01 ) 
+GO2B 13/06 
+( 2006.01 ) 
+GO2B 27/00 
+( 2006.01 ) 
+U.S. CI . 
+??? 
+G02B 13/0045 ( 2013.01 ) ; G02B 9/64 
+( 2013.01 ) ; G02B 13/06 ( 2013.01 ) ; G02B 
+27/0025 ( 2013.01 ) 
+Field of Classification Search 
+CPC 
+GO2B 13/0045 ; GO2B 9/64 ; GO2B 13/06 ; 
+GO2B 27/0025 ; GO2B 13/18 
+See application file for complete search history . 
+( 52 ) 
+( 58 ) 
+19 Claims , 12 Drawing Sheets 
+STONENE2EE4 
+€ 5 € 6 / 87 / E8 
+????????? 
+??? 
+????? 
+???? 
+???? 
+????????????? 
+?? 
+???? 
+57 S2 S3 S4 S5 96 97 98 99 
+S10 S11 S12 S13 S14 S5 S16 917 
+
+US 11,543,627 B2 
+Page 2 
+( 56 ) 
+References Cited 
+U.S. PATENT DOCUMENTS 
+2009/0052057 Al 
+2/2009 Lin 
+2016/0085054 A1 
+3/2016 Asami 
+2016/0320593 Al 
+11/2016 Baik 
+2016/0320594 Al 
+11/2016 Baik 
+2017/0254987 Al 
+9/2017 Lai et al . 
+2019/0121090 A1 
+4/2019 Shi et al . 
+2020/0341242 A1 * 10/2020 Tseng 
+GO2B 9/64 
+FOREIGN PATENT DOCUMENTS 
+CN 
+CN 
+CN 
+CN 
+CN 
+CN 
+JP 
+107621683 A 
+107783251 A 
+108445611 A 
+108535843 A 
+108535848 A 
+109358416 A 
+2015-72403 A 
+1/2018 
+3/2018 
+8/2018 
+9/2018 
+9/2018 
+2/2019 
+4/2015 
+OTHER PUBLICATIONS 
+Office Action dated Jul . 11 , 2022 issued by the Chinese Patent Office 
+in Chinese Application No. 202110701159.6 . 
+* cited by examiner 
+
+U.S. Patent 
+Jan. 3 , 2023 
+Sheet 1 of 12 
+US 11,543,627 B2 
+STONEN E2 E3 E4 
+€ 5 € 6 / 87 / E8 
+????? 
+?????? 
+??? 
+??????????? 
+????? 
+???? 
+???? 
+???? 
+?? 
+???? 
+??????? 
+4 
+51 52 53 
+54 55 56 57 58 59 
+SS 
+510 311 312 SB 514 56 516 517 
+Fig . 1 
+Longitudinal Aberration Curve 
+Astigmatic Curve 
+0.6563 
+0.5876 
+0.8 
+5.04 
+Tangential 
+Sagittal 
+0.4358 
+3.78 
+Image 
+Height 
+2.52 
+0.1 
+0.1 
+0.2 
+0 
+( Millimeter ) 
+( Millimeter ) 
+Fig . 2A 
+Fig . 2B 
+. 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 2 of 12 
+US 11,543,627 B2 
+Distortion Curve 
+Lateral Color Curve 
+6,3 
+0.9 
+0.8 
+0.2 
+3.78 
+0.6 
+Image 
+0.5 
+2.52 
+1.89 
+1.26 
+0.72 
+0.63 
+4 
+S 
+-20 -15 -10 -5 
+0 
+10 15 20 
+( Microineter ) 
+( Percentage % ) 
+Fig . 20 
+Fig . 2D 
+STO EN E2 E3 E4 
+€ 5 E6E7 E8 
+????????????????????????????????????????? 
+mmmmmmmmmmmm 
+?????????????????????????? 
+S1 S2 93 94 95 96 97 98 99 
+$ 
+$ 
+" 
+S40 31 
+12 S13 S14 S15 S16 $ 17 
+Fig . 3 
+
+U.S. Patent 
+Jan. 3 , 2023 
+Sheet 3 of 12 
+US 11,543,627 B2 
+Longitudinal Aberration Curve 
+1 
+Astigmatic Curve 
+0.9 
+- . 63 
+5.67 
+-0.6563 
+0.5876 
+0.5461 
+-0.4861 
+0.4358 
+Tangential 
+Sagittal 
+H 
+3,781 
+0.5 
+Image 
+3.15 
+2.52 
+0.3 
+0.2 
+1.26 
+0 1 
+0 
+-0.1 
+0 
+0.1 
+0,2 
+-0.2 
+( Millimeter ) 
+Fig . 4A 
+Fig . 4B 
+Distortion Curve 
+Lateral Color Curve 
+5.3 
+0.94 
+5.67 
+0.8 
+5.04 
+0.7 
+4.41 
+3.78 
+Image 
+3.15 
+Height 
+2.52 
+1.26 
+0.2 
+0 
+2 
+4 
+-20 -15 -10 -5 
+5 
+( Micrometer ) 
+( Percentage % ) 
+Fig . 4C 
+Fig . 4D 
+
+U.S. Patent 
+Jan. 3 , 2023 
+Sheet 4 of 12 
+US 11,543,627 B2 
+STOEN E2 E3 E4 
+S1 S2 S3 S4 S5 S6 57 58 59 
+$ 
+$ 10 311 312 313 314 315 316 317 
+Fig . 5 
+Longitudinal Aberration Curva 
+Astigmatic Curve 
+1 
+5.67 
+Wy 
+0.6563 
+-0.5876 
+-0.5461 
+0.4861 
+0.4358 
+5.04 
+-Tangential 
+*** 
+***** 
+3,78 
+Image 
+Height 
+2,52 
+1.89 
+0.2 
+1.26 
+0.63 
+*** 
+0.2 
+0.2 
+( Millimeter ) 
+( Millimeter ) 
+Fig . 6A 
+Fig . 6B 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 5 of 12 
+US 11,543,627 B2 
+Lateral Color Curve 
+Distortion Curve 
+6.3 
+1 
+5.67 
+0.9 
+0,7 
+3.78 
+0.6 
+3.15 
+Image 
+Height 
+2.52 
+0.4 
+1.26 
+0.2 
+0.63 
+* : 
+2 
+2 
+10 15 20 
+-20 15 10 5 
+5 
+( Micrometer 
+( Percentage ) 
+Fig . 60 
+Fig . 6D 
+STO EN E2 E3 E4 
+E5 / E6 / 07 18 
+UUUUU 
+??????? 
+UUUUUUUUUUUUUUUUUUUUUUU 
+SS2 S3 S4 S5 S6 S7 S8 99 
+ST 
+S10 S1 $ 
+33 13 S $$ 
+1 $ 537 
+Fig . 7 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 6 of 12 
+US 11,543,627 B2 
+Longitudinal Aberration Curve 
+Astigmatic Curve 
+1 
+WY 0.6563 
+5 
+Tangential 
+Sagittal 
+???????????? 
+I 0.4861 
+0.4358 
+4 
+Image 
+3 
+2 
+1 
+0.2 
+0.1 
+0.2 
+Fig . 8A 
+Fig . 8B 
+Distortion Curve 
+Lateral Color Curve 
+1 . 
+3 
+Height 
+2 
+0.3 
+1 
+5 
+S 
+2 
+( Percentage % 
+Fig . 8C 
+( Micrometer ) 
+Fig . 8D 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 7 of 12 
+US 11,543,627 B2 
+STONENE2 E3541 
+€ 5 
+6 / 47 / 48 
+MITIMIT 
+MIT 
+ST 52 53 54 55 56 57 58 59 
+$ 13 
+33 32 33 S4 S5 S6 S13 
+Fig . 9 
+Longitudinal Aberration Curve 
+Astigmatic Curve 
+6.3 
+0.9 
+0.6563 
+0.5876 
+5.67 
+? 
+? 
+? 
+? 
+0.8 
+Tangential 
+Sagittal 
+Y 
+HVILL 
+0.7 
+YY 
+4.41 
+0.4358 
+3.15 
+2.52 
+1.89 
+1.26 
+-0.2 
+-0.1 
+0.2 
+0.2 
+( Millimeter ) 
+( Millingeter ) 
+Fig . 10A 
+Fig . 10B 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 8 of 12 
+US 11,543,627 B2 
+Distortion Curve 
+Lateral Color Curve 
+0.6 
+Image 
+Height 
+2.52 
+1.89 
+1.26 
+0 , X 
+0.63 
+0.1 
+2 
+4 . 
+( Percentage ) 
+Fig . 10C 
+( Micrometer ) 
+Fig . 10D 
+STO EN E21 E3 E4 
+65 66 67 68 
+HMMMMMMMMMWMANYAMA 
+AANNNNAA 
+MAANA 
+S1 S2 S3 S4 SS S6 S7 S8 S9 
+with 
+10 S3 S2 S3 S4 S5 S? 17 
+Fig . 11 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 9 of 12 
+US 11,543,627 B2 
+Longitudinal Aberration Curve 
+Astigmatic Curve 
+-0.6563 
+-0.5876 
+5.67 
+Tangential 
+Sagittal 
+N 4 Yin 
+0.4851 
+0.4358 
+0.6 
+Image 
+Height 
+2.52 
+?? . 
+( Millimeter ) 
+Fig . 12A 
+Fig . 12B 
+Distortion Curve 
+Lateral Color Curve 
+Image 
+3.78 
+2.SZ 
+0.63 
+0 
+6 
+-2 
+0 
+2 
+( Percentage % ) 
+Fig . 12C 
+( Micrometer ) 
+Fig . 12D 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 10 of 12 
+US 11,543,627 B2 
+STO EN E2 E34 
+€ 5 E6 / E7 E8 
+Doc.DOC - 
+------------ 
+------------------------- 
+51 52 53 54 
+St S2 S3 S4 SS 96 97 98 99 
+$ 10 $ 11 312 313 314 315 316 317 
+Fig . 13 
+Astigmatic Curve 
+6.3 
+5.67 
+Longitudinal Aberration Curve 
+1 
+0.6563 
+0.5876 
+0.5461 
+0.7 
+0.4861 
+0.4358 
+0.5 
+5.04 
+Tangential 
+Sayiital 
+4.41 
+2.52 
+1.89 
+1.26 
+0.2 
+0.1111 
+-0.1 
+0.2 
+-0,2 
+0 
+0.2 
+Millimeter ) 
+( Millimeter ) 
+Fig . 14A 
+Fig . 14B 
+
+U.S. Patent 
+Jan. 3. 2023 
+Sheet 11 of 12 
+US 11,543,627 B2 
+Distortion Curve 
+Lateral Color Curve 
+6.3 
+9.67 
+5.04 
+0.8 
+Image 
+3.15 
+2.52 
+1.89 
+1.26 
+0.63 
+6 
+4 
+6 
+0 
+-2 
+0 
+2 
+( Percentage ) 
+Fig . 14C 
+-10 -7.5 -5 -2.5 0 2.5 5 7.5 10 
+( Micrometer ) 
+Fig . 14D 
+STO EN E2EE4 
+€ 5 € 6 / 67 / E8 
+ST 52 53 54 55 56 57 58 59 
+$ 10 311 312 313 314 315 316 317 
+Fig . 15 
+
+U.S. Patent 
+Jan. 3 , 2023 
+Sheet 12 of 12 
+US 11,543,627 B2 
+Longitudinal Aberration Curve 
+Astigmatic Curve 
+6 
+1 
+? 
+r 
+5 
+0.6963 
+0,5876 
+0.5461 
+0.4861 
+0.4358 
+- Tangential 
+Sagittal 
+YK 
+A 
+0.5 
+3 
+Height 
+2 
+0.3 
+1 
+0.1 . 
+-0.1 
+0.1 
+0.2 
+-0,2 
+0.2 
+( Millimeter ) 
+( Millimeter ) 
+Fig . 16B 
+Fig . 16A 
+Distortion Curve 
+Lateral Color Curve 
+1 
+0.9 
+5 
+Image 
+Height 
+3 
+2 
+1 
+0 
+2 
+4 
+6 
+-2 
+( Percentage % ) 
+Fig . 16C 
+-0 . 
+-10 -7.5 -5 -2.5 0 2.5 5 7.5 10 
+( Micrometer ) 
+Fig . 16D 
+
+5 
+a 
+US 11,543,627 B2 
+1 
+2 
+OPTICAL IMAGING LENS ASSEMBLY 
+In one implementation , an effective focal length f of the 
+optical imaging lens assembly and half of a maximal field 
+CROSS - REFERENCE TO RELATED 
+of - view angle HFOV of the optical imaging lens assembly 
+APPLICATION 
+may satisfy 5.5 mm < tan ( HFOV ) * f < 6.5 mm . 
+In one implementation , a distance TTL along the optical 
+This application claims benefit of priority to Chinese 
+axis from an object - side surface of the first lens to an 
+Patent Application No. 201910406719.8 filed on May 16 , 
+imaging plane of the optical imaging lens assembly and half 
+2019 before the China National Intellectual Property Admin 
+of a diagonal length ImgH of an effective pixel area on the 
+istration , the entire disclosure of which is incorporated 
+imaging plane of the optical imaging lens assembly may 
+herein by reference in its entity . 
+10 satisfy TTL / ImgH < 1.5 . 
+In one implementation , an effective focal length f of the 
+TECHNICAL FIELD 
+optical imaging lens assembly and an entrance pupil diam 
+eter EPD of the optical imaging lens assembly may satisfy 
+The present disclosure relates to an optical imaging lens 
+f / EPD < 2 . 
+assembly , specifically to an optical imaging lens assembly 15 
+In one implementation , a maximum effective radius DT31 
+including seven lenses . 
+of an object - side surface of the third lens and a maximum 
+effective radius DT71 of an object - side surface of the 
+BACKGROUND 
+seventh lens may satisfy O < DT31 / DT71 < 0.8 . 
+In one implementation , an air interval T45 along the 
+Recently , with the vigorous development in the field of 20 optical axis between the fourth lens and the fifth lens and an 
+smartphones , major smartphone manufacturers have more 
+air interval T56 along the optical axis between the fifth lens 
+new demands on lens assemblies of the smartphones . Espe- 
+and the sixth lens may satisfy 0.1 < T56 / T4550.95 . 
+cially in the main camera of high - end flagship models , the 
+In one implementation , a central thickness CT1 of the first 
+imaging lens assemblies of smartphones appear a growing 
+lens along the optical axis , a central thickness CT2 of the 
+trend toward large imaging plane , large wide angle , large 25 second lens along the optical axis and a central thickness 
+aperture , and ultra - thinness , which causes higher challenges 
+CT3 of the third lens along the optical axis may satisfy 
+for optical system design . 
+O < CT2 / ( CT1 + CT3 ) < 0.6 . 
+Compared with the lens assemblies of previous smart- 
+In one implementation , an effective focal length f of the 
+phone , the change of these main parameters greatly 
+optical imaging lens assembly and a combined focal length 
+improves the imaging ability and competitiveness of the lens 30 f12 of the first lens and a second lens may satisfy 0.2 < f / 
+assemblies of the smartphones . Large imaging plane means 
+f12 < 1 . 
+higher resolution , large wide angle means larger field - of- 
+In one implementation , a radius of curvature R9 of an 
+view , large aperture means more effective luminous flux and 
+object - side surface of the fifth lens and a radius of curvature 
+higher signal - to - noise ratio , and ultra - thinness can achieve a 
+R11 of an object - side surface of the sixth lens may satisfy 
+better compatibility with smartphones , so that the smart- 35 0 < R11 / R950.97 . 
+phones are easy to carry . Based on these demand challenges 
+In one implementation , an effective focal length f of the 
+required by smartphone suppliers , the traditional structure 
+optical imaging lens assembly , a radius of curvature R1 of 
+with five lenses or six lenses is not enough to effectively 
+an object - side surface of the first lens and a radius of 
+meet these challenges , and the optical imaging lens assem- 
+curvature R4 of an image - side surface of the second lens 
+bly with seven lenses will gradually become the mainstream . 40 may satisfy 0.7 < ( R1 + R4 ) / f < 1.4 . 
+The present disclosure intends to provide an optical 
+In one implementation , an effective focal length fl of the 
+imaging lens assembly having seven lenses and with a large 
+first lens and an effective local length f2 of the second lens 
+imaging plane , a large wide angle , a large aperture , and an 
+may satisfy 0 < / fi / f2 | < 0.8 . 
+ultra - thinness , which can better meet the application require- 
+In one implementation , a distance TTL along the optical 
+ments of the main camera on the next - generation high - end 45 axis from an object - side surface of the first lens to an 
+smartphone . 
+imaging plane of the optical imaging lens assembly and a 
+sum XCT of central thicknesses of the first lens to the 
+SUMMARY 
+seventh lens may satisfy 1.6 < TTL / ECT < 2.4 . 
+In one implementation , a radius of curvature R10 of the 
+The present disclosure provides an optical imaging lens 50 image - side surface of the fifth lens and a radius of curvature 
+assembly that is applicable to portable electronic products 
+R14 of an image - side surface of the seventh lens may satisfy 
+and at least solves or partially addresses at least one of the 
+O < R10 / R14s1 . 
+above disadvantages of the prior art . 
+In one implementation , a distance SAG72 along the 
+The present disclosure provides an optical imaging lens 
+optical axis from an intersection of an image - side surface of 
+assembly , which includes , sequentially from an object side 55 the seventh lens and the optical axis to an effective radius 
+to an image side along an optical axis : a first lens , having a 
+vertex of the image - side surface of the seventh lens may 
+positive refractive power : a second lens , having a refractive 
+satisfy -2 mm < SAG725-1.06 mm . 
+power : a third lens , having a refractive power ; a fourth lens , 
+The present disclosure provides an optical imaging lens 
+having a refractive power ; a fifth lens , having a negative 
+assembly which employs seven lenses . By properly dispos 
+refractive power , of which an image - side surface is a con- 60 ing half of a maximal field - of - view angle of the optical 
+cave surface : a sixth lens , having a refractive power , and a 
+imaging lens assembly and the effective focal length of the 
+seventh lens , having a negative refractive power . 
+lens assembly as well as the ratio between a distance along 
+In one implementation , a distance SAG51 along the 
+the optical axis from an object - side surface of the first lens 
+optical axis from an intersection of an object - side surface of 
+to an imaging plane of the optical imaging lens assembly and 
+the fifth lens and the optical axis to an effective radius vertex 65 half of a diagonal length of an effective pixel area on an 
+of the object - side surface of the fifth lens may satisfy -1 
+imaging plane of the optical imaging lens assembly , the 
+mm < SAG51 < 0 . 
+optical imaging lens assembly described above may have at 
+a 
+a 
+a 
+
+5 
+a 
+15 
+a 
+US 11,543,627 B2 
+3 
+4 
+least one of the advantages of a large imaging plane , a large 
+reference numerals designate the same elements . The 
+wide angle , a large aperture and ultra - thinness . 
+expression " and / or ” includes any and all combinations of 
+one or more of the associated listed items 
+. 
+BRIEF DESCRIPTION OF THE DRAWINGS 
+It should be noted that , in the present specification , the 
+expressions such as first , second and third are merely for 
+Other features , purpose and advantages of the present 
+distinguishing one feature from another feature without 
+disclosure will become apparent through detailed descrip- 
+indicating any limitation on the features . Thus , a first lens 
+tion of the non - limiting implementations given in conjunc 
+discussed below could be referred to as a second lens or a 
+tion with the accompanying drawings , in the drawings : 
+third lens without departing from the teachings of the 
+FIG 
+. 1 is a schematic structural view of an optical imaging 10 present disclosure . 
+lens assembly according to embodiment 1 of the present 
+In the accompanying drawings , for convenience of the 
+disclosure ; and FIGS . 2A - 2D illustrate a longitudinal aber 
+ration curve , an astigmatic curve , a distortion curve and a 
+description , thicknesses , sizes and shapes of lenses have 
+lateral color curve of the optical imaging lens assembly 
+been slightly exaggerated . Specifically , spherical or aspheric 
+according to embodiment 1 , respectively ; 
+shapes shown in the accompanying drawings are shown as 
+FIG 
+. 3 is a schematic structural view of an optical imaging 
+examples . That is , spherical or aspheric shapes are not 
+lens assembly according to embodiment 2 of the present 
+limited to the spherical or aspheric shapes shown in the 
+disclosure ; and FIGS . 4A - 4D illustrate a longitudinal aber 
+accompanying drawings . The accompanying drawings are 
+ration curve , an astigmatic curve , a distortion curve and a 
+merely examples , not strictly drawn to scale 
+. 
+lateral color curve of the optical imaging lens assembly 20 
+Herein , a paraxial region refers to a region near the optical 
+according to embodiment 2 , respectively ; 
+axis . If a surface of a lens is a convex surface and the 
+FIG 
+. 5 is a schematic structural view of an optical imaging 
+position of the convex is not defined , it indicates that the 
+lens assembly according to embodiment 3 of the present 
+surface of the lens is convex at least in the paraxial region ; 
+disclosure ; and FIGS . 6A - 6D illustrate a longitudinal aber 
+and if a surface of a lens is a concave surface and the 
+ration curve , an astigmatic curve , a distortion curve and a 25 position of the concave is not defined , it indicates that the 
+lateral color curve of the optical imaging lens assembly 
+surface of the lens is concave at least in the paraxial region . 
+according to embodiment 3 , respectively ; 
+The surface of each lens closest to the object side is referred 
+FIG 
+. 7 is a schematic structural view of an optical imaging 
+to as an object - side surface , and the surface of each lens 
+lens assembly according to embodiment 4 of the present 
+closest to the image side is referred to as an image - side 
+disclosure ; and FIGS . 8A - 8D illustrate a longitudinal aber- 30 surface . 
+ration curve , an astigmatic curve , a distortion curve and a 
+It should be further understood that the terms " compris 
+lateral color curve of the optical imaging lens assembly 
+ing , ” “ including , ” “ having , " " containing ” and / or " contain . ” 
+according to embodiment 4 , respectively . 
+when used in the specification , specify the presence of stated 
+FIG 
+. 9 is a schematic structural view of an optical imaging 
+features , elements and / or components , but do not exclude 
+lens assembly according to embodiment 5 of the present 35 the presence or addition of one or more other features , 
+disclosure ; and FIGS . 10A - 10D illustrate a longitudinal 
+elements , components and / or combinations thereof . In addi 
+aberration curve , an astigmatic curve , a distortion curve and 
+tion , expressions , such as “ at least one of , ” when preceding 
+a lateral color curve of the optical imaging lens assembly 
+a list of features , modify the entire list of features rather than 
+according to embodiment 5 , respectively ; 
+an individual clement in the list . Further , the use of “ may ” , 
+FIG 
+. 11 is a schematic structural view of an optical 40 when describing implementations of the present disclosure , 
+imaging lens assembly according to embodiment 6 of the 
+refers to “ one or more implementations of the present 
+present disclosure ; and FIGS . 12A - 12D illustrate a longitu- 
+disclosure . ” Also , the term “ exemplary ” is intended to refer 
+dinal aberration curve , an astigmatic curve , a distortion 
+to an example or illustration . 
+curve and a lateral color curve of the optical imaging lens 
+Unless otherwise defined , all terms ( including technical 
+assembly according to embodiment 6 , respectively ; 
+45 and scientific terms ) used herein have the same meaning as 
+FIG 
+. 13 is a schematic structural view of an optical 
+commonly understood by those of ordinary skill in the art to 
+imaging lens assembly according to embodiment 7 of the 
+which the present disclosure belongs . It will be further 
+present disclosure ; and FIGS . 14A - 14D illustrate a longitu- 
+understood that terms 
+, such as those defined in commonly 
+dinal aberration curve , an astigmatic curve , a distortion 
+used dictionaries , should be interpreted as having a meaning 
+curve and a lateral color curve of the optical imaging lens 50 that is consistent with the meaning in the context of the 
+assembly according to embodiment 7 , respectively ; 
+relevant art and will not be interpreted in an idealized or 
+FIG 
+. 15 is a schematic structural view of an optical 
+overly formal sense , unless expressly so defined herein . 
+imaging lens assembly according to embodiment 8 of the 
+It should also be noted that , the embodiments in the 
+present disclosure ; and FIGS . 16A - 16D illustrate a longitu- 
+present disclosure and the features in the embodiments may 
+dinal aberration curve , an astigmatic curve , a distortion 55 be combined with each other on a non - conflict basis . The 
+curve and a lateral color curve of the optical imaging lens 
+present disclosure will be described in detail below with 
+assembly according to embodiment 8 , respectively . 
+reference to the accompanying drawings and in combination 
+with the embodiments . 
+DETAILED DESCRIPTION OF EMBODIMENTS 
+The features , principles , and other aspects of the present 
+60 disclosure are described in detail below 
+. 
+For a better understanding of the present disclosure , 
+An optical imaging lens assembly according to exemplary 
+various aspects of the present disclosure will be described in 
+implementations of the present disclosure includes , sequen 
+more detail with reference to the drawings . It should be 
+tially from an object side to an image side along an optical 
+understood that , these detailed descriptions are merely used 
+axis : a first lens , having a positive refractive power ; a second 
+for describing exemplary embodiments of the present dis- 65 lens , having a refractive power ; a third lens , having a 
+closure , but not in any way for limiting the scope of the 
+refractive power ; a fourth lens , having a refractive power ; a 
+present disclosure . Throughout the specification , the same 
+fifth lens , having a refractive power , and an image - side 
+. 
+a 
+
+more 
+US 11,543,627 B2 
+5 
+6 
+surface thereof is a concave surface ; a sixth lens , having a 
+turization of the optical imaging lens assembly will be 
+refractive power , and a seventh lens , having a negative 
+realized and the resolution of the optical imaging lens 
+refractive power . 
+assembly will be improved . 
+In an exemplary implementation , the second lens may 
+In an exemplary implementation , an air interval T45 along 
+have a negative refractive power 
+, the fourth lens may have 5 the optical axis between the fourth lens and the fifth lens and 
+a positive refractive power 
+, the fifth lens may have a 
+an air interval T56 along the optical axis between the fifth 
+negative refractive power , and the seventh lens may have a 
+lens and the sixth lens may satisfy 0.1 < T56 / T4550.95 , and 
+negative refractive power . 
+more specifically , 0.4sT56 / T4550.95 . By constraining the 
+In an exemplary implementation , an image - side surface of 
+air interval along the optical axis between the fourth lens and 
+the first lens may be a concave surface ; an object - side 10 the fifth lens and the air interval along the optical axis 
+surface of the second lens may be a convex surface ; and an 
+between the fifth lens and the sixth lens , the field curvature 
+object - side surface of the third lens may be a convex surface 
+generated by each lens in the imaging lens assembly can be 
+and an image - side surface thereof may be a concave surface . 
+compensated , so that the optical imaging lens assembly has 
+In an exemplary implementation , a distance SAG51 along 
+appropriate field curvature . 
+the optical axis from an intersection of an object - side surface 15 
+In an exemplary implementation , a central thickness CT1 
+of the fifth lens and the optical axis to an effective radius 
+of the first lens along the optical axis , a central thickness 
+vertex of the object - side surface of the fifth lens may satisfy 
+CT2 of the second lens along the optical axis and a central 
+-1 mm < SAG51 < 0 , 
+and 
+specifically , 
+-0.91 
+thickness CT3 of the third lens along the optical axis may 
+mmsSAG515-0.25 mm 
+. By constraining the distance along 
+satisfy ( < CT2 / ( CT1 + CT3 ) < 0.6 , and more specifically , 
+the optical axis from ( he intersection of the object - side 20 0.21sCT2 / CT1 + CT3 ) 50.44 . By constraining the ratio 
+surface of the fifth lens and the optical axis to the effective 
+between the central thickness of the second lens along the 
+radius vertex of the object - side surface of the fifth lens , the 
+optical axis and the sum of the central thickness of the first 
+imaging effect with a large imaging plane for the imaging 
+lens along the optical axis and the central thickness of the 
+lens assembly is achieved , thereby ensuring higher optical 
+third lens along the optical axis , it is possible to ensure that 
+performance and better processability . 
+25 the optical lens assembly has good processability character 
+In an exemplary implementation , an effective focal length 
+istics , and the spaced distance along the optical axis from the 
+fof the optical imaging lens assembly and half of a maximal 
+object - side surface to the image - side surface of the first lens 
+field - of - view angle HFOV of the optical imaging lens 
+is within a certain range . 
+assembly may satisfy 5.5 mm < tan ( HFOV ) * f < 6.5 mm , and 
+In an exemplary implementation , an effective focal length 
+more specifically , 5.71 mmstan ( HFOV ) * f56.11 mm . By 30 f of the optical imaging lens assembly and a combined focal 
+constraining half of the maximal field - of - view angle of the 
+length f12 of the first lens and a second lens may satisfy 
+optical imaging lens assembly and controlling the effective 
+0.2 < f / f12 < 1 , and more specifically , 0.49sf / f1250.88 . By 
+focal length of the optical imaging lens assembly , the 
+constraining the ratio between the combined focal length of 
+imaging effect with a large imaging plane for the imaging 
+the first lens and the second lens and the effective focal 
+lens assembly is achieved , thereby ensuring higher optical 35 length of the optical imaging lens assembly , the first lens and 
+performance and better processability . 
+the second lens as a whole can be used as a lens group with 
+In an exemplary implementation , a distance TTL along 
+an appropriate positive refractive power to offset the aber 
+the optical axis from an object - side surface of the first lens 
+rations generated by the lens with a negative refractive 
+to an imaging plane of the optical imaging lens assembly and 
+power 
+, thereby obtaining a good imaging quality and achiev 
+half of a diagonal length ImgH of an effective pixel area on 40 ing the effect of high resolution . 
+the imaging plane of the optical imaging lens assembly may 
+In an exemplary implementation , a radius of curvature R9 
+satisfy TTL / ImgH < 1.5 , and more specifically , 1.21sTTL / 
+of an object - side surface of the fifth lens and a radius of 
+ImgHs1.35 . By constraining the ratio between the distance 
+curvature R11 of an object - side surface of the sixth lens may 
+along the optical axis from the object - side surface of the first 
+satisfy ( < R11 / R950.97 , and more specifically , 0.35R11 / 
+lens to the imaging plane of the optical imaging lens 45 R950.97 . By properly controlling the ratio between the 
+assembly and half of the diagonal length of the effective 
+radius of curvature of the object - side surface of the fifth lens 
+pixel area on the imaging plane of the optical imaging lens 
+and the radius of curvature of the object - side surface of the 
+assembly , it is possible to achieve both ultra - thinness and 
+sixth lens , the longitudinal aberration generated by the 
+high pixels for the optical imaging lens assembly . 
+imaging lens assembly can be effectively offset . 
+In an exemplary implementation , an effective focal length 50 
+In an exemplary implementation , an effective focal length 
+f of the optical imaging lens assembly and an entrance pupil 
+f of the optical imaging lens assembly , a radius of curvature 
+diameter EPD of the optical imaging lens assembly may 
+R1 of an object - side surface of the first lens and a radius of 
+satisfy f / EPD < 2 , and more specifically , 1.87sf / EPD51.90 . 
+curvature R4 of an image - side surface of the second lens 
+By properly disposing the refractive power and constraining 
+may satisfy 0.7 < ( R1 + R4 ) / f < 1.4 , and more specifically , 
+the entrance pupil diameter of the optical imaging lens 55 0.93s ( R1 + R4 ) /fs1.16 . By constraining the radii of curvature 
+assembly , the F - number of the optical imaging lens assem- 
+of the object - side surface of the first lens and the image - side 
+bly with large image surface will be small , and thus ensuring 
+surface of the second lens , the magnitude of optical distor 
+that the optical imaging lens assembly has a large aperture 
+tion can be reduced , and a better imaging quality can be 
+and a good imaging quality even in a dark environment . 
+ensured . 
+In an exemplary implementation , a maximum effective 60 
+In an exemplary implementation , an effective focal length 
+radius DT31 of an object - side surface of the third lens and 
+fl of the first lens and an effective focal length f2 of the 
+a maximum effective radius DT71 of an object - side surface 
+second lens may satisfy 0 < / fi / f21 < 0.8 . and more specifically . 
+of the seventh lens may satisfy O < DT31 / DT71 < 0.8 , and 
+0.30s | f1 / f2 | s0.53 . By properly controlling the refractive 
+more specifically , 0.315DT31 / DT7150.58 . By limiting the 
+powers of the first lens and the second lens , the optical 
+maximum effective radii of the object - side surfaces of the 65 sensitivity of the first lens and the second lens will be 
+third lens and the seventh lens , the size of the optical 
+effectively reduced , which is more beneficial to mass pro 
+imaging lens assembly can be reduced , thereby the minia- 
+duction . 
+a 
+
+10 
+15 
+20 
+25 
+US 11,543,627 B2 
+7 
+8 
+In an exemplary implementation , a distance TTL along 
+advantages described in the present disclosure without 
+the optical axis from an object - side surface of the first lens 
+departing from the technical solutions to be protected herein . 
+to an imaging plane of the optical imaging lens assembly and 
+For example , although seven lenses have been described as 
+a sum ECT of central thicknesses of the first lens to the 
+an example in the implementations , the optical imaging lens 
+seventh lens may satisfy 1.6 < TTLECT < 2.4 , and more spe- 5 assembly is not limited to including seven lenses . The 
+cifically , 1.90sTTL / ECTS2.16 . With an appropriate layout 
+optical imaging lens assembly may also include other num 
+for the size , the large aperture and high resolution are 
+bers of lenses if desired . Specific embodiments applicable to 
+realized while the height is reduced and the effect of 
+the optical imaging lens assembly of the above implemen 
+ultra - thin is achieved . 
+tations will be further described below with reference to the 
+In an exemplary implementation , a radius of curvature 
+accompanying drawings . 
+R10 of the image - side surface of the fifth lens and a radius 
+of curvature R14 of an image - side surface of the seventh 
+Embodiment 1 
+lens may satisfy O < R10 / R14s1 , and more specifically , 
+0.205R10 / R14s1 . By properly controlling the ratio between 
+optical imaging lens assembly according to embodi 
+the radius of curvature of the image - side surface of the fifth 
+ment 1 of the present disclosure is described below with 
+lens and the radius of curvature of the image - side surface of 
+reference to FIG 
+. 1 to FIG 
+. 2D 
+. FIG 
+. 1 is a schematic 
+the seventh lens , the longitudinal aberration of the optical 
+structural view of an optical imaging lens assembly accord 
+imaging lens assembly can be effectively offset . 
+ing to embodiment 1 of the present disclosure . 
+In an exemplary implementation , a distance SAG72 along 
+As shown in FIG . 1 , the optical imaging lens assembly 
+the optical axis from an intersection of an image - side surface 
+includes , sequentially from an object side to an image side 
+of the seventh lens and the optical axis to an effective radius 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+vertex of the image - side surface of the seventh lens may 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , a 
+satisfy -2 mm < SAG725-1.06 mm , and more specifically , 
+sixth lens E6 , a seventh lens E7 , an optical filter E8 and an 
+-1.76 mmsSAG725-1.06 mm . The distance along the opti- 
+imaging plane S17 . 
+cal axis from the intersection of the image - side surface of the 
+The first lens E1 has a positive refractive power , an 
+seventh lens and the optical axis to the effective radius 
+object - side surface S1 thereof is a convex surface , and an 
+vertex of the image - side surface of the seventh lens is 
+image - side surface S2 thereof is a concave surface . The 
+properly controlled to adjust the chief ray angle of the 
+second lens E2 has a negative refractive power , an object 
+optical imaging lens assembly , so that the relative brightness 
+side surface S3 thereof is a convex surface , and an image 
+of the optical imaging lens assembly will be improved 
+side surface S4 thereof is a concave surface . The third lens 
+effectively and the image resolution will be increased . 
+E3 has a negative refractive power , an object - side surface S5 
+In an implementation of the present disclosure , at least 
+thereof is a convex surface , and an image - side surface S6 
+one of the surfaces of each lens is an aspheric surface , that 
+thereof is a concave surface . The fourth lens E4 has a 
+is , at least one of the object - side surface and the image - side 
+positive refractive power , an object - side surface S7 thereof 
+surface of each of the first lens , the second lens , the third 
+is a convex surface , and an image - side surface S8 thereof is 
+lens , the fourth lens , the fifth lens , the sixth lens and the 
+a convex surface . The fifth lens E5 has a negative refractive 
+seventh lens , is an aspheric surface . The aspheric lens is 
+power , an object - side surface S9 thereof is a convex surface , 
+characterize by a continuous change in curvature from the 
+and an image - side surface S10 thereof is a concave surface . 
+center to the periphery thereof 
+. Unlike a spherical lens 
+The sixth lens E6 has 
+positive refractive power , an 
+having a constant curvature from the center to the periphery 
+object - side surface S11 thereof is a convex surface , and an 
+thereof , an aspheric lens has a better characteristics in radius 
+image - side surface S12 thereof is a concave surface . The 
+of curvature , and has the advantages of improved distorted 
+seventh lens E7 has a negative refractive power , an object 
+aberration and astigmatic aberration . With the aspheric lens , 
+side surface S13 thereof is a concave surface , and an 
+the aberrations that occur during imaging can be eliminated 
+image - side surface S14 thereof is a concave surface . The 
+as much as possible , thereby improving the image quality . 
+optical filter E8 has an object - side surface S15 and an 
+Alternatively , both the object - side surface and the image- 
+image - side surface S16 . Light from the object sequentially 
+side surface of each of the first lens , the second lens , the third 
+passes through the respective surfaces Si to S16 and is 
+lens , the fourth lens , the fifth lens , the sixth lens , and the 
+finally imaged on the imaging plane S17 . 
+seventh lens are aspheric surfaces . 
+Table 1 is a table showing basic parameters of the optical 
+However , the one skilled in the art will understand that the 
+imaging lens assembly in embodiment 1 , wherein the units 
+numbers of lenses constituting the optical imaging lens 
+for the radius of curvature , the thickness and the focal length 
+assembly can be changed to obtain the various results and 
+are millimeter ( mm ) . 
+30 
+35 
+40 
+45 
+a 
+50 
+TABLE 1 
+Material 
+Lens Surface 
+number number 
+Surface 
+type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Thickness 
+Focal 
+length 
+E1 
+1.68 
+56.11 
+6.41 
+OBJ 
+STO 
+S1 
+S2 
+S3 
+S4 
+S5 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspberic 
+aspheric 
+aspheric 
+infinite 
+infinite 
+2.9841 
+18.2182 
+4.8961 
+3.2815 
+16.6055 
+8.7326 
+infinite 
+-0.5642 
+0.8114 
+0.0500 
+0.3000 
+0.4764 
+0.5142 
+0.2313 
+E2 
+1.68 
+19.75 
+-15.83 
+-0.0149 
+-9.1498 
+-29.6131 
+-1.1091 
+1.8158 
+11.4971 
+E3 
+1.68 
+19.75 
+-27.84 
+S6 
+
+US 11,543,627 B2 
+9 
+TABLE 1 - continued 
+10 
+Material 
+Lens Surface 
+number number 
+Surface 
+type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E4 
+1.68 
+56.11 
+10.63 
+E5 
+1.61 
+28.31 
+-24.27 
+E6 
+1.68 
+56.11 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+-47.1753 
+10.6102 
+16.5392 
+-0.8825 
+-0.4302 
+-19.9017 
+-0.9215 
+2.6441 
+10.91 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+spherical 
+10.3440 
+-12.8689 
+7.3788 
+4.7236 
+3.8298 
+7.7155 
+-4.8735 
+11.0121 
+infinite 
+infinite 
+infinite 
+0.8545 
+0.9494 
+0.3870 
+0.4056 
+0.7806 
+0.8962 
+0.6084 
+0.3452 
+0.1100 
+0.4000 
+E7 
+1.54 
+55.87 
+-6.20 
+E8 
+1.52 
+64.17 
+a 
+a 
+In the embodiment 1 , an effective focal length of the 
+FIG 
+. 2A illustrates a longitudinal aberration curve of the 
+optical imaging lens assembly satisfies f = 6.76 mm , a dis- 
+optical imaging lens assembly according to embodiment 1 , 
+tance along the optical axis from the object - side surface S1 20 representing deviations of focal points converged by light of 
+of the first lens E1 to the imaging plane S17 satisfies 
+different wavelengths after passing through the optical imag 
+TTL = 8.12 mm , half of a diagonal length of an effective pixel 
+ing lens assembly . FIG 
+. 2B illustrates an astigmatic curve of 
+area on the imaging plane S17 satisfies ImgH = 6.25 mm 
+, half 
+the optical imaging lens assembly according to embodiment 
+of a maximal field - of - view of the optical imaging lens 
+1 , representing a curvature of a tangential plane and a 
+assembly satisfies HFOV = 41.33 ° , and a F number satisfies 25 curvature of a sagittal plane . FIG 
+. 2C illustrates a distortion 
+Fno = 1.87 . 
+curve of the optical imaging lens assembly according to 
+In the embodiment 1 , the object - side surface and the 
+embodiment 1 , representing amounts of distortion corre 
+image - side surface of any one of the first lens E1 to the 
+sponding to different field - of - view angles . FIG 
+. 2D illus 
+seventh lens E7 are aspheric , and the surface shape x of each 
+trates a lateral color curve of the optical imaging lens 
+aspheric lens can be defined by using , but not limited to , thee 30 assembly according to embodiment 1 , representing devia 
+following aspheric formula : 
+tions of different image heights on an imaging plane after 
+light passes through the optical imaging lens assembly . It 
+can he seen from FIG 
+. 2A to FIG 
+. 2D that the optical 
+ch ? 
+( 1 ) 
+imaging lens assembly provided in embodiment 1 can 
++ ?Ain ' 
+1 + V1 – ( k + 1 ) c2h2 
+35 achieve a good imaging quality . 
+x = 
+Embodiment 2 
+Here , x is the sag — the axis - component of the displace 
+ment of the aspheric surface from the aspheric vertex , when 
+An optical imaging lens assembly according to embodi 
+the aspheric surface is at height h from the optical axis ; c is 40 ment 2 of the present disclosure is described below with 
+the paraxial curvature of the aspheric surface , c = 1 / R ( that is , 
+reference to FIG 
+. 3 to FIG 
+. 4D 
+. In this embodiment and the 
+the paraxial curvature c is reciprocal of the radius of 
+following embodiments , for the purpose of brevity , the 
+curvature in the above Table 1 ) ; k is the conic coe 
+description of parts similar 
+those in embodiment 1 will be 
+and Ai is a correction coefficient for the i - th order of the 
+omitted . FIG 
+. 3 is a schematic structural view of the optical 
+aspheric surface . Table 2 below shows high - order coeffi- 45 imaging lens assembly according to embodiment 2 of the 
+cients A4 , Ag 
+, A10 , A12 , A14 , A16 , A18 and A20 applicable to 
+present disclosure . 
+each aspheric surface S1 - S14 in embodiment 1 . 
+As shown in FIG 
+. 3 , the optical imaging lens assembly 
+Table 2 gives high - order coefficients applicable to each 
+includes , sequentially from an object side to an image side 
+aspheric surface in embodiment 1 . 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+a 
+, 
+TABLE 2 
+surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-1.1210E - 04 2.4299E - 03 -5.5261 E - 03 7.8849E - 03 -6.7735E - 03 3.5522E - 03 -1.1194E - 03 
+1.9481E - 04 -1.4553E - 05 
+1.0753E - 02 7.4058E - 03 -4.0715E - 02 5.5763E - 02 -4.1934E - 02 
+1.9154E - 02 -5.2292E - 03 7.7592E - 04 -4.7913E - 05 
+9.5569E - 03 5.5895E - 03 -3.8347E - 02 5.4389E - 02 -4.1072E - 02 
+1.8815E - 02 -5.1206E - 03 
+7.4968E - 04 -4.4695E - 05 
+2.5797E - 03 
+1.8706E - 04 -4.2835E - 04 -1.6313E - 02 3.3742E - 02 -3.1513E - 02 
+1.5944E - 02 -4.2081E - 03 4.5467E - 04 
+-8.1098E - 03 -1.9563E - 03 
+5.8388E - 03 -1.3213E - 02 
+1.3466E - 02 -8.9664E - 03 
+4.2138E - 03 -1.1657E - 03 
+1.3501 E - 04 
+-1.5864E - 02 1.8434E - 02 -3.7389E - 02 6.1440E - 02 -6.5297E - 02 4.3819E - 02 -1.7549E - 02 3.8852E - O3 -3.7018E - 04 
+-4.0355E - 02 2.8552E - 02 -4.9508E - 02 5.6237E - 02 -4.0060E - 02 
+1.7561E - 02 -4.3832E - 03 
+5.5150E - 04 -2.5757E - 05 
+-3.4251E - 02 8.2152E - 03 -4.5994E - 03 -1.7689E - 03 4.1136E - 03 -2.6133E - 03 8.5400E - 04 -1.4066E - 04 9.1228E - 06 
+-4.0750E - 02 1.5315E - 02 -6.8087E - 03 
+1.3320E - 03 -1.5058E - 04 2.4948E - 05 -1.5497E - 05 4.2115E - 06 -3.4845E - 07 
+-5.7070E - 02 1.9016E - 02 -5.1057E - 03 7.7961E - 04 -6.8199E - 05 
+8.9838E - 07 
+1.0502E - 06 -1.5746E - 07 7.0706E - 09 
+-1.9513E - 02 -7.9621E - 03 
+2.7373E - O3 -3.8246E - 04 -2.6582E - 05 
+1.6741E - 05 -2.2172E - 07 
+1.2736E - 07 -2.7765E - 09 
+2.5225E - 02 -1.9107E - 02 4.9969E - 03 -7.6513E - 04 5.2977E - 05 
+1.9396E - 06 -5.9652E - 07 3.7475E - 08 -8.0132E - 10 
+-3.5346E - 03 -3.0993E - 03 
+1.0241E - 03 -1.2448E - 04 8.2065E - 06 -3.1969E - 07 7.3302E - 09 -9.1337E - 11 
+4.7684E - 13 
+-2.0888E - 02 2.1558E - 03 -2.4053E - 04 3.0567E - 05 -2.8627E - 06 
+1.5316E - 07 -4.2640E - 09 5.3005E - 11 -1.7377E - 13 
+
+a 
+US 11,543,627 B2 
+11 
+12 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , 
+power 
+, an object - side surface S9 thereof is a convex surface , 
+sixth lens E6 , a seventh lens E7 
+, an optical filter E8 and an 
+and an image - side surface S10 thereof is a concave surface . 
+imaging plane S17 . 
+The sixth lens E6 has 
+positive refractive power , an 
+The first lens E1 has a positive refractive power 
+, an 
+object - side surface S11 thereof is a convex surface , and an 
+object - side surface S1 thereof is a convex surface , and an 5 image - side surface S12 thereof is a concave surface . The 
+seventh lens E7 has a negative refractive power , an object 
+image - side surface S2 thereof is a concave surface . The 
+side surface S13 thereof is a concave surface , and an 
+second lens E2 has a negative refractive power 
+, an object 
+image - side surface S14 thereof is a concave surface . The 
+side surface S3 thereof is a convex surface , and an image 
+optical filter E8 has an object - side surface S15 and an 
+side surface S4 thereof is a concave surface . The third lens 
+E3 has a positive refractive power , an object - side surface S5 10 image - side surface S16 . Light from the object sequentially 
+passes through the respective surfaces S1 to $ 16 and is 
+thereof is a convex surface , and an image - side surface S6 
+finally imaged on the imaging plane S17 . 
+thereof is a concave surface . The fourth lens E4 has a 
+Table 3 is a table showing basic parameters of the optical 
+positive refractive power , an object - side surface S7 thereof 
+imaging lens assembly in embodiment 2 , wherein the units 
+is a convex surface , and an image - side surface S8 thereof is 
+for the radius of curvature , the thickness and the focal length 
+a concave surface . The fifth lens E5 has a negative refractive 
+are millimeter ( mm ) . 
+TABLE 3 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Thickness 
+Focal 
+length 
+E1 
+1.68 
+56.11 
+5.06 
+E2 
+1.68 
+19.25 
+-9.49 
+E3 
+1.68 
+19.25 
+37.29 
+E4 
+1.68 
+56.11 
+396.50 
+OBJ 
+STO 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+infinite 
+infinite 
+2.3955 
+15.1777 
+17.4330 
+4.6739 
+7.4179 
+10.2834 
+102.6616 
+194.7479 
+9.7338 
+6.3567 
+4.1679 
+45.3787 
+-4.0641 
+9.7338 
+infinite 
+infinite 
+infinite 
+infinite 
+-0.7615 
+1.0395 
+0.0400 
+0.3000 
+0.2500 
+0.3582 
+0.3711 
+0.5092 
+0.5034 
+0.4388 
+0.4763 
+0.6985 
+1.1071 
+0.6331 
+0.3049 
+0.1100 
+0.4000 
+-0.0042 
+12.0927 
+-21.8278 
+-0.4568 
+1.3825 
+3.5653 
+1.0809 
+-0.1292 
+3.0001 
+0.2109 
+-0.3134 
+20.1075 
+-0.8930 
+2.7206 
+E5 
+1.61 
+28.31 
+- 31.68 
+E6 
+1.68 
+56.11 
+8.35 
+E7 
+1.54 
+55.87 
+-5.25 
+E8 
+1.52 .. 
+64.17 
+40 
+45 
+In the embodiment 2 , an effective focal length of the 
+optical imaging lens assembly satisfies f = 6.64 mm , a dis 
+tance along the optical axis from the object - side surface S1 
+of the first lens E1 to the imaging plane S17 satisfies 
+TTL = 7.54 mm , half of the diagonal length of an effective 
+pixel area on the imaging plane S17 satisfies ImgH = 6.25 
+mm , half of a maximal field - of - view of the optical imaging 
+lens assembly satisfies HFOV = 42.44 ° , and a F number 
+satisfies Fno = 1.87 . 
+Table 4 shows high - order coefficients applicable to each 
+50 aspheric surface in embodiment 2 , wherein the surface shape 
+of each aspheric surface in embodiment 2 can be defined by 
+the formula ( 1 ) given in the above embodiment 1 . 
+TABLE 4 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+-1.1560E - 03 
+1.1534E - 02 
+1.1596E - 02 
+4.5202E - 03 
+-9.5052E - 03 
+-1.2210E - 02 
+-2.7775E - 01 
+-3.4539E - 02 
+-5.8737E - 02 
+-7.6753E - 02 
+-2.7448E - 02 
+6.0740E - 03 
+-1.9252E - 02 
+-1.8128E - 02 
+-1.1446E - 02 
+-1.0693E - 02 
+9.9778E - 03 
+7.3165E - 04 
+1.7794E - 02 
+2.6047E - 02 
+3.3521E - 02 
+-3.4378E - 03 
+-1.1180E - 02 
+2.3166E - 02 
+2.1751E - 02 
+3.0280E - 02 
+2.7323E - 02 
+-2.7692E - 02 
+7.0279E - 03 
+-2.3904E - 02 
+-7.9526E - 03 
+-1.2164E - 02 
+2.0703E - 03 
+1.2953E - 02 
+-2.1426E - 02 
+-1.8573E - 02 
+-5.4439E - 02 
+-4.7793E - 02 
+5.2302E - 02 
+-2.0065E - 02 
+2.0752E - 02 
+-3.2049E - 03 
+2.8073E - 03 
+-4.6891E - 04 
+-9.4184E - 03 
+1.4172E - 02 
+1.1144E - 02 
+6.1997E - 02 
+5.0908E - 02 
+-5.8869E - 02 
+2.4127E - 02 
+-1.2816E - 02 
+3.8839E - 03 
+-4.1680E - 02 . 
+2.2101E - 05 
+S8 
+S9 
+S10 
+S11 
+
+US 11,543,627 B2 
+13 
+14 
+TABLE 4 - continued 
+S12 
+S13 
+S14 
+1.4907E - 02 
+-1.0480E - 02 
+-2.2056E - 02 
+-1.4501E - 02 
+-2.3577E - 04 
+2.9748E - 03 
+4.5474E - 03 
+5.1800E - 04 
+-3.6225E - 04 
+-9.0862E - 04 
+-7.4988E - 05 
+3.1895E - 05 
+1.1176E - 04 
+5.2638E - 06 
+-1.6870E - 06 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+4.3289E - 03 
+-6.2265E - 03 
+-4.1974E - 03 
+-4.4222E - 02 
+-3.4413E - 02 
+4.0666E - 02 
+-1.5886E - 07 
+5.4342E - 03 
+-1.7324E - 03 
+3.3793E - 05 
+8.5260E - 06 
+-7.6537E - 06 
+-2.1065E - 07 
+3.1723E - 08 
+-1.2248E - 03 
+1.7049E - 03 
+8.8751E - 04 
+1.9213E - 02 
+1.4512E - 02 
+-1.6613E - 02 
+6.0442E - 03 
+-1.4710E - 03 
+4.2404E - 04 
+7.0457E - 07 
+-1.5073E - 00 
+2.2785E - 07 
+4.8752E - 09 
+1.1973E - 09 
+1.9540E - 04 
+-2.6080E - 04 
+-7.6952E - 05 
+-4.6387E - 03 
+-3.4532E - 03 
+3.7268E - 03 
+-1.2189E - 03 
+2.2945E - 04 
+-5.5912E - 05 
+-4.0347E - 07 
+9.5703E - 08 
+1.0301E - 09 
+-6.0674E - 11 
+-6.6402E - 11 
+-1.3668E - 05 
+1.6531E - 05 
+-7.6717E - 07 
+4.8088E - 04 
+3.5459E - 04 
+-3.5527E - 04 
+9.9710E - 05 
+-1.5563E - 05 
+3.1329E - 06 
+2.3399E - 08 
+-2.1958E - 09 
+-1.4761E - 10 
+3.1427E - 13 
+8.6076E - 13 
+a 
+a 
+30 
+35 
+FIG 
+. 4A illustrates a longitudinal aberration curve of the 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , a 
+optical imaging lens assembly according to embodiment 2 , 
+sixth lens E6 , a seventh lens E7 
+, an optical filter E8 and an 
+representing deviations of focal points converged by light of 
+imaging plane S17 . 
+different wavelengths after passing through the optical imag- 25 
+The first lens E1 has a positive refractive power , an 
+ing lens assembly . FIG 
+. 4B illustrates an astigmatic curve of 
+object - side surface S1 thereof is a convex surface , and an 
+the optical imaging lens assembly according to embodiment 
+image - side surface S2 thereof is a concave surface . The 
+second lens E2 has a negative refractive power , an object 
+2 , representing a curvature of a tangential plane and a 
+side surface S3 thereof is a convex surface , and an image 
+curvature of a sagittal plane . FIG 
+. 4C illustrates a distortion 
+side surface S4 thereof is a concave surface . The third lens 
+curve of the optical imaging lens assembly according to 
+E3 has a positive refractive power 
+, an object - side surface S5 
+embodiment 2 , representing amounts of distortion corre- 
+thereof is a convex surface , and an image - side surface S6 
+sponding to different field - of - view angles . FIG 
+. 4D illus- 
+thereof is a concave surface . The fourth lens E4 has a 
+trates a lateral color curve of the optical imaging lens 
+positive refractive power , an object - side surface S7 thereof 
+assembly according to embodiment 2 , representing devia 
+is a convex surface , and an image - side surface S8 thereof is 
+tions of different image heights on an imaging plane after 
+a concave surface . The fifth lens E5 has a negative refractive 
+light passes through the optical imaging lens assembly . It 
+power 
+, an object - side surface S9 thereof is a convex surface , 
+and an image - side surface S10 thereof is a concave surface . 
+can be seen from FIG 
+. 4A to FIG 
+. 4D that the optical 
+The sixth lens E6 has 
+positive refractive power 
+, an 
+imaging lens assembly provided in embodiment 2 can 
+object - side surface S11 thereof is a convex surface , and an 
+achieve a good imaging quality . 
+40 image - side surface S12 thereof is a concave surface . The 
+seventh lens E7 has a negative refractive power , an object 
+Embodiment 3 
+side surface S13 thereof is a concave surface , and an 
+image - side surface 
+14 the 
+is a concave surface 
+The 
+An optical imaging lens assembly according to embodi- 
+optical filter E8 has an object - side surface S15 and an 
+ment 3 of the present disclosure is described below with 45 image - side surface S16 . Light front the object sequentially 
+reference to FIG 
+. 5 to FIG 
+. 6D 
+. FIG 
+. 5 is a schematic 
+passes through the respective surfaces S1 to S16 and is 
+structural view of the optical imaging lens assembly accord- 
+finally imaged on the imaging plane S17 . 
+ing to embodiment 3 of the present disclosure . 
+Table 5 is a table showing basic parameters of the optical 
+As shown in FIG 
+. 5 , the optical imaging lens assembly 
+imaging lens assembly in embodiment 3 , wherein the units 
+includes , sequentially from an object side to an image side 
+for the radius of curvature , the thickness and the focal length 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+are millimeter ( mm ) . 
+TABLE 5 
+Material 
+Radius of 
+Lens 
+Surface Surface 
+number number type 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+curvature Thickness 
+OBJ 
+STO 
+E1 
+S1 
+1.68 
+56.11 
+5.07 
+E2 
+1.68 
+19.25 
+-11.93 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+infinite 
+infinite 
+2.3873 
+14.5746 
+11.4511 
+4.6961 
+49.5852 
+54.6493 
+27.8234 
+32.5955 
+infinite 
+-0.7503 
+1.0500 
+0.0401 
+0.3000 
+0.3291 
+0.3012 
+0.2911 
+0.4946 
+0.5414 
+-0.0103 
+-7.1138 
+1.9710 
+0.3473 
+4.5235 
+5.0000 
+-65.7658 
+-99.0000 
+E3 
+1.68 
+19.25 
+768.95 
+E4 
+1.68 
+56.11 
+335.46 
+
+US 11,543,627 B2 
+15 
+16 
+TABLE 5 - continued 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E5 
+1.61 
+27.32 
+-41.82 
+E6 
+1.68 
+56.11 
+8.33 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+E7 
+14.2016 
+8.7991 
+4.2021 
+51.0561 
+-3.8988 
+8.8097 
+infinite 
+infinite 
+infinite 
+0.4706 
+0.4494 
+0.7155 
+1.0963 
+0.6441 
+0.3067 
+0.1100 
+0.4000 
+-9.0659 
+0.3860 
+0.0088 
+-10.8082 
+-1.0994 
+0.1420 
+1.54 
+55.87 
+-4.94 
+E8 
+1.52 
+64.17 
+15 
+a 
+An effective focal length of the optical imaging lens 
+assembly satisfies f = 6.65 mm , a distance along the optical 
+axis from the object - side surface S1 of the first lens E1 to the 
+imaging plane S17 satisfies TTL = 7.54 mm 
+, half of the 
+diagonal length of an effective pixel area on the imaging 
+plane S17 satisfies ImgH = 6.25 mm , half of a maximal 
+field - of - view of the optical imaging lens assembly satisfies 
+HFOV = 42.58 ° , and a F number satisfies Fno = 1.88 . 
+Table 6 shows high - order coefficients applicable to each 
+aspheric surface in embodiment 3 , wherein the surface shape 
+of each aspheric surface in embodiment 3 can be defined by 
+the formula ( 1 ) given in the above embodiment 1 . 
+curvature of a sagittal plane . FIG 
+. 6C , illustrates a distortion 
+curve of the optical imaging lens assembly according to 
+embodiment 3 , representing amounts of distortion corre 
+20 sponding to different field - of - view angles . FIG 
+. 6D illus 
+trates a lateral color curve of the optical imaging lens 
+assembly according to embodiment 3 , representing devia 
+tions of different image heights on an imaging plane after 
+light passes through the optical imaging lens assembly . It 
+can be seen from FIG 
+. 6A to FIG 
+. 6D that the optical 
+imaging lens assembly provided in embodiment 3 can 
+achieve a good imaging quality . 
+25 
+TABLE 6 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-6.3134E - 04 
+3.7430E - 05 
+3.3700E - 05 
+2.7643E - 03 
+-9.5533E - 03 
+-1.3325E - 02 
+-3.3228E - 02 
+-3.6682E - 02 
+-5.6513E - 02 
+-7.5469E - 02 
+-2.5185E - 02 
+1.8351E - 02 
+-1.6219E - 02 
+-2.6613E - 02 
+4.4038E 
+-3.0702E - 03 
+-5.3215E - 03 
+3.9400E - 03 
+4.1700E - 03 
+1.7850E - 02 
+1.1738E - 02 
+1.9975E - 02 
+2.5288E - 02 
+2.5531E - 02 
+-6.7201E - 03 
+-1.5594E - 02 
+-1.6756E - 03 
+4.0915E - 03 
+-8.1061E - O 
+8.0241E - 03 
+1.7004E - 02 
+-2.0418E - 02 
+-1.6615E - 02 
+-3.9865E - 02 
+-8.9663E - 03 
+-2.7752E - 02 
+-1.5087E - 02 
+-8.3580E - 03 
+3.4698E - 03 
+4.7179E - 03 
+2.1353E - 05 
+-4.7775E - 04 
+9.7548E - 03 
+-1.0023E - 02 
+-2.5247E - 02 
+4.8843E - 02 
+3.0101E - 02 
+6.7589E - 02 
+7.5038E - 05 
+2.7487E - 02 
+7.4650E - 03 
+2.3274E - 03 
+-8.8703E - 04 
+-8.9716E - 04 
+1.9759E - 05 
+2.5286E - 05 
+-7.4263E - C 
+8.1654E - 03 
+2.4307E - 02 
+-6.5709E - 02 
+-3.6398E - 02 
+-7.2381E - 02 
+6.8733E - 03 
+-1.9256E - 02 
+–3.5680E - 03 
+-6.9112E - 04 
+1.0234E - 04 
+1.0242E - 04 
+-5.9981E - 06 
+1.2748E - 06 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+3.5736E - 03 
+-4.3808E - 03 
+-1.4578E - 02 
+5.3468E - 02 
+2.8950E - 02 
+4.9869E - 02 
+-6.1926E - 03 
+8.9588E - 03 
+1.2887E - 03 
+1.8193E - 04 
+-8.3581E - 07 
+-6.0797E - 06 
+5.9452E - 07 
+-2.8254E - 07 
+-1.0582E - 03 
+1.4459E - 03 
+5.3251E - 03 
+-2.5874E - 02 
+-1.4097E - 02 
+-2.0964E - 02 
+2.6108E - 03 
+-2.5975E - 03 
+-2.9562E - 04 
+-2.9311E - 05 
+-8.5703E - 07 
+1.0145E - 07 
+-2.8921E - 08 
+1.7525E - 08 
+1.7599E - 06 
+-2.9352E - 04 
+-1.0776E - 03 
+6.8929E - 03 
+3.8320E - 03 
+4.9176E - 03 
+-5.3870E - 04 
+4.2256E - 04 
+3.7634E - 05 
+2.4212E - 06 
+7.0603E - 08 
+5.9845E - 09 
+7.1700E - 10 
+-4.9345E - 10 
+-1.2753E - 05 
+2.4719E - 05 
+9.2056E - 05 
+-7.7767E - 04 
+-4.4738E - 04 
+-4.9546E - 04 
+4.3255E - 05 
+-2.9123E - 05 
+-1.9955E - 06 
+-7.9213E - 08 
+-1.7768E - 09 
+-2.2251E - 10 
+-6.9664E - 12 
+5.3534E - 12 
+60 
+FIG 
+. 6A illustrates a longitudinal aberration curve of the 
+Embodiment 4 
+optical imaging lens assembly according to embodiment 3 , 
+representing deviations of focal points converged by light of 
+An optical imaging lens assembly according to embodi 
+different wavelengths after passing through the optical imag- 
+ment 4 of the present disclosure is described below with 
+ing lens assembly . FIG 
+. 6B illustrates an astigmatic curve of 65 reference to FIG 
+. 7 to FIG 
+. 8D 
+. FIG 
+. 7 is a schematic 
+the optical imaging lens assembly according to embodiment 
+structural view of the optical imaging lens assembly accord 
+3 , representing a curvature of a tangential plane and a 
+ing to embodiment 4 of the present disclosure . 
+
+9 
+US 11,543,627 B2 
+17 
+18 
+As shown in FIG 
+. 7 , the optical imaging lens assembly 
+a convex surface . The fifth lens E5 has a negative refractive 
+includes , sequentially from an object side to an image side 
+power 
+, an object - side surface S9 thereof is a convex surface , 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+and an image - side surface S10 thereof is a concave surface . 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , a 
+The sixth lens E6 has a positive refractive power , an 
+sixth lens E6 , a seventh lens E7 
+, an optical filter E8 and an 5 object - side surface S11 thereof is a convex surface , and an 
+imaging plane S17 . 
+image - side surface S12 thereof is a concave surface . The 
+The first lens E1 has a positive refractive power , an 
+seventh lens E7 has a negative refractive power , an object 
+object - side surface S1 thereof is a convex surface , and an 
+side surface S13 thereof is a concave surface , and an 
+image - side surface S2 thereof is a concave surface . The 
+image - side surface S14 thereof is a concave surface . The 
+second lens E2 has a negative refractive power 
+, an object- 10 optical filter E8 has an object - side surface S15 and an 
+side surface S3 thereof is a convex surface , and an image- 
+image - side surface S16 . Light from the object sequentially 
+side surface S4 thereof is a concave surface . The third lens 
+passes through the respective surfaces S1 to $ 16 and is 
+E3 has a negative refractive power 
+, an object - side surface S5 
+finally imaged on the imaging plane S17 . 
+thereof is a convex surface , and an image - side surface S6 
+Table 7 is a table showing basic parameters of the optical 
+thereof is a concave surface . The fourth lens E4 has a 15 imaging lens assembly in embodiment 4 , wherein live units 
+positive refractive power , an object - side surface S7 thereof 
+for the radius of curvature , the thickness and the focal length 
+is a convex surface , and an image - side surface S8 thereof is 
+are millimeter ( mm ) . 
+a 
+TABLE 7 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E1 
+1.68 
+56.11 
+6.41 
+E2 
+1.68 
+19.25 
+-15.83 
+OBJ 
+STO 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+E3 
+1.68 
+19.25 
+-27.84 
+E4 
+1.68 
+56.11 
+10.63 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+infinite 
+infinite 
+2.9841 
+18.2182 
+4.8961 
+3.2815 
+16.6055 
+8.7326 
+10.3440 
+-12.8689 
+7.3788 
+4.7236 
+3.8298 
+7.7155 
+-4.8735 
+11.0121 
+infinite 
+infinite 
+infinite 
+infinite 
+-0.5642 
+0.8114 
+0.5000 
+0.3000 
+0.4764 
+0.5142 
+0.2313 
+0.8545 
+0.9494 
+0.3870 
+0.4056 
+0.7806 
+0.8962 
+0.6084 
+0.3452 
+0.1100 
+0.4000 
+-0.1214 
+-3.1358 
+-4.0136 
+-0.5625 
+-99.0000 
+-99.0000 
+-24.6010 
+5.0000 
+-34.8662 
+-1.0145 
+-0.7068 
+-19.0952 
+-1.2935 
+-3.1135 
+ES 
+1.57 
+37.32 
+-24.27 
+E6 
+1.65 
+23.53 
+10.91 
+E7 
+1.54 
+55.87 
+-6.20 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+E8 
+1.52 
+64.17 
+An effective focal length of the optical imaging lens 
+assembly satisfies f = 6.76 mm , a distance along the optical 
+axis from the object - side surface S1 of the first lens E1 to the 
+45 imaging plane S17 satisfies TTL = 8.12 mm , half of the 
+diagonal length of an effective pixel area on the imaging 
+plane S17 satisfies ImgH = 6.00 mm , half of a maximal 
+field - of - view of the optical imaging lens assembly satisfies 
+HFOV = 40.18 ° , and a F number satisfies Fno = 1.88 . 
+Table 8 shows high - order coefficients applicable to each 
+aspheric surface in embodiment 4 , wherein the surface shape 
+of each aspheric surface in embodiment 4 can be defined by 
+the formula ( 1 ) given in the above embodiment 1 . 
+a 
+50 
+TABLE 8 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+Si 
+S2 
+S3 
+S4 
+S5 
+S6 
+-6.5338E - 04 
+3.1934E - 03 
+1.2614E - 03 
+-5.6648E - 03 
+-1.6890E - 02 
+-6.2883E - 03 
+-1.6729E - 02 
+-1.6420E - 02 
+-3.9529E - 02 
+-9.3057E - 02 
+7.9760E - 05 
+-1.2458E - 03 
+2.8283E - 03 
+8.6479E - 03 
+1.7708E - 02 
+-1.7070E - 03 
+2.5991E - 03 
+6.2460E - 03 
+2.2701E - 02 
+5.3406E - 02 
+-1.2225E - 04 
+-1.7443E - 03 
+-5.5860E - 03 
+-1.3810E - 02 
+-3.4458E - 02 
+3.3019E - 03 
+9.8821E - 04 
+-9.2946E - 03 
+-6.7243E - 03 
+-2.2137E - 02 
+2.6491E - 05 
+1.6749E - 03 
+4.1360E - 03 
+1.5580E - 02 
+4.5361E - 02 
+-4.1101E - 03 
+-3.3067E - 03 
+7.4926E - 03 
+-1.9065E - 03 
+5.7241E - 03 
+-2.9100E - 05 
+-4.5068E - 04 
+-1.2579E - 03 
+-1.2024E - 02 
+-3.8447E - 02 
+3.4860E - 03 
+2.8293E - 03 
+-3.9008E - 03 
+2.0031E - 03 
+-9.3902E - 04 
+S7 
+S8 
+S9 
+S10 
+
+US 11,543,627 B2 
+19 
+20 
+TABLE 8 - continued 
+S11 
+S12 
+S13 
+S14 
+-5.3031E - 02 
+4.2033E - 04 
+1.0593E - 02 
+1.5621E - 03 
+1.1104E - 02 
+-6.7249E - 03 
+-8.1716E - 03 
+-5.0390E - 03 
+-2.5321E - 03 
+1.7796E - 03 
+1.6687E - 03 
+1.1659E - 03 
+7.3653E - 05 
+-3.5039E - 04 
+-1.7274E - 04 
+-1.3894E - 04 
+1.3176E - 04 
+5.6297E - 05 
+1.0802E - 05 
+9.9465E - 06 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+2.2307E - 05 
+-7.6477E - 05 
+-4.0176E - 05 
+6.1380E - 03 
+2.0511E - 02 
+-1.7619E - 03 
+-1.2726E - 03 
+1.2827E - 03 
+-6.7635E - 04 
+9.8825E - 05 
+-3.2766E - 05 
+-6.1378E - 06 
+-4.2777E - 07 
+-4.4441E - 07 
+-9.2475E - 06 
+7.5998E - 05 
+1.5567E - 04 
+-1.9497E - 03 
+-6.6465E - 03 
+5.2256E - 04 
+3.2417E - 04 
+-2.5588E - 04 
+1.1957E - 04 
+-6.4870E - 06 
+3.4584E - 06 
+3.9808E - 07 
+1.0549E - 08 
+1.2134E - 08 
+2.0173E - 06 
+-1.7205E - 05 
+-4.4640E - 05 
+3.4910E - 04 
+1.1958E - 03 
+-8.0739E - 05 
+-4.3059E - 05 
+2.8029E - 05 
+-1.1055E - 05 
+2.4219E - 07 
+-1.7405E - 07 
+-1.3734E - 08 
+-1.4823E - 10 
+-1.8493E - 10 
+-1.7491E - 07 
+1.3240E - 06 
+4.1692E - 06 
+-2.6783E - 05 
+-9.1259E - 05 
+4.8568E - 05 
+2.2818E - 06 
+-1.2784E - 06 
+4.2076E - 07 
+-3.9331E - 09 
+3.4183E - 09 
+1.9398E - 10 
+9.0754E - 13 
+1.2030E - 12 
+a 
+FIG 
+. 8A illustrates a longitudinal aberration curve of the 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , a 
+optical imaging lens assembly according to embodiment 4 , 
+sixth lens E6 , a seventh lens E7 
+, an optical filter E8 and an 
+representing deviations of focal points converged by light of 25 imaging plane S17 . 
+different wavelength after passing through the optical imag 
+The first lens E1 has a positive refractive power , an 
+ing lens assembly . FIG 
+. 8B illustrates an astigmatic curve of 
+object - side surface S1 thereof is a convex surface , and an 
+the optical imaging lens assembly according to embodiment 
+image - side surface S2 thereof is a concave surface . The 
+second lens E2 has a negative refractive power , an object 
+4 , representing a curvature of a tangential plane and a 
+side surface S3 thereof is a convex surface , and an image 
+curvature of a sagittal plane . FIG 
+. 8C illustrates a distortion 30 side surface S4 thereof is a concave surface . The third lens 
+curve of the optical imaging lens assembly according to 
+E3 has a negative refractive power , an object - side surface S5 
+embodiment 4 , representing amounts of distortion corre- 
+thereof is a convex surface , and an image - side surface S6 
+sponding to different field - of - view angles . FIG 
+. 8D illus- 
+thereof is a concave surface , the fourth lens E4 has a positive 
+trates a lateral color curve of the optical imaging lens 
+refractive power , an object - side surface S7 thereof is a 
+assembly according to embodiment 4 , representing devia- 35 convex surface , and an image - side surface S8 thereof is a 
+tions of different image heights on an imaging plane after 
+convex surface . The fifth lens E5 has a negative refractive 
+light passes through the optical imaging lens assembly . It 
+power , an object - side surface S9 thereof is a convex surface , 
+and an image - side surface S10 thereof is a concave surface . 
+can be seen from FIG 
+. 8A to FIG 
+. 8D that the optical 
+The sixth lens E6 has a negative refractive power , an 
+imaging lens assembly provided in embodiment 4 can 40 object - side surface S11 thereof is a convex surface , and an 
+achieve a good imaging quality . 
+image - side surface S12 thereof is a concave surface . The 
+seventh lens E7 has a negative refractive power , an object 
+Embodiment 5 
+side surface S13 thereof is a convex surface , and an image 
+side surface S14 thereof is a concave surface . The optical 
+An optical imaging lens assembly according to embodi- 
+filter E8 has an object - side surface S15 and an image - side 
+ment 5 of the present disclosure is described below with 
+surface S16 . Light from the object sequentially passes 
+reference to FIG 
+. 9 to FIG 
+. 10D 
+. FIG 
+. 9 is a schematic 
+through the respective surfaces S1 to S16 and is finally 
+structural view of the optical imaging lens assembly accord- 
+imaged on the imaging plane S17 . 
+ing to embodiment 5 of the present disclosure . 
+Table 9 is a table showing basic parameters of the optical 
+As shown in FIG 
+. 9 , the optical imaging lens assembly 50 imaging lens assembly in embodiment 5 , wherein the units 
+includes , sequentially from an object side to an image side 
+for the radius of curvature , the thickness and the focal length 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+are millimeter ( mm ) . 
+45 
+TABLE 9 
+Material 
+Radius of 
+Lens 
+Surface Surface 
+number number type 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+curvature Thickness 
+OBJ 
+infinite 
+infinite 
+infinite 
+E1 
+1.68 
+56.11 
+8.06 
+STO 
+S1 
+S2 
+S3 
+S4 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+0.3167 
+0.6782 
+0.0500 
+0.3449 
+0.4444 
+0.4272 
+3.7301 
+22.7728 
+5.4699 
+3.7992 
+8.5334 
+E2 
+1.68 
+19.25 
+-19.97 
+-1.1545 
+-94.8857 
+-16.1984 
+-2.6807 
+-69.1786 
+-56.6283 
+E3 
+S5 
+1.68 
+19.25 
+-48.11 
+S6 
+6.6300 
+0.3245 
+
+US 11,543,627 B2 
+21 
+22 
+TABLE 9 - continued 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Thickness 
+Focal 
+length 
+E4 
+1.68 
+56.11 
+7.92 
+E5 
+1.57 
+37.32 
+-40.16 
+E6 
+1.65 
+23.53 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+17 
+-77.5123 
+4.0478 
+-2.9918 
+-1.3667 
+-2.6369 
+-5.7194 
+-99.0000 
+-1.5078 
+-14.27 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+25.9208 
+5.1249 
+3.2414 
+2.7067 
+3.1586 
+2.1330 
+15.3267 
+13.7651 
+infinite 
+infinite 
+infinite 
+1.0166 
+0.9889 
+0.4188 
+0.9429 
+0.7513 
+0.3589 
+0.5753 
+0.4085 
+0.1100 
+0.4000 
+E7 
+1.54 
+55.87 
+-288.60 
+E8 
+1.52 
+64.17 
+a 
+An effective focal length of the optical imaging lens 
+different wavelengths after passing through the optical imag 
+assembly satisfies f = 6.49 mm , a distance along the optical 
+ing lens assembly . FIG 
+. 10B illustrates an astigmatic curve 
+axis from the object - side surface S1 of the first lens E1 to the 20 of the optical imaging lens assembly according to embodi 
+imaging plane S17 satisfies TTL = 8.24 mm 
+, half of the 
+ment 5 , representing a curvature of a tangential plane and a 
+diagonal length of an effective pixel area on the imaging 
+curvature of a sagittal plane . FIG 
+. 10C illustrates a distortion 
+plane S17 satisfies ImgH = 6.25 mm , half of a maximal 
+curve of the optical imaging lens assembly according to 
+field - of - view of the optical imaging lens assembly satisfies 
+embodiment 5 , representing amounts of distortion corre 
+HFOV = 42.95 ° , and a F number satisfies Fno = 1.88 . 
+25 sponding to different field - of - view angles . FIG 
+. 10D illus 
+Table 10 shows high - order coefficients applicable to each 
+trates a lateral color curve of the optical imaging lens 
+aspheric surface in embodiment 5 , wherein the surface shape 
+assembly according to embodiment 5 , representing devia 
+of each aspheric surface in embodiment 5 can be defined by 
+tions of different image heights on an imaging plane after 
+the formula ( 1 ) given in the above embodiment 1 . 
+light passes through the optical imaging lens assembly . It 
+TABLE 10 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+Si 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-2.0582E - 03 
+-1.2625E - 02 
+2.0026E - 03 
+-3.7908E - 04 
+-1.5484E - 02 
+-7.5832E - 03 
+-1.1046E - 02 
+-8.6016E - 03 
+-3.2461E - 02 
+-5.4176E - 02 
+-7.8966E - 02 
+-4.5164E - 02 
+-9.8954E - 03 
+3.5376E - 02 
+9.4844E - 04 
+-5.0395E - 03 
+-1.0297E - 02 
+-3.9511E - 03 
+-2.4614E - 04 
+-7.0420E - 03 
+2.6037E - 03 
+2.5816E - 03 
+1.3436E - 02 
+2.8259E - 02 
+1.7179E - 02 
+9.1853E - 03 
+-2.1434E - 04 
+-2.5614E - 03 
+-3.1724E - 03 
+7.9491E - 03 
+1.0109E - 02 
+1.9673E - 03 
+-5.7045E - 03 
+6.7904E - 04 
+-5.5811E - 03 
+-2.2223E - 03 
+-5.3639E - 03 
+-1.1546E - 02 
+-2.3080E - 03 
+-1.5446E - 03 
+8.8577E - 05 
+5.2777E - 04 
+2.5769E - 03 
+-4.2987E - 03 
+-4.9572E - 03 
+-2.2305E - 03 
+6.8165E - 03 
+2.3550E - 03 
+4.1922E - 03 
+1.2968E - 03 
+7.7051E - 04 
+2.7715E - 03 
+1.4216E - 04 
+1.7257E - 04 
+-6.1112E - 06 
+-6.3030E - 05 
+-1.2019E - 03 
+1.1238E - 03 
+1.2945E - 03 
+2.0699E - 03 
+-4.1134E - 03 
+-1.8751E - 03 
+-1.9656E - 03 
+-5.2039E - 04 
+7.6172E - 06 
+-4.0624E - 04 
+2.0766E - 06 
+-1.1195E - 05 
+2.4819E - 07 
+4.3802E - 06 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+Si 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+2.9270E - 04 
+-1.2250E - 04 
+-1.4775E - 04 
+-1.1653E - 03 
+1.2623E - 03 
+6.9578E - 04 
+5.6040E - 04 
+1.3365E - 04 
+-1.4327E - 05 
+3.5656E - 05 
+-6.8674E - 07 
+3.8187E - 07 
+-6.2465E - 09 
+-1.7595E - 07 
+-2.9397E - 05 
+0.0000E - 00 
+0.0000E - 00 
+3.3526E - 04 
+-1.4154E - 05 
+-1.1009E - 04 
+-8.3672E - 05 
+-2.0466E - 05 
+1.0885E - 06 
+-1.7093E - 06 
+2.3206E - 08 
+-5.3188E - 09 
+6.9631E - 11 
+3.8044E - 09 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+-3.6509E - 05 
+0.0000E - 00 
+5.4813E - 06 
+4.9500E - 06 
+1.6760E - 06 
+0.0000E - 00 
+3.4305E - 08 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+-3.4283E - 11 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+-5.6075E - 08 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+0.0000E - 00 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+FIG 
+. 10A illustrates a longitudinal aberration curve of the 65 can be seen from FIG 
+. 10A to FIG 
+. 10D that the optical 
+optical imaging lens assembly according to embodiment 5 , 
+imaging lens assembly provided in embodiment 5 can 
+representing deviations of focal points converged by light of 
+achieve a good imaging quality . 
+
+US 11,543,627 B2 
+23 
+24 
+Embodiment 6 
+thereof is a convex surface , and an image - side surface S6 
+thereof is a concave surface . The fourth lens E4 has a 
+An optical imaging lens assembly according to embodi- 
+positive refractive power , an object - side surface S7 thereof 
+ment 6 of the present disclosure is described below with 
+is a convex surface , and an image - side surface S8 thereof is 
+reference to FIG 
+. 11 to FIG 
+. 12D 
+. FIG 
+. 11 is a schematic 5 a convex surface . The fifth fens E5 has a negative refractive 
+power 
+, an object - side surface S9 thereof is a convex surface , 
+structural view of the optical imaging lens assembly accord 
+and an image - side surface S10 thereof is a concave surface . 
+ing to embodiment 6 of the present disclosure . 
+The sixth lens E6 has 
+positive refractive power 
+, an 
+As shown in FIG 
+. 11 , the optical imaging lens assembly 
+object - side surface S11 thereof is a convex surface , and an 
+includes , sequentially from an object side to an image side 
+along an optical axis : a stop STO , a first lens E1 , a second 10 image - side surface S12 thereof is a concave surface . The 
+seventh lens E7 has a negative refractive power 
+, an object 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , 
+side surface S13 thereof is a concave surface , and an 
+sixth lens E6 , a seventh lens E7 
+, an optical filter E8 and an 
+image - side surface S14 thereof is a concave surface . The 
+imaging plane S17 . 
+optical filter E8 has an object - side surface S15 and an 
+The first lens E1 has a positive refractive power 
+, an 15 image - side surface S16 . Light from the object sequentially 
+object - side surface S1 thereof is a convex surface , and an 
+passes through the respective surfaces S1 to $ 16 and is 
+image - side surface S2 thereof is a concave surface . The 
+finally imaged on the imaging plane S17 
+. 
+second lens E2 has a negative refractive power , an object- 
+Table 11 is a table showing basic parameters of the optical 
+side surface S3 thereof is a convex surface , and an image- 
+imaging lens assembly in embodiment 6 , wherein the units 
+side surface S4 thereof is a concave surface . The third lens 
+for the radius of curvature , the thickness and the focal length 
+E3 has a negative refractive power , an object - side surface S5 
+are millimeter ( mm ) . 
+a 
+a 
+TABLE 11 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E1 
+1.68 
+56.11 
+6.42 
+E2 
+1.68 
+19.25 
+-15.32 
+E3 
+1.68 
+19.25 
+-37.56 
+E4 
+1.68 
+56.11 
+17.49 
+OBJ 
+STO 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+infinite 
+infinite 
+2.9841 
+18.2182 
+6.7928 
+4.0370 
+10.8616 
+7.5341 
+24.1533 
+-15.6665 
+4.6854 
+3.4940 
+2.8004 
+8.5635 
+-4.8735 
+11.0121 
+infinite 
+infinite 
+infinite 
+infinite 
+-0.5048 
+0.7604 
+0.0500 
+0.3000 
+0.4686 
+0.3000 
+0.2623 
+0.6839 
+0.8084 
+0.4478 
+0.4018 
+0.7356 
+1.2515 
+0.6252 
+0.3461 
+0.1100 
+0.4000 
+-0.1455 
+2.5577 
+-4.7380 
+-0.4987 
+-99.0000 
+-92.4718 
+-99.0000 
+4.6567 
+-23.0172 
+-2.4814 
+-0.9545 
+-1.3306 
+-1.0992 
+-0.9032 
+E5 
+1.68 
+56.11 
+-28.80 
+E6 
+1.68 
+56.11 
+7.29 
+E7 
+1.54 
+55.87 
+-6.20 
+E8 
+1.52 
+64.17 
+45 
+50 
+An effective focal length of the optical imaging lens 
+assembly satisfies f = 6.44 mm , a distance along the optical 
+axis from the object - side surface S1 of the first lens E1 to the 
+imaging plane S17 satisfies TTL = 7.93 mm , half of the 
+diagonal length of an effective pixel area on the imaging 
+plane S17 satisfies ImgH = 6.25 mm , half of a maximal 
+field - of - view of the optical imaging lens assembly satisfies 
+HFOV = 42.54 ° , and a F number satisfies Fno = 1.88 . 
+Table 12 shows high - order coefficients applicable to each 
+aspheric surface in embodiment 6 , wherein the surface shape 
+of each aspheric surface in embodiment 6 can be defined by 
+the formula ( 1 ) given in the above embodiment 1 . 
+55 
+TABLE 12 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+S1 
+S2 
+S3 
+-5.6287E - 04 
+1.0150E - 02 
+1.0996E - 02 
+-6.0795E - 04 
+-1.7222E - 02 
+2.8441E - 03 
+-2.3016E - 02 
+-2.2897E - 02 
+1.3782E - 03 
+5.9941 E - 03 
+-5.1664E - 03 
+3.0154E - 02 
+3.1273E - 02 
+-1.2975E - 02 
+-2.4605E - 02 
+5.1783E - 03 
+-2.8543E - 02 
+-3.1923E - 02 
+2.4725E - 02 
+3.9787E - 02 
+-3.1703E - 03 
+1.9561E - 02 
+2.4498E - 02 
+-2.5617E - 02 
+-3.8074E - 02 
+S4 
+S5 
+
+US 11,543,627 B2 
+25 
+26 
+TABLE 12 - continued 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-1.2010E - 03 
+-1.7329E - 02 
+-2.2132E - 02 
+-3.1928E - 02 
+-9.9489E - 02 
+-4.2243E - 02 
+1.2310E - 02 
+-7.9402E - 05 
+6.5536E - 03 
+-1.0854E - 02 
+4.3672E - 03 
+8.2885E - 03 
+2.5825E - 02 
+5.7750E - 02 
+8.6808E - 03 
+-9.1366E - 03 
+-1.0385E - 02 
+-8.5604E - 03 
+1.2261E - 03 
+-7.8437E - 03 
+-1.0500E - 02 
+-1.6040E - 02 
+-2.7752E - 02 
+-2.1147E - 03 
+2.3986E - 03 
+3.3116E - 03 
+2.1041E - 03 
+7.3480E - 03 
+7.6875E - 03 
+7.9831E - 03 
+6.4111E - 03 
+9.5806E - 03 
+7.7039E - 05 
+-4.3401E - 04 
+-4.6730E - 04 
+-2.8945E - 04 
+-8.3123E - 03 
+-5.0402E - 03 
+-4.0753E - 03 
+-1.7784E - 03 
+-2.3321E - 03 
+1.0104E - 04 
+5.1864E - 05 
+3.7937E - 05 
+2.4592E - 05 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+1.1861E - 03 
+-9.0477E - 03 
+-1.2735E - 02 
+1.6191E - 02 
+2.2667E - 02 
+4.8889E - 03 
+2.2604E - 03 
+1.3567E - 03 
+3.2535E - 04 
+3.7684E - 04 
+-3.3127E - 05 
+-3.8724E - 06 
+-1.9045E - 06 
+-1.3025E - 06 
+-2.6078E - 04 
+2.6208E - 03 
+4.1274E - 03 
+-6.2096E - 03 
+-8.1660E - 03 
+-1.6319E - 03 
+-6.3720E - 04 
+-2.7859E - 04 
+-3.6487E - 05 
+-3.7427E - 05 
+4.7197E - 06 
+1.7193E - 07 
+5.8886E - 08 
+4.1709E - 08 
+3.0631E - 05 
+-4.2375E - 04 
+-7.4446E - 04 
+1.3284E - 03 
+1.6379E - 03 
+2.9719E - 04 
+1.0097E - 04 
+3.1503E - 05 
+2.2546E - 06 
+2.0467E - 06 
+-3.1605E - 07 
+-4.1252E - 09 
+-1.0346E - 09 
+-7.3714E - 10 
+-1.4756E - 06 
+2.8774E - 05 
+5.6561E - 05 
+-1.2039E - 04 
+-1.3955E - 04 
+-2.3118E - 05 
+-6.8083E - 06 
+-2.9123E - 05 
+-5.8686E - 08 
+-4.7035E - 08 
+8.0660E - 09 
+4.0921E - 11 
+7.9380E - 12 
+5.5095E - 12 
+a 
+FIG 
+. 12A illustrates a longitudinal aberration curve of the 
+lens E2 , a third lens E3 , a fourth lens E4 , a fifth lens E5 , a 
+optical imaging lens assembly according to embodiment 6 , 
+sixth lens E6 , a seventh lens E7 , an optical filter E8 and an 
+representing deviations of focal points converged by light of 
+imaging plane S17 . 
+different wavelengths after passing through the optical imag- 30 
+The first lens E1 has a positive refractive power , an 
+ing lens assembly . FIG 
+. 12B illustrates an astigmatic curve 
+object - side surface S1 thereof is a convex surface , and an 
+of the optical imaging lens assembly according to embodi 
+image - side surface S2 thereof is a concave surface . The 
+second lens E2 has a negative refractive power 
+, an object 
+ment 6 , representing a curvature of a tangential plane and a 
+side surface S3 thereof is a convex surface , and an image 
+curvature of a sagittal plane . FIG 
+. 12C illustrates a distortion 
+side surface S4 thereof is a concave surface . The third lens 
+curve of the optical imaging lens assembly according to 35 E3 has a negative refractive power 
+, an object - side surface S5 
+embodiment 6 , representing amounts of distortion corre- 
+thereof is a convex surface , and an image - side surface S6 
+sponding to different field - of - view angles . FIG 
+. 12D illus- 
+thereof is a concave surface . The fourth lens E4 has a 
+trates a lateral color curve of the optical imaging lens 
+positive refractive power , an object - side surface S7 thereof 
+assembly according to embodiment 6 , representing devia- 
+is a convex surface , and an image - side surface S8 thereof is 
+tions of different image heights on an imaging plane after 40 a convex surface . The fifth lens E5 has a negative refractive 
+light passes through the optical imaging lens assembly . It 
+power , an object - side surface S9 thereof is a convex surface , 
+and an image - side surface S10 thereof is a concave surface . 
+can be seen from FIG 
+. 12A to FIG 
+. 12D that the optical 
+The six 
+lens E6 has 
+positive refractive power 
+, an 
+imaging lens assembly provided in embodiment 6 can 
+object - side surface S11 thereof is a convex surface , and an 
+achieve a good imaging qualify 
+. 
+image - side surface S12 thereof is a concave surface . The 
+seventh lens E7 has a negative refractive power , an object 
+Embodiment 7 
+side surface S13 thereof is a concave surface , and an 
+image - side surface S14 thereof is a concave surface . The 
+An optical imaging lens assembly according to embodi- 
+optical filter E8 has an object - side surface S15 and an 
+ment 7 of the present disclosure is described below with 50 image - side surface S16 . Light from the object sequentially 
+reference to FIG 
+. 13 to FIG 
+. 14D 
+. FIG 
+. 13 is a schematic 
+passes through the respective surfaces si to s16 and is 
+structural view of the optical imaging lens assembly accord- 
+finally imaged on the imaging plane S17 . 
+ing to embodiment 7 of the present disclosure . 
+Table 13 is a table showing basic parameters of the optical 
+As shown in FIG 
+. 13 , the optical imaging lens assembly 
+imaging lens assembly in embodiment 7 , wherein live units 
+includes , sequentially from an object side to an image side 
+for the radius of curvature , the thickness and the focal length 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+are millimeter ( mm ) . 
+45 
+9 
+TABLE 13 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+OBJ 
+STO 
+S1 
+spherical 
+spherical 
+aspheric 
+aspheric 
+infinite 
+infinite 
+4.6626 
+28.4660 
+infinite 
+-0.2639 
+0.5729 
+0.0500 
+E1 
+1.68 
+56.11 
+10.12 
+0.2107 
+0.0982 
+S2 
+
+US 11,543,627 B2 
+27 
+28 
+TABLE 13 - continued 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E2 
+1.68 
+19.25 
+-34.16 
+E3 
+1.68 
+19.25 
+-14.55 
+E4 
+1.68 
+56.11 
+6.48 
+E5 
+1.68 
+56.11 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+6.7366 
+6.0735 
+-73.0641 
+80.0000 
+-73.520 
+-63.0221 
+30.7338 
+-4.5924 
+0.5044 
+-1.7073 
+-0.3652 
+-6.6864 
+-41.11 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+2.9641 
+2.4895 
+7.9229 
+4.3306 
+5.8811 
+-8.3676 
+10.2293 
+6.9284 
+3.9621 
+5.6857 
+-7.6149 
+17.2034 
+infinite 
+infinite 
+infinite 
+0.3873 
+0.4963 
+0.3000 
+0.1241 
+0.9715 
+0.9814 
+0.4134 
+0.5495 
+1.0151 
+0.9573 
+0.6009 
+0.3355 
+0.1100 
+0.4000 
+E6 
+1.68 
+56.11 
+16.43 
+E7 
+1.54 
+55.87 
+-9.74 
+E8 
+1.52 
+64.17 
+20 
+An effective focal length of the optical imaging lens 
+representing deviations of focal points converged by light of 
+assembly satisfies f = 6.41 mm , a distance along the optical 
+different wavelengths after passing through the optical imag 
+axis from the object - side surface S1 of the first lens E1 to the 
+ing lens assembly . FIG 
+. 14B illustrates an astigmatic curve 
+imaging plane S17 satisfies TTL = 8.27 mm 
+, half of the 
+of the optical imaging lens assembly according to embodi 
+diagonal length of an effective pixel area on the imaging 25 ment 7 , representing a curvature of a tangential plane and a 
+plane S17 satisfies ImgH = 6.25 mm , half of a maximal 
+curvature of a sagittal plane . FIG 
+. 14C illustrates a distortion 
+field - of - view of the optical imaging lens assembly satisfies 
+curve of the optical imaging lens assembly according to 
+HFOV = 42.84 ° , and a F number satisfies Fno = 1.88 . 
+embodiment 7 , representing amounts of distortion corre 
+Table 14 shows high - order coefficients applicable to each 
+sponding to different field - of - view angles . FIG 
+. 14D illus 
+aspheric surface in embodiment 7 , wherein the surface shape 30 trates a lateral color curve of the optical imaging lens 
+of each aspheric surface in embodiment 7 can be defined by 
+assembly according to embodiment 7 , representing devia 
+the formula ( 1 ) given in the above embodiment 1 . 
+tions of different image heights on an imaging plane after 
+TABLE 14 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-3.0416E - 03 
+-2.5848E - 02 
+-8.1094E - 03 
+-2.0403E - 03 
+-3.3388E - 03 
+-9.3219E - 04 
+-3.5634E - 04 
+-1.1039E - 02 
+-3.0216E - 02 
+-6.6178E - 02 
+-5.2241E - 02 
+-1.8222E - 02 
+-1.1688E - 02 
+1.1839E - 02 
+7.2895E - 04 
+2.4854E - 02 
+1.1033E - 02 
+-8.6564E - 03 
+1.0003E - 03 
+6.0315E - 04 
+1.4037E - 03 
+2.7449E - 05 
+1.4796E - 02 
+3.5370E - 02 
+1.5247E - 02 
+3.9209E - 3 
+-2.8270E - 03 
+-7.9437E - 03 
+-7.0360E - 04 
+-1.8113E - 02 
+-5.4296E - 03 
+1.0625E - 02 
+-2.9860E - 03 
+-8.1058E - 04 
+-4.9964E - 04 
+-8.3532E - 04 
+-4.9612E - 03 
+-1.2872E - 02 
+-3.9553E - 03 
+-1.1580E - 03 
+7.3184E - 04 
+1.5359E - 03 
+9.2618E - 04 
+9.5582E - 03 
+1.3253E - 03 
+-8.2709E - 03 
+6.4028E - 04 
+-3.1521E - 04 
+-6.9434E - 05 
+4.5749E - 04 
+2.3377E - 04 
+2.7658E - 03 
+5.7715E - 04 
+1.7129E - 04 
+-6.5016E - 05 
+-1.6129E - 04 
+-4.4359E - 04 
+-3.4217E - 03 
+6.1406E - 04 
+4.7764E - 03 
+4.7716E - 04 
+3.6626E - 04 
+6.3196E - 05 
+-1.4005E - 04 
+2.6094E - 04 
+-3.5518E - 04 
+-4.5479E - 05 
+-1.3574E - 05 
+3.0884E - 06 
+1.0318E - 05 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+1.3199E - 04 
+6.8718E - 04 
+-5.6872E - 04 
+-1.7965E - 03 
+-3.4101E - 04 
+-1.1852E - 04 
+-1.2837E - 05 
+2.0658E - 05 
+-7.6914E - 05 
+2.7814E - 05 
+1.8697E - 06 
+6.2226E - 07 
+-8.6075E - 08 
+-4.1374E - 07 
+-2.3463E - 05 
+-6.3397E - 05 
+1.6265E - 04 
+3.8675E - 04 
+8.9907E - 05 
+1.9117E - 05 
+1.2190E - 06 
+-1.3003E - 06 
+9.5220E - 06 
+-1.3082E - 06 
+-3.1759E - 08 
+-1.6617E - 08 
+1.4099E - 09 
+1.0121E - 08 
+2.1824E - 06 
+-2.0854E - 07 
+-2.0493E - 05 
+-4.2557E - 05 
+-1.0798E - 05 
+-1.5550E - 06 
+-5.6524E - 08 
+1.5965E - 08 
+-5.5946E - 07 
+3.4121E - 08 
+-1.3451 E - 10 
+2.4062E - 10 
+-1.2577E - 11 
+-8.0898E - 08 
+3.0546E - 07 
+9.6936E - 07 
+1.8473E - 06 
+4.9024E - 07 
+5.0258E - 08 
+1.0333E - 09 
+9.6689E - 10 
+1.2748E - 08 
+-3.8121E - 10 
+7.8698E - 12 
+-1.4628E - 12 
+4.7193E - 14 
+-1.3732E - 10 
+7.8784E - 13 
+65 
+FIG 
+. 14A illustrates a longitudinal aberration curve of the 
+optical imaging lens assembly according to embodiment 7 , 
+light passes through the optical imaging lens assembly . It 
+can be seen from FIG 
+. 14A to FIG 
+. 14D that the optical 
+
+US 11,543,627 B2 
+29 
+30 
+imaging lens assembly provided in embodiment 7 can 
+E3 has a positive refractive power 
+, an object - side surface S5 
+achieve a good imaging quality . 
+thereof is a convex surface , and an image - side surface S6 
+thereof is a concave surface . The fourth lens E4 has a 
+Embodiment 8 
+positive refractive power , an object - side surface S7 thereof 
+5 is a concave surface , and an image - side surface S8 thereof 
+An optical imaging lens assembly according to embodi- 
+is a convex surface . The fifth lens E5 has a negative 
+ment 8 of the present disclosure is described below with 
+refractive power 
+, an object - side surface S9 thereof is a 
+reference to FIG 
+. 15 to FIG 
+. 16D 
+. FIG 
+. 15 is a schematic 
+convex surface , and an image - side surface S10 thereof is a 
+structural view of the optical imaging lens assembly accord- 
+concave surface . The sixth lens E6 has a positive refractive 
+ing to embodiment 8 of the present disclosure . 
+10 power , an object - side surface S11 thereof is a convex 
+As shown in FIG 
+. 15 , the optical imaging lens assembly 
+surface , and an image - side surface S12 thereof is a convex 
+includes , sequentially from an object side to an image side 
+surface . The seventh lens E7 has a negative refractive power , 
+along an optical axis : a stop STO 
+, a first lens E1 , a second 
+an object - side surface S13 thereof is a concave surface , and 
+lens E2 , a third lens E3 , a fourth lens E4 , a filth lens E5 , a 
+an image - side surface S14 thereof is a concave surface . The 
+sixth lens E6 , a seventh lens E7 
+, an optical filler E8 and an 15 optical filter E8 has an object - side surface S15 and an 
+imaging plane S17 
+. 
+image - side surface S16 . Light from the object sequentially 
+The first lens E1 has a positive refractive power , an 
+passes through the respective surfaces S1 to $ 16 and is 
+object - side surface S1 thereof is a convex surface , and an 
+finally imaged on the imaging plane S17 
+. 
+image - side surface S2 thereof is a concave surface . The 
+Table 15 is a table showing basic parameters of the optical 
+second lens E2 has a negative refractive power 
+, an object- 20 imaging lens assembly in embodiment 8 , wherein the units 
+side surface S3 thereof is a convex surface , and an image- 
+for the radius of curvature , the thickness and the focal length 
+side surface S4 thereof is a concave surface . The third lens 
+are millimeter ( mm ) . 
+a 
+TABLE 15 
+Material 
+Lens 
+Surface Surface 
+number number type 
+Radius of 
+curvature 
+Refractive 
+index 
+Abbe 
+number 
+Conic 
+coefficient 
+Focal 
+length 
+Thickness 
+E1 
+1.68 
+56.11 
+6.41 
+E2 
+1.68 
+19.25 
+-15.16 
+E3 
+1.68 
+56.11 
+148.84 
+E4 
+1.68 
+56.11 
+40.04 
+OBJ 
+STO 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+S15 
+S16 
+S17 
+spherical 
+spherical 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+aspheric 
+infinite 
+infinite 
+2.9841 
+18.2182 
+8.0529 
+4.4510 
+17.8139 
+22.6691 
+-41.1823 
+-14.3610 
+6.1906 
+4.0357 
+5.2526 
+-12.3613 
+-4.8735 
+11.0121 
+infinite 
+infinite 
+infinite 
+infinite 
+-0.4990 
+0.8038 
+0.1243 
+0.3000 
+0.5197 
+0.3099 
+0.3191 
+0.5914 
+0.4562 
+0.4160 
+0.3843 
+0.6777 
+1.6277 
+0.6166 
+0.3799 
+0.1100 
+0.4000 
+-0.2886 
+-99.0000 
+-24.9015 
+-0.1899 
+5.0000 
+-50.5516 
+5.0000 
+5.0000 
+-3.4797 
+-2.3965 
+0.8880 
+-50.5712 
+-0.8249 
+2.8083 
+E5 
+1.57 
+37.32 
+-21.83 
+E6 
+1.68 
+56.11 
+6.84 
+E7 
+1.54 
+55.87 
+-6.20 
+ES 
+1.52 
+64.17 
+An effective focal length of the optical imaging lens 
+assembly satisfies f = 6.62 mm , a distance along the optical 
+axis from the object - side surface S1 of the first lens E1 to the 
+50 imaging plane S17 satisfies TTL = 8.04 mm , half of the 
+diagonal length of an effective pixel area on the imaging 
+plane S17 satisfies ImgH = 6.00 mm , half of a maximal 
+field - of - view of the optical imaging lens assembly satisfies 
+HFOV = 40.78 ° , and a F number satisfies Fno = 1.90 . 
+Table 16 shows high - order coefficients applicable to each 
+aspheric surface in embodiment 8 , wherein the surface shape 
+of each aspheric surface in embodiment 8 can be defined by 
+the formula ( 1 ) given in the above embodiment 1 . 
+a 
+55 
+TABLE 16 
+Surface 
+number 
+A4 
+A6 
+A8 
+A10 
+A12 
+Si 
+S2 
+S3 
+S4 
+5.8672E - 04 
+-8.3315E - 03 
+-1.2695E - 02 
+-1.0719E - 02 
+1.1722E - 03 
+3.0216E - 03 
+4.9130E - 03 
+4.6453E - 03 
+-2.5558E - 03 
+1.0924E - 04 
+2.8595E - 03 
+-1.7483E - 03 
+2.8605E - 03 
+-9.8459E - 04 
+-4.4605E - 03 
+3.5679E - 03 
+-2.1329E - 03 
+5.0800E - 04 
+3.1424E - 03 
+-4.5982E - 03 
+
+US 11,543,627 B2 
+31 
+32 
+TABLE 16 - continued 
+3 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+-9.2983E - 03 
+-4.6581E - 03 
+-4.1773E - 03 
+-6.9652E - 03 
+-2.8235E - 02 
+-3.7301E - 02 
+1.1773E - 03 
+1.8796E - 02 
+1.1104E - 02 
+1.7497E - 02 
+1.0177E - 03 
+-9.9837E - 03 
+-1.4083E - 02 
+-8.8886E - 03 
+1.7962E - 03 
+-1.3542E - 03 
+-1.0807E - 02 
+-6.6644E - 03 
+-1.7411E - 02 
+-1.2533E - 02 
+-1.3307E - 02 
+7.1687E - 03 
+7.3044E - 03 
+-1.6726E - 04 
+1.1967E - 03 
+4.8639E - 03 
+1.1783E - 03 
+-1.6369E - 03 
+4.5775E - 03 
+2.7623E - 03 
+2.3383E - 02 
+-3.5097E - 03 
+-3.1092E - 03 
+3.4830E - 03 
+-6.6587E - 04 
+-2.1588E - 03 
+4.1304E - 04 
+1.0800E - 03 
+-5.8894E - 04 
+-3.5153E - 04 
+-2.1280E - 02 
+2.0673E - 03 
+8.0040E - 04 
+-2.9320E - 03 
+-5.7306E - 05 
+4.7503E - 04 
+-1.5634E - 04 
+-2.2724E - 04 
+4.5412E - 05 
+2.8442E - 05 
+Surface 
+number 
+A14 
+A16 
+A18 
+A20 
+S1 
+S2 
+S3 
+S4 
+S5 
+S6 
+S7 
+S8 
+S9 
+S10 
+S11 
+S12 
+S13 
+S14 
+1.0120E - 03 
+-1.0129E - 04 
+-1.3601E - 03 
+3.3742E - 03 
+1.1590E - 02 
+-1.0803E - 03 
+7.8880E - 05 
+1.2866E - 03 
+1.0021E - 04 
+-5.6339E - 05 
+2.2823E - 05 
+2.5704E - 05 
+-2.2151E - 06 
+-1.4833E - 06 
+-3.0128E - 04 
+-1.1759E - 05 
+3.7352E - 04 
+-1.3962E - 03 
+-3.6806E - 02 
+4.4109E - 04 
+1.1871E - 04 
+-3.1857E - 04 
+-2.5184E - 05 
+3.5236E - 06 
+-1.7135E - 06 
+-1.6747E - 06 
+6.7316E - 08 
+4.8215E - 08 
+5.0686E - 05 
+8.5634E - 06 
+-5.8991E - 05 
+3.1300E - 04 
+6.3286E - 04 
+-9.9663E - 05 
+3.3512E - 05 
+4.1672E - 05 
+2.6360E - 06 
+-9.9216E - 08 
+6.5341E - 08 
+5.9185E - 08 
+-1.1660E - 09 
+-8.8665E - 10 
+-3.7230E - 06 
+-1.1182E - 06 
+3.9962E - 06 
+-2.9533E - 05 
+-4.5877E - 05 
+8.6585E - 06 
+-3.3092E - 06 
+-2.2155E - 06 
+-1.0228E - 07 
+6.3011E - 10 
+-1.0032E - 09 
+-8.7825E - 10 
+8.7923E - 12 
+7.0345E - 12 
+30 
+FIG 
+. 16A illustrates a longitudinal aberration curve of the 
+optical imaging lens assembly according to embodiment 8 , 
+representing deviations of focal points converged by light of 
+different wavelengths after passing through the optical imag 
+ing lens assembly . FIG 
+. 16B illustrates an astigmatic curve 
+of the optical imaging lens assembly according to embodi 
+ment 8 , representing a curvature of a tangential plane and a 
+curvature of a sagittal plane . FIG 
+. 16C illustrates a distortion 
+curve of the optical imaging lens assembly according to 
+embodiment 8 , representing amounts of distortion corre 
+sponding to different field - of - view angles . FIG 
+. 16D illus 
+trates a lateral color curve of the optical imaging lens 
+assembly according to embodiment 8 , representing devia 
+tions of different image heights on an imaging plane after 
+light passes through the optical imaging lens assembly . It 
+can be seen from FIG 
+. 16A to FIG 
+. 16D that the optical 
+imaging lens assembly provided in embodiment 8 can 
+achieve a good imaging quality . 
+In view of the above , embodiments 1 to 8 respectively 
+satisfy the relationship shown in Table 17 . 
+technical principles . It should be appreciated by those 
+skilled in the art that the inventive scope of the present 
+disclosure is not limited to the technical solutions formed by 
+the particular combinations of the above technical features . 
+The inventive scope should also cover other technical solu 
+tions formed by any combinations of the above technical 
+features or equivalent features thereof without departing 
+from the concept of the invention , such as , technical solu 
+tions formed by replacing the features as disclosed in the 
+present disclosure with ( but not limited to ) , technical fea 
+tures with similar functions . 
+35 
+40 
+What is claimed is : 
+1. An optical imaging lens assembly comprising , sequen 
+tially from an object side to an image side of the optical 
+imaging lens assembly along an optical axis : 
+a first lens , having a positive refractive power ; 
+a second lens , having a refractive power ; 
+a third lens , having a refractive power ; 
+a fourth lens , having a refractive power ; 
+45 
+TABLE 17 
+Embodiment 
+Conditional 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+tan ( HFOV ) * f ( mm ) 
+R10 / R14 
+TTL / ImgH 
+| f1 / f21 
+( R1 + R4 ) / f 
+R11 / R9 
+DT31 / DT71 
+f / f12 
+CT2 / ( CT1 + CT3 ) 
+T56 / T45 
+TTL / ECT 
+SAG51 ( mm ) 
+SAG72 ( mm ) 
+5.95 
+0.43 
+1.30 
+0.40 
+0.93 
+0.52 
+0.31 
+0.79 
+0.23 
+0.43 
+1.91 
+-0.57 
+-1.46 
+6.08 
+0.65 
+1.21 
+0.53 
+1.06 
+0.43 
+0.44 
+0.76 
+0.21 
+0.95 
+1.90 
+-0.26 
+-1.42 
+6.11 
+1.00 
+1.21 
+0.42 
+1.06 
+0.30 
+0.35 
+0.88 
+0.22 
+0.83 
+1.90 
+-0.25 
+-1.54 
+5.71 
+0.43 
+1.35 
+0.40 
+0.93 
+0.52 
+0.54 
+0.71 
+0.23 
+0.43 
+1.91 
+-0.57 
+-1.37 
+6.04 
+0.20 
+1.32 
+0.40 
+1.16 
+0.97 
+0.44 
+0.53 
+0.31 
+0.95 
+1.96 
+-0.91 
+-1.06 
+5.91 
+0.32 
+1.27 
+0.42 
+1.09 
+0.60 
+0.46 
+0.65 
+0.28 
+0.50 
+2.07 
+-0.46 
+-1.34 
+5.94 
+0.40 
+1.32 
+0.30 
+1.12 
+0.39 
+0.40 
+0.49 
+0.44 
+0.56 
+1.94 
+-0.42 
+-1.76 
+5.71 
+0.37 
+1.34 
+0.42 
+1.12 
+0.85 
+0.58 
+0.67 
+0.27 
+0.84 
+2.16 
+-0.47 
+-1.57 
+65 
+The foregoing is only a description of the preferred 
+embodiments of the present disclosure and the applied 
+a fifth lens , having a refractive power , and an image - side 
+surface of the fifth lens being a concave surface ; 
+
+9 
+25 
+US 11,543,627 B2 
+33 
+34 
+a sixth lens , having a refractive power ; and 
+a fifth lens , having a refractive power , and an image - side 
+a seventh lens , having a negative refractive power , 
+surface of the fifth lens being a concave surface ; 
+wherein an effective focal length fof the optical imaging 
+a sixth lens , having a refractive power ; and 
+lens assembly and half of a maximal field - of - view 
+a seventh lens , having a negative refractive power , 
+angle HFOV of the optical imaging lens assembly 5 
+wherein a distance SAG51 along the optical axis from an 
+satisfy 5.5 mm < tan ( HFOV ) * f56.11 mm . 
+intersection of an object - side surface of the fifth lens 
+2. The optical imaging lens assembly according to claim 
+and the optical axis to an effective radius vertex of the 
+1 , wherein a distance TTL along the optical axis from an 
+object - side surface of the fifth lens satisfy -1 
+object - side surface of the first lens to an imaging plane of the 
+mm < SAG51 < 0 , and 
+optical imaging lens assembly and half of a diagonal length 10 
+wherein an effective focal length fl of the first lens and an 
+ImgH of an effective pixel area on the imaging plane of the 
+effective focal length f2 of the second lens satisfy 
+optical imaging lens assembly satisfy TTL / ImgH < 1.5 . 
+O < / fi / f2 | < 0.8 . 
+3. The optical imaging lens assembly according to claim 
+1 , wherein the effective focal length f of the optical imaging 
+12. The optical imaging lens assembly according to claim 
+lens assembly and an entrance pupil diameter EPD of the 15 11 , wherein a distance TTL along the optical axis front an 
+optical imaging lens assembly satisfy f / EPD < 2 . 
+object - side surface of live first lens to an imaging plane of 
+4. The optical imaging lens assembly according to claim 
+the optical imaging lens assembly and half of a diagonal 
+1 , wherein a maximum effective radius DT31 of an object 
+length ImgH of an effective pixel area on the imaging plane 
+side surface of the third lens and a maximum effective radius 
+of the optical imaging lens assembly satisfy TTL / ImgH < 1.5 . 
+DT71 of an object - side surface of the seventh lens satisfy 20 
+13. The optical imaging lens assembly according to claim 
+11 , wherein an effective focal length fof the optical imaging 
+O < DT31 / DT71 < 0.8 . 
+5. The optical imaging lens assembly according to claim 
+lens assembly and an entrance pupil diameter EPD of the 
+1 , wherein the effective focal length f of the optical imaging 
+optical imaging lens assembly satisfy f / EPD < 2 . 
+lens assembly and a combined focal length f12 of the first 
+14. The optical imaging lens assembly according to claim 
+lens and a second lens satisfy 0.2 < f / f12 < 1 . 
+11 , wherein an air interval T45 along the optical axis 
+between the fourth lens and the fifth lens and an air interval 
+6. The optical imaging lens assembly according to claim 
+1 , wherein a radius of curvature R9 of an object - side surface 
+T56 along the optical axis between the fifth lens and the 
+of the fifth lens and a radius of curvature R11 of an 
+sixth lens satisfy 0.1 < T56 / T4550.95 . 
+object - side surface of the sixth lens satisfy 0 < R11 / R950.97 . 
+15. The optical imaging lens assembly according to claim 
+7. The optical imaging lens assembly according to claim 30 11 , wherein a central thickness CT1 of the first lens along the 
+1 , wherein the effective focal length f of the optical imaging 
+optical axis , a central thickness CT2 of the second lens along 
+lens assembly , a radius of curvature R1 of an object - side 
+the optical axis and a central thickness CT3 of the third lens 
+surface of the first lens and a radius of curvature R4 of an 
+along the optical axis satisfy 0 < CT2 / CT1 + CT3 ) < 0.6 . 
+image - side surface of the second lens satisfy 0.7 < ( R1 + R4 ) / 
+16. The optical imaging lens assembly according to claim 
+11 , wherein an effective focal length f of the optical imaging 
+f < 1.4 . 
+8. The optical imaging lens assembly according to claim 
+lens assembly and a combined focal length f12 of the first 
+1 , wherein an effective focal length fl of the first lens and an 
+lens and a second lens satisfy 0.2 < f / f12 < 1 . 
+effective focal length f2 of the second lens satisfy 
+< \ f1 / 
+17. The optical imaging lens assembly according to claim 
+11 , wherein an effective focal length fof the optical imaging 
+f2 ] < 0.8 . 
+9. The optical imaging lens assembly according to claim 40 lens assembly , a radius of curvature R1 of an object - side 
+surface of the first lens and a radius of curvature R4 of an 
+1 , wherein a distance TTL along the optical axis from an 
+object - side surface of the first lens to an imaging plane of the 
+image - side surface of the second lens satisfy 0.7 < ( R1 + R4 ) / 
+f < 1.4 . 
+optical imaging lens assembly and a sum ECT of central 
+thicknesses of the first lens to the seventh lens satisfy 
+18. The optical imaging lens assembly according to claim 
+1.6 < TTL / ECT < 2.4 . 
+11 , wherein a distance TTL along the optical axis from an 
+10. The optical imaging lens assembly according to claim 
+object - side surface of the first lens to an imaging plane of the 
+1 , wherein a radius of curvature R10 of the image - side 
+optical imaging lens assembly and a sum ECT of central 
+surface of the fifth lens and a radius of curvature R14 of an 
+thicknesses of the first lens to the seventh lens satisfy 
+1.6 < TTL / XCT < 2.4 . 
+image - side surface of the seventh lens satisfy ( < R10 / R14sl . 
+11. An optical imaging lens assembly comprising , sequen- 50 
+19. The optical imaging lens assembly according to claim 
+tially from an object side to an image side of the optical 
+11 , wherein a distance SAG72 along the optical axis from an 
+intersection of an image - side surface of the seventh lens and 
+imaging lens assembly along an optical axis : 
+a first lens , having a positive refractive power ; 
+the optical axis to an effective radius vertex of the image 
+a second lens , having a refractive power ; 
+side surface of the seventh lens satisfy -2 mm < SAG72s 
+1.06 mm . 
+a third lens , having a refractive power ; 
+a fourth lens , having a refractive power ; 
+35 
+45 
+a 
+55 
+* 

@@ -1,0 +1,1018 @@
+{
+  "name": "opt2-ca4-all",
+  "seed": "curv_a4-low",
+  "seed_path": "experiments\\optimizer\\candidates\\curv_a4-low.json",
+  "varset": "curv_a4",
+  "mode": "spot",
+  "n_variables": 28,
+  "spot_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.7,
+    0.8,
+    1.0
+  ],
+  "mtf_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "mtf_grid": 16,
+  "max_nfev": 60,
+  "max_nfev_effective": 60,
+  "weights": {
+    "efl": 0.02,
+    "fno": 0.015,
+    "ttl": 0.01,
+    "focus": 0.02,
+    "ih": 0.1,
+    "geo": 0.003,
+    "spot": 10.0,
+    "coverage": 0.05,
+    "aperture": 0.1,
+    "mtf": 0.03
+  },
+  "residual_names": [
+    "efl",
+    "fno",
+    "ttl",
+    "focus",
+    "ih",
+    "geo",
+    "spot[0.0]",
+    "cov[0.0]",
+    "apx[0.0]",
+    "spot[0.3]",
+    "cov[0.3]",
+    "apx[0.3]",
+    "spot[0.5]",
+    "cov[0.5]",
+    "apx[0.5]",
+    "spot[0.7]",
+    "cov[0.7]",
+    "apx[0.7]",
+    "spot[0.8]",
+    "cov[0.8]",
+    "apx[0.8]",
+    "spot[1.0]",
+    "cov[1.0]",
+    "apx[1.0]"
+  ],
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "curvature",
+      "raw0": 0.2760819852365562,
+      "scale": 0.08282459557096686,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 1,
+      "parameter": "A4",
+      "raw0": -0.006211780885101513,
+      "scale": 0.006745811904840206,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 2,
+      "parameter": "curvature",
+      "raw0": -0.12009130853857358,
+      "scale": 0.03602739256157207,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 2,
+      "parameter": "A4",
+      "raw0": 0.006326992576845807,
+      "scale": 0.006745811904840206,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "raw0": -0.089891536394162,
+      "scale": 0.0269674609182486,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 3,
+      "parameter": "A4",
+      "raw0": 0.009397924390203396,
+      "scale": 0.003458052312550872,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 4,
+      "parameter": "curvature",
+      "raw0": 0.0016145794589226062,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 4,
+      "parameter": "A4",
+      "raw0": -0.00908929692052928,
+      "scale": 0.003458052312550872,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 5,
+      "parameter": "curvature",
+      "raw0": 0.10608700845375521,
+      "scale": 0.03182610253612656,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 5,
+      "parameter": "A4",
+      "raw0": -0.004584129727461812,
+      "scale": 0.0016394514313538117,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 6,
+      "parameter": "curvature",
+      "raw0": 0.0015533974368377966,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 6,
+      "parameter": "A4",
+      "raw0": 0.002485758634612726,
+      "scale": 0.0016394514313538117,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "raw0": -0.04048785038221282,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 7,
+      "parameter": "A4",
+      "raw0": -0.0022676943168285497,
+      "scale": 0.0008134631403581843,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 8,
+      "parameter": "curvature",
+      "raw0": 0.02419112266090841,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 8,
+      "parameter": "A4",
+      "raw0": 0.002405561696719568,
+      "scale": 0.0008134631403581843,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 9,
+      "parameter": "curvature",
+      "raw0": 0.06940718233880991,
+      "scale": 0.020822154701642972,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 9,
+      "parameter": "A4",
+      "raw0": -0.0012895224786965412,
+      "scale": 0.0004481635797065929,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 10,
+      "parameter": "curvature",
+      "raw0": 0.008698307481845295,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 10,
+      "parameter": "A4",
+      "raw0": 0.0006733063138929222,
+      "scale": 0.0004481635797065929,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "raw0": -0.01898911639620092,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 11,
+      "parameter": "A4",
+      "raw0": -0.00035021560224320346,
+      "scale": 0.00023979251233492688,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 12,
+      "parameter": "curvature",
+      "raw0": 0.0175299179249493,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 12,
+      "parameter": "A4",
+      "raw0": -0.0003685071850761091,
+      "scale": 0.00023979251233492688,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "raw0": 0.006820697640953548,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 13,
+      "parameter": "A4",
+      "raw0": 0.00035350245520189013,
+      "scale": 0.000127505805857333,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 14,
+      "parameter": "curvature",
+      "raw0": 0.03300373992541822,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 14,
+      "parameter": "A4",
+      "raw0": -0.00038152513709499943,
+      "scale": 0.000127505805857333,
+      "zmin": -3.0,
+      "zmax": 3.0
+    }
+  ],
+  "initial_merit": 6807.055717054443,
+  "best_merit": 6136.984983502922,
+  "initial_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.472352380323395,
+      "f_number": 1.8407003461087783,
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.018942766637509517,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": 0.06879356629000988
+    },
+    "image_height": {
+      "image_height_real_mm": 5.238546021158032,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 62.30966021662445,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 24.399861713233875,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09425884550729557,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 88.40019076264362,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.07675103108706194,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 277.473894636653,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.060633959295577355,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 584.7376644241999,
+        "n_rays": 91,
+        "n_valid": 46,
+        "coverage": 0.5054945054945055,
+        "coverage_trace": 0.6153846153846154,
+        "coverage_clear": 0.7912087912087912,
+        "max_relative_excess": 1.8109433734980387,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.05613790499687035,
+        "tangential": 0.05613790499687048,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.09527773896001862,
+        "tangential": 0.0354240616549908,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.007842349476342042,
+        "tangential": 0.09722474657214093,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.03202822573430093,
+        "tangential": 0.07940100663674729,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      }
+    ],
+    "elapsed_s": 1.0783520000986755
+  },
+  "final_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.463841832689815,
+      "f_number": 1.8378377073593015,
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.018942766740697586,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": 0.06733344027057205
+    },
+    "image_height": {
+      "image_height_real_mm": 5.2337673175663495,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 61.91967850617128,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 24.13651114677838,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.0942588464227978,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 87.95550456601492,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.07675103264302374,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 275.49492081105956,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.06063396149773792,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 550.9445155850019,
+        "n_rays": 91,
+        "n_valid": 45,
+        "coverage": 0.4945054945054945,
+        "coverage_trace": 0.5824175824175825,
+        "coverage_clear": 0.7912087912087912,
+        "max_relative_excess": 0.9065648946666971,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.05875997997098725,
+        "tangential": 0.05875997997098752,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.09618147742910545,
+        "tangential": 0.037155028817782786,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.010005753697139049,
+        "tangential": 0.09994996319859839,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.0316770131918289,
+        "tangential": 0.009505842430870043,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      }
+    ],
+    "elapsed_s": 1.3214601000072435
+  },
+  "scipy": {
+    "status": 3,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 11,
+    "njev": null,
+    "fun_norm_sq": 6136.985475707945,
+    "optimality": 8.890736735695583e+17,
+    "x": [
+      7.987598397340028e-08,
+      1.7703216085344877e-09,
+      -8.716500346681153e-08,
+      -3.0209578396629336e-09,
+      -3.6109825404458847e-09,
+      2.8361049786926825e-11,
+      -7.807720169844154e-09,
+      -1.1840816465992345e-09,
+      -2.1856960906141198e-08,
+      2.067825423119793e-09,
+      -9.91019663575797e-09,
+      6.124144211431028e-09,
+      2.6925317222093554e-08,
+      -6.549420414942776e-08,
+      -6.764529642604048e-09,
+      -2.6829368913472843e-09,
+      6.473805619894007e-10,
+      -2.3381897151112254e-08,
+      -1.6349519160922494e-09,
+      -4.5590408753762944e-08,
+      6.6980804288867615e-09,
+      -8.237026723402837e-08,
+      -1.7006330935969637e-07,
+      -3.556896962968909e-08,
+      2.561738552713992e-09,
+      -3.073874631820244e-09,
+      -0.15508528393397755,
+      2.0352793729169692e-09
+    ],
+    "success": true
+  },
+  "evaluations": 67,
+  "invalid": 0,
+  "elapsed_s": 35.0060877999058,
+  "best_z": [
+    7.987598397340028e-08,
+    1.7703216085344877e-09,
+    -8.716500346681153e-08,
+    -3.0209578396629336e-09,
+    -3.6109825404458847e-09,
+    2.8361049786926825e-11,
+    -7.807720169844154e-09,
+    -1.1840816465992345e-09,
+    -2.1856960906141198e-08,
+    2.067825423119793e-09,
+    -9.91019663575797e-09,
+    6.124144211431028e-09,
+    2.6925317222093554e-08,
+    -6.549420414942776e-08,
+    -6.764529642604048e-09,
+    -2.6829368913472843e-09,
+    6.473805619894007e-10,
+    -2.3381897151112254e-08,
+    -1.6349519160922494e-09,
+    -4.5590408753762944e-08,
+    6.6980804288867615e-09,
+    -8.237026723402837e-08,
+    -1.7006330935969637e-07,
+    -3.556896962968909e-08,
+    2.561738552713992e-09,
+    -3.073874631820244e-09,
+    -0.1550868347868169,
+    2.0352793729169692e-09
+  ],
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\optimizer\\candidates\\opt2-ca4-all.json",
+  "history_summary": [
+    {
+      "eval": 1,
+      "merit": 6807.055717054443,
+      "best_merit": 6807.055717054443
+    },
+    {
+      "eval": 2,
+      "merit": 8359.02092601693,
+      "best_merit": 6807.055717054443
+    },
+    {
+      "eval": 3,
+      "merit": 8721877.680736512,
+      "best_merit": 6807.055717054443
+    },
+    {
+      "eval": 4,
+      "merit": 6253.900359900252,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 5,
+      "merit": 45004.43232897216,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 6,
+      "merit": 71774.74450550086,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 7,
+      "merit": 369082.2177603881,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 8,
+      "merit": 15535.423147374215,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 9,
+      "merit": 121739.04806066248,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 10,
+      "merit": 8959.857107072767,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 11,
+      "merit": 612429.6082113887,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 12,
+      "merit": 13418.170568974843,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 13,
+      "merit": 109910.5698229626,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 14,
+      "merit": 8675.502542459935,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 15,
+      "merit": 7383.353468454186,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 16,
+      "merit": 18950.304802920502,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 17,
+      "merit": 71343.76151056415,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 18,
+      "merit": 942323.2879446063,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 19,
+      "merit": 10193.219105617052,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 20,
+      "merit": 7187.426690396129,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 21,
+      "merit": 24900.10657443181,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 22,
+      "merit": 20138.791422306167,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 23,
+      "merit": 7130.134277992092,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 24,
+      "merit": 6552.782855173548,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 25,
+      "merit": 8559.805757273765,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 26,
+      "merit": 7699.408172810568,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 27,
+      "merit": 9713.013509996475,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 28,
+      "merit": 6807.055726836858,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 29,
+      "merit": 13147.246208827659,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 30,
+      "merit": 9168.427066934719,
+      "best_merit": 6253.900359900252
+    },
+    {
+      "eval": 31,
+      "merit": 6136.985475707945,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 32,
+      "merit": 17233.131928774295,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 33,
+      "merit": 11811.387547934699,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 34,
+      "merit": 38448.06561242611,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 35,
+      "merit": 477112.8029635994,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 36,
+      "merit": 16164.783973508485,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 37,
+      "merit": 6136.985475707945,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 38,
+      "merit": 37722.31474330145,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 39,
+      "merit": 18114.562186631836,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 40,
+      "merit": 14157.595609740907,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 41,
+      "merit": 18130.09847369871,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 42,
+      "merit": 6587.89975273094,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 43,
+      "merit": 7375.003291063937,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 44,
+      "merit": 28284.874041587263,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 45,
+      "merit": 9033376.120622657,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 46,
+      "merit": 11068817.71922949,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 47,
+      "merit": 427668.93993469724,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 48,
+      "merit": 11017.635048731143,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 49,
+      "merit": 28054.206934993104,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 50,
+      "merit": 126627.38798484902,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 51,
+      "merit": 22368.85729236019,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 52,
+      "merit": 8572.89479222046,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 53,
+      "merit": 92489.61450676633,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 54,
+      "merit": 12846.026910655793,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 55,
+      "merit": 6476.755411182899,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 56,
+      "merit": 6578.257203725831,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 57,
+      "merit": 14398.805457772432,
+      "best_merit": 6136.985475707945
+    },
+    {
+      "eval": 58,
+      "merit": 6136.984983502922,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 59,
+      "merit": 6320.494494604168,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 60,
+      "merit": 6790.157632586608,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 61,
+      "merit": 26543.464352424253,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 62,
+      "merit": 8437.177901230509,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 63,
+      "merit": 14428.130967456442,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 64,
+      "merit": 2182850.06969568,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 65,
+      "merit": 2182850.1045638467,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 66,
+      "merit": 2182850.114752099,
+      "best_merit": 6136.984983502922
+    },
+    {
+      "eval": 67,
+      "merit": 9136.992648853753,
+      "best_merit": 6136.984983502922
+    }
+  ],
+  "note": "No claim of reaching the target; strict and tolerant metrics are reported separately."
+}

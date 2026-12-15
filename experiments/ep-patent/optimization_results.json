@@ -1,0 +1,476 @@
+[
+  {
+    "embodiment": 2,
+    "source": "ep4148478b1-emb2-anchor.json",
+    "output": "ep4148478b1-emb2-optimized.json",
+    "phase_a_first_order": {
+      "efl_mm": 5.519613829560367,
+      "f_number": 1.8498705769359927,
+      "ttl_mm": 6.528566681810896,
+      "first_order_within_target": true
+    },
+    "algorithm": "bounded coordinate search on A4 (6 lens rear surfaces)",
+    "budget": 80,
+    "evaluations": 80,
+    "variables": [
+      {
+        "surface": 2,
+        "parameter": "A4",
+        "min": -0.02457524233301732,
+        "max": -0.016383494888678213,
+        "initial": -0.020479368610847766
+      },
+      {
+        "surface": 4,
+        "parameter": "A4",
+        "min": -0.06732759008843658,
+        "max": -0.044885060058957725,
+        "initial": -0.05610632507369716
+      },
+      {
+        "surface": 6,
+        "parameter": "A4",
+        "min": -0.06186537991962171,
+        "max": -0.04124358661308114,
+        "initial": -0.051554483266351425
+      },
+      {
+        "surface": 8,
+        "parameter": "A4",
+        "min": -0.11944964036758202,
+        "max": -0.07963309357838802,
+        "initial": -0.09954136697298502
+      },
+      {
+        "surface": 10,
+        "parameter": "A4",
+        "min": -0.023598525968155832,
+        "max": -0.01573235064543722,
+        "initial": -0.019665438306796526
+      },
+      {
+        "surface": 12,
+        "parameter": "A4",
+        "min": -0.02246708523538647,
+        "max": -0.01497805682359098,
+        "initial": -0.018722571029488724
+      }
+    ],
+    "initial_metrics": {
+      "score": -0.6455028151128099,
+      "mtf_axis_s": 0.7366251110917682,
+      "mtf_axis_t": 0.7366251110917682,
+      "rms_03_um": 4.204478144979256,
+      "live_03": 430,
+      "rms_05_um": 6.562816533143165,
+      "live_05": 401,
+      "efl_mm": 5.519613829560367,
+      "f_number": 1.8498705769359927,
+      "ttl_mm": 6.528566681810896,
+      "min_gap_mm": 0.056928683454297024
+    },
+    "best_metrics": {
+      "score": -0.7750473680354323,
+      "mtf_axis_s": 0.8147212815008286,
+      "mtf_axis_t": 0.8147212815008286,
+      "rms_03_um": 2.7841868771055487,
+      "live_03": 430,
+      "rms_05_um": 4.324069735440307,
+      "live_05": 401,
+      "efl_mm": 5.519613829560367,
+      "f_number": 1.8498705769359927,
+      "ttl_mm": 6.528566681810896,
+      "min_gap_mm": 0.06871865012035339
+    },
+    "elapsed_s": 92.85401940345764,
+    "accepted_moves": [
+      {
+        "evaluation": 23,
+        "surface": 10,
+        "parameter": "A4",
+        "from": -0.019665438306796526,
+        "to": -0.0186821663914567,
+        "accepted": true,
+        "metrics": {
+          "score": -0.6884488673219799,
+          "mtf_axis_s": 0.7255657092327905,
+          "mtf_axis_t": 0.7255657092327905,
+          "rms_03_um": 3.3970876116826667,
+          "live_03": 430,
+          "rms_05_um": 3.633779992298096,
+          "live_05": 401,
+          "efl_mm": 5.519613829560367,
+          "f_number": 1.8498705769359927,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.056928683454297024
+        }
+      },
+      {
+        "evaluation": 24,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.018722571029488724,
+        "to": -0.01965869958096316,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7517590465691734,
+          "mtf_axis_s": 0.7982586726991289,
+          "mtf_axis_t": 0.7982586726991289,
+          "rms_03_um": 2.9572430100212785,
+          "live_03": 430,
+          "rms_05_um": 4.717463781841252,
+          "live_05": 401,
+          "efl_mm": 5.519613829560367,
+          "f_number": 1.8498705769359927,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.07620608852647423
+        }
+      },
+      {
+        "evaluation": 58,
+        "surface": 10,
+        "parameter": "A4",
+        "from": -0.0186821663914567,
+        "to": -0.018927984370291657,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7583516074726302,
+          "mtf_axis_s": 0.8222601528302654,
+          "mtf_axis_t": 0.8222601528302654,
+          "rms_03_um": 3.1960432503813005,
+          "live_03": 430,
+          "rms_05_um": 5.691309554644015,
+          "live_05": 401,
+          "efl_mm": 5.519613829560367,
+          "f_number": 1.8498705769359927,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.07620608852647423
+        }
+      },
+      {
+        "evaluation": 61,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.01965869958096316,
+        "to": -0.019424667443094554,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7699507005757324,
+          "mtf_axis_s": 0.8201296347919943,
+          "mtf_axis_t": 0.8201296347919945,
+          "rms_03_um": 2.95085084451143,
+          "live_03": 430,
+          "rms_05_um": 4.97444490413628,
+          "live_05": 401,
+          "efl_mm": 5.519613829560367,
+          "f_number": 1.8498705769359927,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.07448410725553356
+        }
+      },
+      {
+        "evaluation": 73,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.019424667443094554,
+        "to": -0.019190635305225946,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7750473680354323,
+          "mtf_axis_s": 0.8147212815008286,
+          "mtf_axis_t": 0.8147212815008286,
+          "rms_03_um": 2.7841868771055487,
+          "live_03": 430,
+          "rms_05_um": 4.324069735440307,
+          "live_05": 401,
+          "efl_mm": 5.519613829560367,
+          "f_number": 1.8498705769359927,
+          "ttl_mm": 6.528566681810896,
+          "min_gap_mm": 0.06871865012035339
+        }
+      }
+    ],
+    "note": "Off-axis MTF not used as a merit because the current SampledMTF is contaminated by zero-intensity (vignetted) rays; live spots are the off-axis proxy. No claim of convergence."
+  },
+  {
+    "embodiment": 5,
+    "source": "ep4148478b1-emb5-anchor.json",
+    "output": "ep4148478b1-emb5-optimized.json",
+    "phase_a_first_order": {
+      "efl_mm": 5.5140700005000145,
+      "f_number": 1.8480125907472877,
+      "ttl_mm": 6.633814527500939,
+      "first_order_within_target": true
+    },
+    "algorithm": "bounded coordinate search on A4 (6 lens rear surfaces)",
+    "budget": 80,
+    "evaluations": 80,
+    "variables": [
+      {
+        "surface": 2,
+        "parameter": "A4",
+        "min": -0.020597656940408528,
+        "max": -0.013731771293605685,
+        "initial": -0.017164714117007106
+      },
+      {
+        "surface": 4,
+        "parameter": "A4",
+        "min": -0.05935622635780498,
+        "max": -0.03957081757186999,
+        "initial": -0.049463521964837484
+      },
+      {
+        "surface": 6,
+        "parameter": "A4",
+        "min": -0.11770255151681747,
+        "max": -0.07846836767787832,
+        "initial": -0.0980854595973479
+      },
+      {
+        "surface": 8,
+        "parameter": "A4",
+        "min": -0.10613587699608343,
+        "max": -0.07075725133072228,
+        "initial": -0.08844656416340285
+      },
+      {
+        "surface": 10,
+        "parameter": "A4",
+        "min": -0.02675634204816799,
+        "max": -0.017837561365445325,
+        "initial": -0.022296951706806657
+      },
+      {
+        "surface": 12,
+        "parameter": "A4",
+        "min": -0.018105465517774588,
+        "max": -0.012070310345183058,
+        "initial": -0.015087887931478822
+      }
+    ],
+    "initial_metrics": {
+      "score": -0.6639623248252575,
+      "mtf_axis_s": 0.7157829009883789,
+      "mtf_axis_t": 0.715782900988379,
+      "rms_03_um": 3.2808116934549596,
+      "live_03": 434,
+      "rms_05_um": 4.876815088508426,
+      "live_05": 401,
+      "efl_mm": 5.5140700005000145,
+      "f_number": 1.8480125907472877,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.0639539392895232
+    },
+    "best_metrics": {
+      "score": -0.7730667860735319,
+      "mtf_axis_s": 0.7870840784644315,
+      "mtf_axis_t": 0.7870840784644316,
+      "rms_03_um": 2.322567816068141,
+      "live_03": 434,
+      "rms_05_um": 1.987596622480926,
+      "live_05": 401,
+      "efl_mm": 5.5140700005000145,
+      "f_number": 1.8480125907472877,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.030795579085093006
+    },
+    "elapsed_s": 76.81298565864563,
+    "accepted_moves": [
+      {
+        "evaluation": 13,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.015087887931478822,
+        "to": -0.01357909913833094,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7701413730141878,
+          "mtf_axis_s": 0.7882281672909713,
+          "mtf_axis_t": 0.7882281672909713,
+          "rms_03_um": 2.506683164658262,
+          "live_03": 434,
+          "rms_05_um": 2.402998619060738,
+          "live_05": 401,
+          "efl_mm": 5.5140700005000145,
+          "f_number": 1.8480125907472877,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.02605867048446009
+        }
+      },
+      {
+        "evaluation": 48,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.01357909913833094,
+        "to": -0.01395629633661791,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7711764442126303,
+          "mtf_axis_s": 0.7834875591742736,
+          "mtf_axis_t": 0.7834875591742736,
+          "rms_03_um": 2.2175291261952728,
+          "live_03": 434,
+          "rms_05_um": 1.8138286988865502,
+          "live_05": 401,
+          "efl_mm": 5.5140700005000145,
+          "f_number": 1.8480125907472877,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.03553248768572581
+        }
+      },
+      {
+        "evaluation": 73,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.01395629633661791,
+        "to": -0.013767697737474426,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7730667860735319,
+          "mtf_axis_s": 0.7870840784644315,
+          "mtf_axis_t": 0.7870840784644316,
+          "rms_03_um": 2.322567816068141,
+          "live_03": 434,
+          "rms_05_um": 1.987596622480926,
+          "live_05": 401,
+          "efl_mm": 5.5140700005000145,
+          "f_number": 1.8480125907472877,
+          "ttl_mm": 6.633814527500939,
+          "min_gap_mm": 0.030795579085093006
+        }
+      }
+    ],
+    "note": "Off-axis MTF not used as a merit because the current SampledMTF is contaminated by zero-intensity (vignetted) rays; live spots are the off-axis proxy. No claim of convergence."
+  },
+  {
+    "embodiment": 3,
+    "source": "ep4148478b1-emb3-anchor.json",
+    "output": "ep4148478b1-emb3-optimized.json",
+    "phase_a_first_order": {
+      "efl_mm": 5.526328997309494,
+      "f_number": 1.8521211313446675,
+      "ttl_mm": 6.572781605413871,
+      "first_order_within_target": true
+    },
+    "algorithm": "bounded coordinate search on A4 (6 lens rear surfaces)",
+    "budget": 80,
+    "evaluations": 80,
+    "variables": [
+      {
+        "surface": 2,
+        "parameter": "A4",
+        "min": -0.01995539778207971,
+        "max": -0.013303598521386472,
+        "initial": -0.01662949815173309
+      },
+      {
+        "surface": 4,
+        "parameter": "A4",
+        "min": -0.05728101292649219,
+        "max": -0.03818734195099479,
+        "initial": -0.04773417743874349
+      },
+      {
+        "surface": 6,
+        "parameter": "A4",
+        "min": -0.058218785831496145,
+        "max": -0.0388125238876641,
+        "initial": -0.04851565485958012
+      },
+      {
+        "surface": 8,
+        "parameter": "A4",
+        "min": -0.12061657010511098,
+        "max": -0.08041104673674065,
+        "initial": -0.10051380842092582
+      },
+      {
+        "surface": 10,
+        "parameter": "A4",
+        "min": -0.023500533576199096,
+        "max": -0.015667022384132732,
+        "initial": -0.019583777980165914
+      },
+      {
+        "surface": 12,
+        "parameter": "A4",
+        "min": -0.022069973655060734,
+        "max": -0.014713315770040489,
+        "initial": -0.01839164471255061
+      }
+    ],
+    "initial_metrics": {
+      "score": -0.7136841768243275,
+      "mtf_axis_s": 0.75074973959662,
+      "mtf_axis_t": 0.75074973959662,
+      "rms_03_um": 2.434383566141898,
+      "live_03": 430,
+      "rms_05_um": 4.334068739005714,
+      "live_05": 401,
+      "efl_mm": 5.526328997309494,
+      "f_number": 1.8521211313446675,
+      "ttl_mm": 6.572781605413871,
+      "min_gap_mm": 0.058700830889733435
+    },
+    "best_metrics": {
+      "score": -0.7167297128380263,
+      "mtf_axis_s": 0.7557503595916734,
+      "mtf_axis_t": 0.7557503595916734,
+      "rms_03_um": 2.4520370255216832,
+      "live_03": 430,
+      "rms_05_um": 4.4722789412001305,
+      "live_05": 401,
+      "efl_mm": 5.526328997309494,
+      "f_number": 1.8521211313446675,
+      "ttl_mm": 6.572781605413871,
+      "min_gap_mm": 0.05723943501712947
+    },
+    "elapsed_s": 87.16327619552612,
+    "accepted_moves": [
+      {
+        "evaluation": 70,
+        "surface": 10,
+        "parameter": "A4",
+        "from": -0.019583777980165914,
+        "to": -0.01964497728635393,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7154326264412402,
+          "mtf_axis_s": 0.7575176113457137,
+          "mtf_axis_t": 0.7575176113457139,
+          "rms_03_um": 2.506041370210773,
+          "live_03": 430,
+          "rms_05_um": 4.666520465376151,
+          "live_05": 401,
+          "efl_mm": 5.526328997309494,
+          "f_number": 1.8521211313446675,
+          "ttl_mm": 6.572781605413871,
+          "min_gap_mm": 0.058700830889733435
+        }
+      },
+      {
+        "evaluation": 73,
+        "surface": 12,
+        "parameter": "A4",
+        "from": -0.01839164471255061,
+        "to": -0.01833417082282389,
+        "accepted": true,
+        "metrics": {
+          "score": -0.7167297128380263,
+          "mtf_axis_s": 0.7557503595916734,
+          "mtf_axis_t": 0.7557503595916734,
+          "rms_03_um": 2.4520370255216832,
+          "live_03": 430,
+          "rms_05_um": 4.4722789412001305,
+          "live_05": 401,
+          "efl_mm": 5.526328997309494,
+          "f_number": 1.8521211313446675,
+          "ttl_mm": 6.572781605413871,
+          "min_gap_mm": 0.05723943501712947
+        }
+      }
+    ],
+    "note": "Off-axis MTF not used as a merit because the current SampledMTF is contaminated by zero-intensity (vignetted) rays; live spots are the off-axis proxy. No claim of convergence."
+  }
+]

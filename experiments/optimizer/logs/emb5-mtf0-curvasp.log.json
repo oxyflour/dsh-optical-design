@@ -1,0 +1,2241 @@
+{
+  "name": "emb5-mtf0-curvasp",
+  "seed": "ep4148478b1-emb5-anchor",
+  "seed_path": "experiments\\ep-patent\\candidates\\ep4148478b1-emb5-anchor.json",
+  "varset": "curv_asphere16",
+  "mode": "mtf",
+  "n_variables": 26,
+  "spot_fields": [
+    0.0,
+    0.3,
+    0.5,
+    0.7,
+    0.8,
+    1.0
+  ],
+  "mtf_fields": [
+    0.0
+  ],
+  "mtf_grid": 16,
+  "max_nfev": 25,
+  "max_nfev_effective": 25,
+  "weights": {
+    "efl": 0.02,
+    "fno": 0.015,
+    "ttl": 0.01,
+    "focus": 0.02,
+    "ih": 0.1,
+    "geo": 0.003,
+    "spot": 10.0,
+    "coverage": 0.05,
+    "aperture": 0.1,
+    "mtf": 0.02
+  },
+  "residual_names": [
+    "efl",
+    "fno",
+    "ttl",
+    "focus",
+    "ih",
+    "geo",
+    "mtf_sag[0.0]",
+    "mtf_tan[0.0]",
+    "mtf_cov[0.0]",
+    "mtf_apx[0.0]"
+  ],
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "curvature",
+      "raw0": 0.4362069579460883,
+      "scale": 0.1308620873838265,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 2,
+      "parameter": "curvature",
+      "raw0": 0.11866818280131237,
+      "scale": 0.03560045484039371,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "raw0": 0.061586204690149395,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 4,
+      "parameter": "curvature",
+      "raw0": 0.15634445206345668,
+      "scale": 0.046903335619037,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 5,
+      "parameter": "curvature",
+      "raw0": 0.09605710361350071,
+      "scale": 0.028817131084050214,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 6,
+      "parameter": "curvature",
+      "raw0": 0.10344290220481155,
+      "scale": 0.031032870661443463,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "raw0": 0.06879891743435536,
+      "scale": 0.020639675230306607,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 8,
+      "parameter": "curvature",
+      "raw0": 0.05403913130903349,
+      "scale": 0.02,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 9,
+      "parameter": "curvature",
+      "raw0": -0.13334916700065808,
+      "scale": 0.04000475010019742,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 10,
+      "parameter": "curvature",
+      "raw0": -0.43349579372355995,
+      "scale": 0.130048738117068,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "raw0": 0.22197073775001563,
+      "scale": 0.06659122132500468,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 12,
+      "parameter": "curvature",
+      "raw0": 0.2766929088586905,
+      "scale": 0.08300787265760716,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "raw0": -0.18102843496585377,
+      "scale": 0.05430853048975613,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 14,
+      "parameter": "curvature",
+      "raw0": 0.24665907377733062,
+      "scale": 0.07399772213319919,
+      "zmin": -2.0,
+      "zmax": 2.0
+    },
+    {
+      "surface": 1,
+      "parameter": "A4",
+      "raw0": -0.0012127212401325754,
+      "scale": 0.009321319998699484,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 1,
+      "parameter": "A6",
+      "raw0": 0.002054496842347133,
+      "scale": 0.0040246778541513355,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 1,
+      "parameter": "A8",
+      "raw0": -0.0006579451433635293,
+      "scale": 0.0017377401303630988,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 1,
+      "parameter": "A10",
+      "raw0": -0.0013725703882567948,
+      "scale": 0.0007503062034044753,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 7,
+      "parameter": "A4",
+      "raw0": -0.14440374853236607,
+      "scale": 0.008045604312015845,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 7,
+      "parameter": "A6",
+      "raw0": 0.13270559824770822,
+      "scale": 0.0032274015456132694,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 7,
+      "parameter": "A8",
+      "raw0": -0.196669084121887,
+      "scale": 0.0012946349749105592,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 7,
+      "parameter": "A10",
+      "raw0": 0.1865172273212793,
+      "scale": 0.0005193279158398545,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 14,
+      "parameter": "A4",
+      "raw0": -0.0850693063406797,
+      "scale": 0.00015606238288489474,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 14,
+      "parameter": "A6",
+      "raw0": 0.0615240776316849,
+      "scale": 8.718913087287143e-06,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 14,
+      "parameter": "A8",
+      "raw0": -0.033063504235449445,
+      "scale": 4.871093470342296e-07,
+      "zmin": -3.0,
+      "zmax": 3.0
+    },
+    {
+      "surface": 14,
+      "parameter": "A10",
+      "raw0": 0.011547438410356521,
+      "scale": 2.7213887051366508e-08,
+      "zmin": -3.0,
+      "zmax": 3.0
+    }
+  ],
+  "initial_merit": 65.51512032559518,
+  "best_merit": 2.226828042831334,
+  "initial_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.514251617273346,
+      "f_number": 1.8480734586876253,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.0639539392895232,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.015269354048056972
+    },
+    "image_height": {
+      "image_height_real_mm": 5.165591470282606,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 1.3532831314354454,
+        "rms_um_finite_all": 1.3532831314354454,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.950332665938139,
+        "rms_um_finite_all": 5.831915636337016,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.004482970885467674,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 12.99402716595388,
+        "rms_um_finite_all": 13.337863865970457,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.4370468089247428,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 17.735742292758896,
+        "rms_um_finite_all": 76.99234720509517,
+        "n_rays": 91,
+        "n_valid": 55,
+        "n_live": 55,
+        "coverage": 0.6043956043956044,
+        "coverage_trace": 0.7362637362637363,
+        "coverage_clear": 0.6043956043956044,
+        "coverage_live": 0.6043956043956044,
+        "max_relative_excess": 0.4290487690937703,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 25.034491803207466,
+        "rms_um_finite_all": 141.95612663871404,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.425887483024862,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 43.85512346595108,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.677311705560496,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7083096418194647,
+        "tangential": 0.7083096418194649,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.07308080967143235,
+        "opd_rms_waves_no_nan": 0.07308080967143235,
+        "opd_pv_waves_live": 0.24962415800624344,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.5950886261043725,
+        "tangential": 0.40557626196641017,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.20771092797742946,
+        "opd_rms_waves_no_nan": 0.20771092797742946,
+        "opd_pv_waves_live": 1.0078455446652337,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.34313459343322206,
+        "tangential": 0.09474629874032447,
+        "n_masked_samples": 610,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 610,
+        "n_live": 610,
+        "coverage": 0.8243243243243243,
+        "coverage_trace": 0.8513513513513513,
+        "coverage_clear": 0.8243243243243243,
+        "coverage_live": 0.8243243243243243,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.3983954204979356,
+        "opd_rms_waves_no_nan": 0.4006404641624739,
+        "opd_pv_waves_live": 2.287433289068933,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.018646933868862056,
+        "tangential": 0.12886389131878345,
+        "n_masked_samples": 218,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 218,
+        "n_live": 218,
+        "coverage": 0.2945945945945946,
+        "coverage_trace": 0.8189189189189189,
+        "coverage_clear": 0.2945945945945946,
+        "coverage_live": 0.2945945945945946,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.5288180083176235,
+        "opd_rms_waves_no_nan": 2.245589324134474,
+        "opd_pv_waves_live": 2.0623489765380976,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 17.227670900058
+  },
+  "final_eval": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.5063035755111684,
+      "f_number": 1.8454097128071854,
+      "ttl_mm": 6.633814527500939,
+      "min_gap_mm": 0.06472654782964149,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": -0.01808101189295815
+    },
+    "image_height": {
+      "image_height_real_mm": 5.158925888310872,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 2.947667077587941,
+        "rms_um_finite_all": 2.947667077587941,
+        "n_rays": 91,
+        "n_valid": 91,
+        "n_live": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "max_relative_excess": -0.019688252647800608,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 5.523251680721032,
+        "rms_um_finite_all": 5.931009818446272,
+        "n_rays": 91,
+        "n_valid": 87,
+        "n_live": 87,
+        "coverage": 0.9560439560439561,
+        "coverage_trace": 1.0,
+        "coverage_clear": 0.9560439560439561,
+        "coverage_live": 0.9560439560439561,
+        "max_relative_excess": 0.00498641328570093,
+        "strict": false,
+        "strict_no_nan": true,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "aperture"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 10.45258921251406,
+        "rms_um_finite_all": 10.030258673521935,
+        "n_rays": 91,
+        "n_valid": 64,
+        "n_live": 64,
+        "coverage": 0.7032967032967034,
+        "coverage_trace": 0.8131868131868132,
+        "coverage_clear": 0.7032967032967034,
+        "coverage_live": 0.7032967032967034,
+        "max_relative_excess": 0.4369250620315528,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 14.18970939597066,
+        "rms_um_finite_all": 85.85625787569359,
+        "n_rays": 91,
+        "n_valid": 56,
+        "n_live": 56,
+        "coverage": 0.6153846153846154,
+        "coverage_trace": 0.7472527472527473,
+        "coverage_clear": 0.6153846153846154,
+        "coverage_live": 0.6153846153846154,
+        "max_relative_excess": 0.4273237367495337,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 20.555851854334325,
+        "rms_um_finite_all": 150.15246739837283,
+        "n_rays": 91,
+        "n_valid": 25,
+        "n_live": 25,
+        "coverage": 0.27472527472527475,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.27472527472527475,
+        "coverage_live": 0.27472527472527475,
+        "max_relative_excess": 0.446629599633116,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      },
+      {
+        "field": 1.0,
+        "rms_um": null,
+        "rms_um_finite_all": 66.33893417314425,
+        "n_rays": 91,
+        "n_valid": 0,
+        "n_live": 0,
+        "coverage": 0.0,
+        "coverage_trace": 0.7692307692307693,
+        "coverage_clear": 0.04395604395604396,
+        "coverage_live": 0.0,
+        "max_relative_excess": 0.6823065560151338,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8137972656098194,
+        "tangential": 0.8137972656098194,
+        "n_masked_samples": 740,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "n_live": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "coverage_live": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "live_all": true,
+        "failure": "none",
+        "opd_rms_waves_live": 0.029371431875683664,
+        "opd_rms_waves_no_nan": 0.029371431875683664,
+        "opd_pv_waves_live": 0.14058439281035673,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7387524116443089,
+        "tangential": 0.5611478208740667,
+        "n_masked_samples": 672,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 672,
+        "n_live": 672,
+        "coverage": 0.9081081081081082,
+        "coverage_trace": 0.9081081081081082,
+        "coverage_clear": 0.9081081081081082,
+        "coverage_live": 0.9081081081081082,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "trace",
+        "opd_rms_waves_live": 0.13667950821260108,
+        "opd_rms_waves_no_nan": 0.13667950821260108,
+        "opd_pv_waves_live": 0.8126795612274688,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.5426401810471776,
+        "tangential": 0.20832828990505536,
+        "n_masked_samples": 622,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 622,
+        "n_live": 622,
+        "coverage": 0.8405405405405405,
+        "coverage_trace": 0.8675675675675676,
+        "coverage_clear": 0.8405405405405405,
+        "coverage_live": 0.8405405405405405,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.37873657003709904,
+        "opd_rms_waves_no_nan": 0.3730718735528883,
+        "opd_pv_waves_live": 2.009718453481232,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.10496870554934032,
+        "tangential": 0.1584296026611588,
+        "n_masked_samples": 222,
+        "sagittal_engine_like": null,
+        "tangential_engine_like": null,
+        "mtf_convention": "SampledMTF-equivalent; Zernike fit and OTF integral use only trace-valid samples inside clear semi-diameters; strict requires 100% coverage",
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 222,
+        "n_live": 222,
+        "coverage": 0.3,
+        "coverage_trace": 0.827027027027027,
+        "coverage_clear": 0.3,
+        "coverage_live": 0.3,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "live_all": false,
+        "failure": "both",
+        "opd_rms_waves_live": 0.4341539617907464,
+        "opd_rms_waves_no_nan": 2.745819622031446,
+        "opd_pv_waves_live": 1.72945438078792,
+        "opd_convention": "OPD RMS in waves, piston (mean) removed, tilt retained; live=valid+intensity>0; no_nan=all trace-valid samples"
+      }
+    ],
+    "elapsed_s": 17.309727299958467
+  },
+  "scipy": {
+    "status": 0,
+    "message": "The maximum number of function evaluations is exceeded.",
+    "nfev": 25,
+    "njev": null,
+    "fun_norm_sq": 2.2268314597985976,
+    "optimality": 216.61722031250088,
+    "x": [
+      -0.00011791344726215419,
+      -0.0001602500476255406,
+      -0.0007539854295920148,
+      -0.0001442374842605673,
+      0.0007271320598727058,
+      -0.0008634756712201418,
+      0.0002949340650532056,
+      -0.0002962124109770605,
+      0.001745397955734232,
+      -0.0019044569093496172,
+      0.001190204055644585,
+      -0.0014522461008274852,
+      0.0024059954508525855,
+      -0.0035878703298317218,
+      -0.0010513130674903854,
+      -0.002364270364870231,
+      -0.0026979410824363188,
+      -0.0026792524612652903,
+      -0.0015733111487345975,
+      -0.0024486492435011947,
+      -0.002537011064114089,
+      -0.0022738941038142925,
+      -0.011810836985791632,
+      -0.01252652536211928,
+      -0.012500462770737483,
+      -0.012489848404472023
+    ],
+    "success": false
+  },
+  "evaluations": 571,
+  "invalid": 0,
+  "robust_asphere": true,
+  "elapsed_s": 266.34689309995156,
+  "best_z": [
+    -0.00011791344726215419,
+    -0.0001602500476255406,
+    -0.0007539854295920148,
+    -0.0001442374842605673,
+    0.0007271320598727058,
+    -0.0008634756712201418,
+    0.0002949340650532056,
+    -0.0002962124109770605,
+    0.001745397955734232,
+    -0.0019044569093496172,
+    0.001190204055644585,
+    -0.0014522461008274852,
+    0.0024059954508525855,
+    -0.0035878703298317218,
+    -0.0010513130674903854,
+    -0.0023642940075738797,
+    -0.0026979410824363188,
+    -0.0026792524612652903,
+    -0.0015733111487345975,
+    -0.0024486492435011947,
+    -0.002537011064114089,
+    -0.0022738941038142925,
+    -0.011810836985791632,
+    -0.01252652536211928,
+    -0.012500462770737483,
+    -0.012489848404472023
+  ],
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\optimizer\\candidates\\emb5-mtf0-curvasp.json",
+  "history_summary": [
+    {
+      "eval": 1,
+      "merit": 65.51512032559518,
+      "best_merit": 65.51512032559518
+    },
+    {
+      "eval": 3,
+      "merit": 65.51493828988782,
+      "best_merit": 65.51493828988782
+    },
+    {
+      "eval": 5,
+      "merit": 65.51481436386612,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 7,
+      "merit": 65.5150848489409,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 9,
+      "merit": 65.51504159433127,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 11,
+      "merit": 65.515031996104,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 13,
+      "merit": 65.51503133548555,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 15,
+      "merit": 65.51511161385676,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 17,
+      "merit": 65.51546646831812,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 19,
+      "merit": 65.5154204977984,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 21,
+      "merit": 65.51518349089861,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 23,
+      "merit": 65.51513343816147,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 25,
+      "merit": 65.51512032534096,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 27,
+      "merit": 65.51512032645604,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 29,
+      "merit": 458.7333507247841,
+      "best_merit": 65.51481436386612
+    },
+    {
+      "eval": 31,
+      "merit": 34.19272878423498,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 33,
+      "merit": 34.19254705687755,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 35,
+      "merit": 34.19259174957581,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 37,
+      "merit": 34.192551821216384,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 39,
+      "merit": 34.19255572586268,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 41,
+      "merit": 34.19254405148367,
+      "best_merit": 34.19253614917908
+    },
+    {
+      "eval": 43,
+      "merit": 34.19252815053209,
+      "best_merit": 34.19252815053209
+    },
+    {
+      "eval": 45,
+      "merit": 34.19253819245811,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 47,
+      "merit": 34.19253346675724,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 49,
+      "merit": 34.192536343235744,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 51,
+      "merit": 34.192536080588894,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 53,
+      "merit": 34.19253614291894,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 55,
+      "merit": 34.1925361456495,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 57,
+      "merit": 44.9302141924052,
+      "best_merit": 34.19252680801856
+    },
+    {
+      "eval": 59,
+      "merit": 24.650354854911367,
+      "best_merit": 24.650338211125973
+    },
+    {
+      "eval": 61,
+      "merit": 24.650332904756368,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 63,
+      "merit": 24.65035927274615,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 65,
+      "merit": 24.650340563883287,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 67,
+      "merit": 24.650342597199305,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 69,
+      "merit": 24.650337975923033,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 71,
+      "merit": 24.650335781724287,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 73,
+      "merit": 24.650337605773238,
+      "best_merit": 24.650332904756368
+    },
+    {
+      "eval": 75,
+      "merit": 24.650327912416802,
+      "best_merit": 24.650327912416802
+    },
+    {
+      "eval": 77,
+      "merit": 24.650337456285268,
+      "best_merit": 24.65032645219853
+    },
+    {
+      "eval": 79,
+      "merit": 24.650337506483712,
+      "best_merit": 24.65032645219853
+    },
+    {
+      "eval": 81,
+      "merit": 24.650338213131242,
+      "best_merit": 24.65032645219853
+    },
+    {
+      "eval": 83,
+      "merit": 24.650338208908977,
+      "best_merit": 24.65032645219853
+    },
+    {
+      "eval": 85,
+      "merit": 17.487399708843938,
+      "best_merit": 17.487399708843938
+    },
+    {
+      "eval": 87,
+      "merit": 17.487408348456807,
+      "best_merit": 17.487399708843938
+    },
+    {
+      "eval": 89,
+      "merit": 17.487409362073464,
+      "best_merit": 17.487397494476124
+    },
+    {
+      "eval": 91,
+      "merit": 17.487412370841497,
+      "best_merit": 17.487397494476124
+    },
+    {
+      "eval": 93,
+      "merit": 17.487401406663345,
+      "best_merit": 17.487397494476124
+    },
+    {
+      "eval": 95,
+      "merit": 17.48740319857467,
+      "best_merit": 17.487397494476124
+    },
+    {
+      "eval": 97,
+      "merit": 17.487394950474943,
+      "best_merit": 17.487394950474943
+    },
+    {
+      "eval": 99,
+      "merit": 17.48739641002674,
+      "best_merit": 17.487394950474943
+    },
+    {
+      "eval": 101,
+      "merit": 17.487387888829087,
+      "best_merit": 17.487387888829087
+    },
+    {
+      "eval": 103,
+      "merit": 17.487379615218817,
+      "best_merit": 17.487379615218817
+    },
+    {
+      "eval": 105,
+      "merit": 17.48739708727595,
+      "best_merit": 17.487379615218817
+    },
+    {
+      "eval": 107,
+      "merit": 17.4873990500026,
+      "best_merit": 17.487379615218817
+    },
+    {
+      "eval": 109,
+      "merit": 17.487399707838073,
+      "best_merit": 17.487379615218817
+    },
+    {
+      "eval": 111,
+      "merit": 17.487399706903133,
+      "best_merit": 17.487379615218817
+    },
+    {
+      "eval": 113,
+      "merit": 8.395941049681484,
+      "best_merit": 8.395941049681484
+    },
+    {
+      "eval": 115,
+      "merit": 8.395937889301006,
+      "best_merit": 8.395937889301006
+    },
+    {
+      "eval": 117,
+      "merit": 8.395945813734855,
+      "best_merit": 8.395937889301006
+    },
+    {
+      "eval": 119,
+      "merit": 8.395942469543453,
+      "best_merit": 8.395937889301006
+    },
+    {
+      "eval": 121,
+      "merit": 8.39594116865353,
+      "best_merit": 8.395937889301006
+    },
+    {
+      "eval": 123,
+      "merit": 8.395941003492178,
+      "best_merit": 8.395937632397205
+    },
+    {
+      "eval": 125,
+      "merit": 8.395941760656992,
+      "best_merit": 8.395937632397205
+    },
+    {
+      "eval": 127,
+      "merit": 8.395937899531003,
+      "best_merit": 8.395937632397205
+    },
+    {
+      "eval": 129,
+      "merit": 8.395917001094615,
+      "best_merit": 8.395917001094615
+    },
+    {
+      "eval": 131,
+      "merit": 8.395938922136917,
+      "best_merit": 8.39591576443654
+    },
+    {
+      "eval": 133,
+      "merit": 8.39594003639574,
+      "best_merit": 8.39591576443654
+    },
+    {
+      "eval": 135,
+      "merit": 8.395942333299345,
+      "best_merit": 8.39591576443654
+    },
+    {
+      "eval": 137,
+      "merit": 8.395942331288929,
+      "best_merit": 8.39591576443654
+    },
+    {
+      "eval": 139,
+      "merit": 31.681581574723495,
+      "best_merit": 8.39591576443654
+    },
+    {
+      "eval": 141,
+      "merit": 6.021956049571084,
+      "best_merit": 6.021936762576899
+    },
+    {
+      "eval": 143,
+      "merit": 6.021938659010418,
+      "best_merit": 6.021936762576899
+    },
+    {
+      "eval": 145,
+      "merit": 6.021940173678811,
+      "best_merit": 6.021936762576899
+    },
+    {
+      "eval": 147,
+      "merit": 6.021937357490976,
+      "best_merit": 6.021936762576899
+    },
+    {
+      "eval": 149,
+      "merit": 6.021934118264918,
+      "best_merit": 6.021934118264918
+    },
+    {
+      "eval": 151,
+      "merit": 6.021933057077801,
+      "best_merit": 6.0219280468434
+    },
+    {
+      "eval": 153,
+      "merit": 6.021934854123055,
+      "best_merit": 6.0219280468434
+    },
+    {
+      "eval": 155,
+      "merit": 6.021937264483432,
+      "best_merit": 6.0219280468434
+    },
+    {
+      "eval": 157,
+      "merit": 6.021925397029312,
+      "best_merit": 6.021925397029312
+    },
+    {
+      "eval": 159,
+      "merit": 6.021936202054468,
+      "best_merit": 6.021924613494407
+    },
+    {
+      "eval": 161,
+      "merit": 6.021935727285861,
+      "best_merit": 6.021924613494407
+    },
+    {
+      "eval": 163,
+      "merit": 6.021936762952897,
+      "best_merit": 6.021924613494407
+    },
+    {
+      "eval": 165,
+      "merit": 6.021936762313852,
+      "best_merit": 6.021924613494407
+    },
+    {
+      "eval": 167,
+      "merit": 5.33574629354063,
+      "best_merit": 5.33574629354063
+    },
+    {
+      "eval": 169,
+      "merit": 5.3357462432136185,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 171,
+      "merit": 5.335749035148052,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 173,
+      "merit": 5.33574691210613,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 175,
+      "merit": 5.335747837086183,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 177,
+      "merit": 5.335755593080821,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 179,
+      "merit": 5.335755641623642,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 181,
+      "merit": 5.335749306999189,
+      "best_merit": 5.335732670264936
+    },
+    {
+      "eval": 183,
+      "merit": 5.335707800421831,
+      "best_merit": 5.335707800421831
+    },
+    {
+      "eval": 185,
+      "merit": 5.3357035769701495,
+      "best_merit": 5.335701352681126
+    },
+    {
+      "eval": 187,
+      "merit": 5.3357386820278565,
+      "best_merit": 5.335701352681126
+    },
+    {
+      "eval": 189,
+      "merit": 5.335744654094036,
+      "best_merit": 5.335701352681126
+    },
+    {
+      "eval": 191,
+      "merit": 5.335746295421258,
+      "best_merit": 5.335701352681126
+    },
+    {
+      "eval": 193,
+      "merit": 5.335746295690553,
+      "best_merit": 5.335701352681126
+    },
+    {
+      "eval": 195,
+      "merit": 3.5392616495497404,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 197,
+      "merit": 3.539262822759748,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 199,
+      "merit": 3.5392678012518584,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 201,
+      "merit": 3.5392680609215823,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 203,
+      "merit": 3.539268545526561,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 205,
+      "merit": 3.5392697363609376,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 207,
+      "merit": 3.539268789799411,
+      "best_merit": 3.5392616495497404
+    },
+    {
+      "eval": 209,
+      "merit": 3.539261635658065,
+      "best_merit": 3.539261635658065
+    },
+    {
+      "eval": 211,
+      "merit": 3.539245591258359,
+      "best_merit": 3.539245591258359
+    },
+    {
+      "eval": 213,
+      "merit": 3.539263768412703,
+      "best_merit": 3.539245591258359
+    },
+    {
+      "eval": 215,
+      "merit": 3.539265910907799,
+      "best_merit": 3.539245591258359
+    },
+    {
+      "eval": 217,
+      "merit": 3.5392678020260626,
+      "best_merit": 3.539245591258359
+    },
+    {
+      "eval": 219,
+      "merit": 3.5392678014033097,
+      "best_merit": 3.539245591258359
+    },
+    {
+      "eval": 221,
+      "merit": 3.536573700437412,
+      "best_merit": 3.536573700437412
+    },
+    {
+      "eval": 223,
+      "merit": 3.5365756078883965,
+      "best_merit": 3.536573700437412
+    },
+    {
+      "eval": 225,
+      "merit": 3.536575041435417,
+      "best_merit": 3.536573700437412
+    },
+    {
+      "eval": 227,
+      "merit": 3.5365732095601525,
+      "best_merit": 3.5365732095601525
+    },
+    {
+      "eval": 229,
+      "merit": 3.5365734834850047,
+      "best_merit": 3.5365732095601525
+    },
+    {
+      "eval": 231,
+      "merit": 3.536562107047451,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 233,
+      "merit": 3.53656760694728,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 235,
+      "merit": 3.536571911733091,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 237,
+      "merit": 3.5365824695732035,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 239,
+      "merit": 3.536581995795024,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 241,
+      "merit": 3.5365753348051214,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 243,
+      "merit": 3.536574098901066,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 245,
+      "merit": 3.53657370077266,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 247,
+      "merit": 3.536573700849706,
+      "best_merit": 3.536562107047451
+    },
+    {
+      "eval": 249,
+      "merit": 3.0092848041040723,
+      "best_merit": 3.009276101147991
+    },
+    {
+      "eval": 251,
+      "merit": 3.0092789327371294,
+      "best_merit": 3.009276101147991
+    },
+    {
+      "eval": 253,
+      "merit": 3.009276025239846,
+      "best_merit": 3.009276025239846
+    },
+    {
+      "eval": 255,
+      "merit": 3.0092759405676297,
+      "best_merit": 3.0092756506449527
+    },
+    {
+      "eval": 257,
+      "merit": 3.009273480930749,
+      "best_merit": 3.009273480930749
+    },
+    {
+      "eval": 259,
+      "merit": 3.0092731308802705,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 261,
+      "merit": 3.0092751089483416,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 263,
+      "merit": 3.009278571571624,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 265,
+      "merit": 3.009276025563937,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 267,
+      "merit": 3.009277035876985,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 269,
+      "merit": 3.0092761735168954,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 271,
+      "merit": 3.0092761009373956,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 273,
+      "merit": 3.0092761018889163,
+      "best_merit": 3.0092688673598
+    },
+    {
+      "eval": 275,
+      "merit": 2.7342614832096155,
+      "best_merit": 2.7342614832096155
+    },
+    {
+      "eval": 277,
+      "merit": 2.7342614590183163,
+      "best_merit": 2.7342599885274224
+    },
+    {
+      "eval": 279,
+      "merit": 2.734261588826622,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 281,
+      "merit": 2.734261370760166,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 283,
+      "merit": 2.734261573574093,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 285,
+      "merit": 2.7342606602283555,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 287,
+      "merit": 2.734262031852807,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 289,
+      "merit": 2.734261905209972,
+      "best_merit": 2.7342594152798547
+    },
+    {
+      "eval": 291,
+      "merit": 2.7342513366831964,
+      "best_merit": 2.7342513366831964
+    },
+    {
+      "eval": 293,
+      "merit": 2.7342514880817825,
+      "best_merit": 2.7342499649457306
+    },
+    {
+      "eval": 295,
+      "merit": 2.734259553329162,
+      "best_merit": 2.7342499649457306
+    },
+    {
+      "eval": 297,
+      "merit": 2.734261146737394,
+      "best_merit": 2.7342499649457306
+    },
+    {
+      "eval": 299,
+      "merit": 2.7342614842322748,
+      "best_merit": 2.7342499649457306
+    },
+    {
+      "eval": 301,
+      "merit": 2.734261484689868,
+      "best_merit": 2.7342499649457306
+    },
+    {
+      "eval": 303,
+      "merit": 2.6228372543592666,
+      "best_merit": 2.6228322592570654
+    },
+    {
+      "eval": 305,
+      "merit": 2.62283423922987,
+      "best_merit": 2.6228322592570654
+    },
+    {
+      "eval": 307,
+      "merit": 2.622831881892793,
+      "best_merit": 2.622831881892793
+    },
+    {
+      "eval": 309,
+      "merit": 2.6228320509059384,
+      "best_merit": 2.6228316783222345
+    },
+    {
+      "eval": 311,
+      "merit": 2.622830290009439,
+      "best_merit": 2.622830290009439
+    },
+    {
+      "eval": 313,
+      "merit": 2.622830144069855,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 315,
+      "merit": 2.6228316732349852,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 317,
+      "merit": 2.622834025366829,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 319,
+      "merit": 2.622832349413548,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 321,
+      "merit": 2.6228329256809975,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 323,
+      "merit": 2.6228323655260857,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 325,
+      "merit": 2.622832259605312,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 327,
+      "merit": 2.622832260259792,
+      "best_merit": 2.6228270229946267
+    },
+    {
+      "eval": 329,
+      "merit": 2.528771247293305,
+      "best_merit": 2.528771247293305
+    },
+    {
+      "eval": 331,
+      "merit": 2.5287713222771377,
+      "best_merit": 2.5287693965440017
+    },
+    {
+      "eval": 333,
+      "merit": 2.528771607439608,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 335,
+      "merit": 2.5287713264906633,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 337,
+      "merit": 2.5287714543929343,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 339,
+      "merit": 2.52877228848432,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 341,
+      "merit": 2.5287725992630294,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 343,
+      "merit": 2.528771907457002,
+      "best_merit": 2.528768853217249
+    },
+    {
+      "eval": 345,
+      "merit": 2.528760957148649,
+      "best_merit": 2.528760957148649
+    },
+    {
+      "eval": 347,
+      "merit": 2.5287622053571797,
+      "best_merit": 2.5287602536191436
+    },
+    {
+      "eval": 349,
+      "merit": 2.52876936111186,
+      "best_merit": 2.5287602536191436
+    },
+    {
+      "eval": 351,
+      "merit": 2.5287709585781553,
+      "best_merit": 2.5287602536191436
+    },
+    {
+      "eval": 353,
+      "merit": 2.528771248366209,
+      "best_merit": 2.5287602536191436
+    },
+    {
+      "eval": 355,
+      "merit": 2.5287712490908367,
+      "best_merit": 2.5287602536191436
+    },
+    {
+      "eval": 357,
+      "merit": 2.44392566541039,
+      "best_merit": 2.44392566541039
+    },
+    {
+      "eval": 359,
+      "merit": 2.443925033572672,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 361,
+      "merit": 2.4439263047137985,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 363,
+      "merit": 2.4439264546221446,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 365,
+      "merit": 2.4439263665819633,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 367,
+      "merit": 2.4439267514493626,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 369,
+      "merit": 2.4439267165476384,
+      "best_merit": 2.443925033572672
+    },
+    {
+      "eval": 371,
+      "merit": 2.4439241621789765,
+      "best_merit": 2.4439241621789765
+    },
+    {
+      "eval": 373,
+      "merit": 2.443918636928095,
+      "best_merit": 2.443918636928095
+    },
+    {
+      "eval": 375,
+      "merit": 2.4439249527098594,
+      "best_merit": 2.443918636928095
+    },
+    {
+      "eval": 377,
+      "merit": 2.443925829776689,
+      "best_merit": 2.443918636928095
+    },
+    {
+      "eval": 379,
+      "merit": 2.4439263929107065,
+      "best_merit": 2.443918636928095
+    },
+    {
+      "eval": 381,
+      "merit": 2.4439263931548774,
+      "best_merit": 2.443918636928095
+    },
+    {
+      "eval": 383,
+      "merit": 2.3813383456837838,
+      "best_merit": 2.3813383456837838
+    },
+    {
+      "eval": 385,
+      "merit": 2.381338313626837,
+      "best_merit": 2.381338313626837
+    },
+    {
+      "eval": 387,
+      "merit": 2.3813382058815495,
+      "best_merit": 2.3813382058815495
+    },
+    {
+      "eval": 389,
+      "merit": 2.381337966194107,
+      "best_merit": 2.381337966194107
+    },
+    {
+      "eval": 391,
+      "merit": 2.3813382362456816,
+      "best_merit": 2.381337966194107
+    },
+    {
+      "eval": 393,
+      "merit": 2.3813360001659234,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 395,
+      "merit": 2.3813375097354816,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 397,
+      "merit": 2.3813383899792857,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 399,
+      "merit": 2.3813360386918765,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 401,
+      "merit": 2.3813373977275223,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 403,
+      "merit": 2.381337987915611,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 405,
+      "merit": 2.3813383740787657,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 407,
+      "merit": 2.381338346694015,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 409,
+      "merit": 2.381338347091569,
+      "best_merit": 2.3813360001659234
+    },
+    {
+      "eval": 411,
+      "merit": 2.3322085136066772,
+      "best_merit": 2.3322085136066772
+    },
+    {
+      "eval": 413,
+      "merit": 2.332207933552101,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 415,
+      "merit": 2.3322088265154735,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 417,
+      "merit": 2.3322089584104333,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 419,
+      "merit": 2.332208922900193,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 421,
+      "merit": 2.3322092299948496,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 423,
+      "merit": 2.3322092085167845,
+      "best_merit": 2.332207933552101
+    },
+    {
+      "eval": 425,
+      "merit": 2.33220719764097,
+      "best_merit": 2.33220719764097
+    },
+    {
+      "eval": 427,
+      "merit": 2.332203211387168,
+      "best_merit": 2.3322031915842976
+    },
+    {
+      "eval": 429,
+      "merit": 2.3322078124353514,
+      "best_merit": 2.3322031915842976
+    },
+    {
+      "eval": 431,
+      "merit": 2.3322085351782986,
+      "best_merit": 2.3322031915842976
+    },
+    {
+      "eval": 433,
+      "merit": 2.3322089075088823,
+      "best_merit": 2.3322031915842976
+    },
+    {
+      "eval": 435,
+      "merit": 2.33220890790273,
+      "best_merit": 2.3322031915842976
+    },
+    {
+      "eval": 437,
+      "merit": 2.302155591264733,
+      "best_merit": 2.302155591264733
+    },
+    {
+      "eval": 439,
+      "merit": 2.30215548463228,
+      "best_merit": 2.30215548463228
+    },
+    {
+      "eval": 441,
+      "merit": 2.302155402591519,
+      "best_merit": 2.302155402591519
+    },
+    {
+      "eval": 443,
+      "merit": 2.302155191717765,
+      "best_merit": 2.302155191717765
+    },
+    {
+      "eval": 445,
+      "merit": 2.3021554639342043,
+      "best_merit": 2.302155191717765
+    },
+    {
+      "eval": 447,
+      "merit": 2.3021535144005423,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 449,
+      "merit": 2.3021547617975706,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 451,
+      "merit": 2.302155651145004,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 453,
+      "merit": 2.302154800613996,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 455,
+      "merit": 2.3021565211319475,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 457,
+      "merit": 2.3021555477009463,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 459,
+      "merit": 2.3021556927588076,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 461,
+      "merit": 2.302155592184217,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 463,
+      "merit": 2.302155592625658,
+      "best_merit": 2.3021535144005423
+    },
+    {
+      "eval": 465,
+      "merit": 2.2784396112593632,
+      "best_merit": 2.2784396112593632
+    },
+    {
+      "eval": 467,
+      "merit": 2.278439027004145,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 469,
+      "merit": 2.278440104922864,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 471,
+      "merit": 2.278440190172362,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 473,
+      "merit": 2.2784403700846014,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 475,
+      "merit": 2.2784406728898134,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 477,
+      "merit": 2.278440466554874,
+      "best_merit": 2.278439027004145
+    },
+    {
+      "eval": 479,
+      "merit": 2.278438285176197,
+      "best_merit": 2.278438285176197
+    },
+    {
+      "eval": 481,
+      "merit": 2.2784348126944485,
+      "best_merit": 2.2784344946068518
+    },
+    {
+      "eval": 483,
+      "merit": 2.278438985578152,
+      "best_merit": 2.2784344946068518
+    },
+    {
+      "eval": 485,
+      "merit": 2.2784397698930894,
+      "best_merit": 2.2784344946068518
+    },
+    {
+      "eval": 487,
+      "merit": 2.27844009539535,
+      "best_merit": 2.2784344946068518
+    },
+    {
+      "eval": 489,
+      "merit": 2.2784400957224618,
+      "best_merit": 2.2784344946068518
+    },
+    {
+      "eval": 491,
+      "merit": 2.2601012459630505,
+      "best_merit": 2.2601012459630505
+    },
+    {
+      "eval": 493,
+      "merit": 2.2601010852933476,
+      "best_merit": 2.2601010852933476
+    },
+    {
+      "eval": 495,
+      "merit": 2.2601010375246595,
+      "best_merit": 2.2601010375246595
+    },
+    {
+      "eval": 497,
+      "merit": 2.2601008584890456,
+      "best_merit": 2.2601008584890456
+    },
+    {
+      "eval": 499,
+      "merit": 2.260101116852465,
+      "best_merit": 2.2601008584890456
+    },
+    {
+      "eval": 501,
+      "merit": 2.260099476752143,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 503,
+      "merit": 2.2601004957863067,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 505,
+      "merit": 2.2601013312883964,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 507,
+      "merit": 2.260101166667263,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 509,
+      "merit": 2.260103066112182,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 511,
+      "merit": 2.2601013512545474,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 513,
+      "merit": 2.2601013792656808,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 515,
+      "merit": 2.2601012467906756,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 517,
+      "merit": 2.2601012472343234,
+      "best_merit": 2.260099476752143
+    },
+    {
+      "eval": 519,
+      "merit": 2.241698720608247,
+      "best_merit": 2.2416980709755543
+    },
+    {
+      "eval": 521,
+      "merit": 2.241698425534185,
+      "best_merit": 2.2416979572969327
+    },
+    {
+      "eval": 523,
+      "merit": 2.241697811352247,
+      "best_merit": 2.241697811352247
+    },
+    {
+      "eval": 525,
+      "merit": 2.2416979873392764,
+      "best_merit": 2.241697808541977
+    },
+    {
+      "eval": 527,
+      "merit": 2.241697577332058,
+      "best_merit": 2.241697577332058
+    },
+    {
+      "eval": 529,
+      "merit": 2.241697682933469,
+      "best_merit": 2.2416970824347966
+    },
+    {
+      "eval": 531,
+      "merit": 2.241698132187115,
+      "best_merit": 2.2416970824347966
+    },
+    {
+      "eval": 533,
+      "merit": 2.2416981962533704,
+      "best_merit": 2.2416970824347966
+    },
+    {
+      "eval": 535,
+      "merit": 2.2416971923988607,
+      "best_merit": 2.241696638625218
+    },
+    {
+      "eval": 537,
+      "merit": 2.241698024194829,
+      "best_merit": 2.241696638625218
+    },
+    {
+      "eval": 539,
+      "merit": 2.2416981172297468,
+      "best_merit": 2.241696638625218
+    },
+    {
+      "eval": 541,
+      "merit": 2.2416980715520283,
+      "best_merit": 2.241696638625218
+    },
+    {
+      "eval": 543,
+      "merit": 2.241698072128692,
+      "best_merit": 2.241696638625218
+    },
+    {
+      "eval": 545,
+      "merit": 2.2268314597985976,
+      "best_merit": 2.2268314597985976
+    },
+    {
+      "eval": 547,
+      "merit": 2.2268314482567257,
+      "best_merit": 2.2268314443110655
+    },
+    {
+      "eval": 549,
+      "merit": 2.2268315090783486,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 551,
+      "merit": 2.226831400779932,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 553,
+      "merit": 2.2268314854824074,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 555,
+      "merit": 2.226831691582753,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 557,
+      "merit": 2.226831762360499,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 559,
+      "merit": 2.226831816135941,
+      "best_merit": 2.2268310589016016
+    },
+    {
+      "eval": 561,
+      "merit": 2.226828042831334,
+      "best_merit": 2.226828042831334
+    },
+    {
+      "eval": 563,
+      "merit": 2.2268303511472767,
+      "best_merit": 2.226828042831334
+    },
+    {
+      "eval": 565,
+      "merit": 2.226830959518815,
+      "best_merit": 2.226828042831334
+    },
+    {
+      "eval": 567,
+      "merit": 2.226831481970871,
+      "best_merit": 2.226828042831334
+    },
+    {
+      "eval": 569,
+      "merit": 2.2268314609110034,
+      "best_merit": 2.226828042831334
+    },
+    {
+      "eval": 571,
+      "merit": 2.226831461200989,
+      "best_merit": 2.226828042831334
+    }
+  ],
+  "note": "No claim of reaching the target; strict and tolerant metrics are reported separately."
+}

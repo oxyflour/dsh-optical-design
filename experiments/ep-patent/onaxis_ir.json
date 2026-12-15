@@ -1,0 +1,83 @@
+[
+  {
+    "label": "seed_ep_emb2",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\examples\\7p-ep4148478b1-emb2-seed.json",
+    "efl_mm": 5.519613829560369,
+    "f_number": 1.8498705769359935,
+    "ttl_mm": 6.528566681810896,
+    "mtf_axis_125_sag": 0.7366251110897479,
+    "mtf_axis_125_tan": 0.7366251110897479
+  },
+  {
+    "label": "anchor_emb1",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb1-anchor.json",
+    "efl_mm": 5.520482043156585,
+    "f_number": 1.8501615543187833,
+    "ttl_mm": 6.567717385230385,
+    "mtf_axis_125_sag": 0.696377299219372,
+    "mtf_axis_125_tan": 0.6963772992193721
+  },
+  {
+    "label": "anchor_emb2",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb2-anchor.json",
+    "efl_mm": 5.519613829560367,
+    "f_number": 1.8498705769359927,
+    "ttl_mm": 6.528566681810896,
+    "mtf_axis_125_sag": 0.7366251110917682,
+    "mtf_axis_125_tan": 0.7366251110917682
+  },
+  {
+    "label": "anchor_emb3",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb3-anchor.json",
+    "efl_mm": 5.526328997309494,
+    "f_number": 1.8521211313446675,
+    "ttl_mm": 6.572781605413871,
+    "mtf_axis_125_sag": 0.75074973959662,
+    "mtf_axis_125_tan": 0.75074973959662
+  },
+  {
+    "label": "anchor_emb4",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb4-anchor.json",
+    "efl_mm": 5.5182852949699015,
+    "f_number": 1.8494253253069417,
+    "ttl_mm": 6.579276664696396,
+    "mtf_axis_125_sag": 0.7656890346673995,
+    "mtf_axis_125_tan": 0.7656890346673996
+  },
+  {
+    "label": "anchor_emb5",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb5-anchor.json",
+    "efl_mm": 5.5140700005000145,
+    "f_number": 1.8480125907472877,
+    "ttl_mm": 6.633814527500939,
+    "mtf_axis_125_sag": 0.7157829009883789,
+    "mtf_axis_125_tan": 0.715782900988379
+  },
+  {
+    "label": "anchor_emb6",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb6-anchor.json",
+    "efl_mm": 5.51951902289813,
+    "f_number": 1.8498388029640476,
+    "ttl_mm": 6.643052387547865,
+    "mtf_axis_125_sag": 0.7234841424823079,
+    "mtf_axis_125_tan": 0.723484142482308
+  },
+  {
+    "label": "anchor_emb7",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb7-anchor.json",
+    "efl_mm": 5.512120273062591,
+    "f_number": 1.8473591494865569,
+    "ttl_mm": 6.6061727480708825,
+    "mtf_axis_125_sag": 0.7774905458537757,
+    "mtf_axis_125_tan": 0.7774905458537757
+  },
+  {
+    "label": "anchor_emb8",
+    "file": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\ep-patent\\candidates\\ep4148478b1-emb8-anchor.json",
+    "efl_mm": 5.515022885708828,
+    "f_number": 1.8483319453915459,
+    "ttl_mm": 6.605053558134122,
+    "mtf_axis_125_sag": 0.7144171497803076,
+    "mtf_axis_125_tan": 0.7144171497803076
+  }
+]

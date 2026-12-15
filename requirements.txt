@@ -1,0 +1,2 @@
+# API target: Optiland 0.6.x. Install CUDA-compatible PyTorch separately if needed.
+optiland>=0.6.2,<0.7

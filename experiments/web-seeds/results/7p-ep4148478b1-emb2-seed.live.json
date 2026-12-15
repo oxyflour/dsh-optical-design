@@ -1,0 +1,151 @@
+{
+  "label": "EP4148478B1 Emb2 existing seed",
+  "name": "7P patent seed · EP4148478B1 Emb2 adapted",
+  "epd_mm": 2.9837837837837835,
+  "wavelengths": {
+    "0.55": {
+      "on_axis": {
+        "field": 0.0,
+        "rays": 3169,
+        "live": 3169,
+        "fill": 1.0,
+        "rms_um": 1.435,
+        "centroid_mm": [
+          0.0,
+          -0.0
+        ]
+      },
+      "on_axis_mtf_125": {
+        "field": 0.0,
+        "frequency": 125.0,
+        "sagittal": 0.7146,
+        "tangential": 0.7146,
+        "opd_rms_waves": 0.1376
+      }
+    },
+    "0.555": {
+      "on_axis": {
+        "field": 0.0,
+        "rays": 3169,
+        "live": 3169,
+        "fill": 1.0,
+        "rms_um": 1.448,
+        "centroid_mm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "on_axis_mtf_125": {
+        "field": 0.0,
+        "frequency": 125.0,
+        "sagittal": 0.7097,
+        "tangential": 0.7097,
+        "opd_rms_waves": 0.1324
+      }
+    },
+    "0.588": {
+      "on_axis": {
+        "field": 0.0,
+        "rays": 3169,
+        "live": 3169,
+        "fill": 1.0,
+        "rms_um": 1.293,
+        "centroid_mm": [
+          0.0,
+          -0.0
+        ]
+      },
+      "on_axis_mtf_125": {
+        "field": 0.0,
+        "frequency": 125.0,
+        "sagittal": 0.7293,
+        "tangential": 0.7293,
+        "opd_rms_waves": 0.0746
+      }
+    }
+  },
+  "note": "live = finite intersection and intensity > 0 after all apertures",
+  "off_axis_0588": [
+    {
+      "field": 0.3,
+      "rays": 3169,
+      "live": 0,
+      "fill": 0.0,
+      "mtf_125": {
+        "field": 0.3,
+        "frequency": 125.0,
+        "sagittal": 0.0,
+        "tangential": 0.0,
+        "opd_rms_waves": 0.5848
+      }
+    },
+    {
+      "field": 0.5,
+      "rays": 3169,
+      "live": 0,
+      "fill": 0.0,
+      "mtf_125": {
+        "field": 0.5,
+        "frequency": 125.0,
+        "sagittal": 0.0,
+        "tangential": 0.0,
+        "opd_rms_waves": 0.939
+      }
+    },
+    {
+      "field": 0.8,
+      "rays": 3169,
+      "live": 0,
+      "fill": 0.0,
+      "mtf_125": {
+        "field": 0.8,
+        "frequency": 125.0,
+        "error": "No valid ray samples found for chief-ray wavefront."
+      }
+    },
+    {
+      "field": 0.9,
+      "rays": 3169,
+      "live": 0,
+      "fill": 0.0,
+      "mtf_125": {
+        "field": 0.9,
+        "frequency": 125.0,
+        "error": "No valid ray samples found for chief-ray wavefront."
+      }
+    },
+    {
+      "field": 1.0,
+      "rays": 3169,
+      "live": 0,
+      "fill": 0.0,
+      "mtf_125": {
+        "field": 1.0,
+        "frequency": 125.0,
+        "error": "No valid ray samples found for chief-ray wavefront."
+      }
+    }
+  ],
+  "on_axis_mtf_curve_0588": [
+    {
+      "frequency": 0.0,
+      "sagittal": 0.9996,
+      "tangential": 0.9996
+    },
+    {
+      "frequency": 62.5,
+      "sagittal": 0.8668,
+      "tangential": 0.8668
+    },
+    {
+      "frequency": 125.0,
+      "sagittal": 0.7293,
+      "tangential": 0.7293
+    },
+    {
+      "frequency": 250.0,
+      "sagittal": 0.5527,
+      "tangential": 0.5527
+    }
+  ]
+}

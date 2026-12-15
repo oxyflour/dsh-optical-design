@@ -1,0 +1,110 @@
+﻿{
+  "data": {
+    "design_id": "a19954a755cf4ae8",
+    "id": "3d58545ab4984a0b",
+    "kind": "analyze",
+    "result": {
+      "backend": "paraxial",
+      "backend_version": "1",
+      "efl_mm": 5.519999999999997,
+      "elapsed_s": 0.017917699995450675,
+      "f_number": 1.8499999999999992,
+      "geometry": {
+        "gaps": [
+          {
+            "after": "S1",
+            "kind": "plastic",
+            "min_mm": 0.3661795656282934
+          },
+          {
+            "after": "S2",
+            "kind": "air",
+            "min_mm": 0.12579436139801345
+          },
+          {
+            "after": "S3",
+            "kind": "plastic",
+            "min_mm": 0.27618265569012707
+          },
+          {
+            "after": "S4",
+            "kind": "air",
+            "min_mm": 0.4144490063117586
+          },
+          {
+            "after": "S5",
+            "kind": "plastic",
+            "min_mm": 0.44893315512467596
+          },
+          {
+            "after": "S6",
+            "kind": "air",
+            "min_mm": 0.18574757967793748
+          },
+          {
+            "after": "S7",
+            "kind": "plastic",
+            "min_mm": 0.22686432431689005
+          },
+          {
+            "after": "S8",
+            "kind": "air",
+            "min_mm": 0.18415793156747998
+          },
+          {
+            "after": "S9",
+            "kind": "plastic",
+            "min_mm": 0.21421283118898954
+          },
+          {
+            "after": "S10",
+            "kind": "air",
+            "min_mm": 0.09291396454192391
+          },
+          {
+            "after": "S11",
+            "kind": "plastic",
+            "min_mm": 0.16234762530533797
+          },
+          {
+            "after": "S12",
+            "kind": "air",
+            "min_mm": 0.4348229331348674
+          },
+          {
+            "after": "S13",
+            "kind": "plastic",
+            "min_mm": 0.37876478494645993
+          },
+          {
+            "after": "S14",
+            "kind": "image_space",
+            "min_mm": 0.5615567322256785
+          }
+        ],
+        "min_gap_mm": 0.09291396454192391,
+        "ttl_mm": 6.736322935459251,
+        "valid": true
+      },
+      "image_height_real_mm": null,
+      "lens_hash": "9b84418f74037b415aad973601694863bbff8fb52a965cf39be7337fcf85770e",
+      "mode": "first_order",
+      "mtf": [],
+      "notes": [
+        "Paraxial at 587.56 nm; not a real-ray or MTF analysis."
+      ],
+      "paraxial_focus_offset_mm": 0.01785310276799024,
+      "qualification": "engineering_preview_not_certified",
+      "settings": {
+        "curve": false,
+        "device": "cpu",
+        "pixel_pitch_um": 1.0,
+        "pupil_grid": 32,
+        "wavelength_um": 0.55
+      },
+      "ttl_mm": 6.736322935459251
+    },
+    "status": "ok"
+  },
+  "ok": true
+}

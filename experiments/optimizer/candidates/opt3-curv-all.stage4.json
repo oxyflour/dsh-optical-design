@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "name": "opt3-curv-all · intermediate 287 (merit 4473)",
+  "source": {
+    "kind": "optimizer-candidate",
+    "description": "Standalone optimizer curv-low; seed 7p-seed; varset curv; mode spot; merit 270.128; strict/tolerant metrics in report.",
+    "seed": "7p-seed",
+    "variableset": "curv",
+    "optimizer": "scipy.optimize.least_squares(trf, finite-difference)",
+    "seed_target_unchanged": true,
+    "intermediate_eval": 287
+  },
+  "epd_mm": 2.972972972972973,
+  "fov_deg": 85.0,
+  "image_height_mm": 5.1,
+  "stop_surface": 1,
+  "surfaces": [
+    {
+      "id": "S1",
+      "curvature": 0.2851676864346732,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.72,
+      "semi_diameter_mm": 1.65,
+      "material_after": {
+        "name": "GENERIC_1.535_56",
+        "nd": 1.535,
+        "vd": 56
+      }
+    },
+    {
+      "id": "S2",
+      "curvature": -0.061850340635480255,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.32,
+      "semi_diameter_mm": 1.65,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S3",
+      "curvature": -0.0774376555483982,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.55,
+      "semi_diameter_mm": 1.95,
+      "material_after": {
+        "name": "GENERIC_1.63_24",
+        "nd": 1.63,
+        "vd": 24
+      }
+    },
+    {
+      "id": "S4",
+      "curvature": 0.018299418642512062,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.3,
+      "semi_diameter_mm": 1.95,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S5",
+      "curvature": 0.06180386724017562,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.6,
+      "semi_diameter_mm": 2.35,
+      "material_after": {
+        "name": "GENERIC_1.535_56",
+        "nd": 1.535,
+        "vd": 56
+      }
+    },
+    {
+      "id": "S6",
+      "curvature": 0.015543512737800653,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.28,
+      "semi_diameter_mm": 2.35,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S7",
+      "curvature": -0.0019786426618787246,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.63,
+      "semi_diameter_mm": 2.8,
+      "material_after": {
+        "name": "GENERIC_1.63_24",
+        "nd": 1.63,
+        "vd": 24
+      }
+    },
+    {
+      "id": "S8",
+      "curvature": 0.043783044274977714,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.3,
+      "semi_diameter_mm": 2.8,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S9",
+      "curvature": 0.07900662622783633,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.58,
+      "semi_diameter_mm": 3.25,
+      "material_after": {
+        "name": "GENERIC_1.535_56",
+        "nd": 1.535,
+        "vd": 56
+      }
+    },
+    {
+      "id": "S10",
+      "curvature": -0.02929745400329095,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.28,
+      "semi_diameter_mm": 3.25,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S11",
+      "curvature": 0.02332108940947052,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.65,
+      "semi_diameter_mm": 3.8,
+      "material_after": {
+        "name": "GENERIC_1.63_24",
+        "nd": 1.63,
+        "vd": 24
+      }
+    },
+    {
+      "id": "S12",
+      "curvature": -0.016387875517324766,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.3,
+      "semi_diameter_mm": 3.8,
+      "material_after": "AIR"
+    },
+    {
+      "id": "S13",
+      "curvature": 0.06047572713128682,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.62,
+      "semi_diameter_mm": 4.45,
+      "material_after": {
+        "name": "GENERIC_1.535_56",
+        "nd": 1.535,
+        "vd": 56
+      }
+    },
+    {
+      "id": "S14",
+      "curvature": 0.007147646841173046,
+      "conic": -1.0,
+      "asphere": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thickness_mm": 0.8700000000000004,
+      "semi_diameter_mm": 4.45,
+      "material_after": "AIR"
+    }
+  ]
+}

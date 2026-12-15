@@ -1,0 +1,834 @@
+{
+  "0.0": {
+    "offset": 0.0,
+    "field": 0.8,
+    "n": 705,
+    "image_finite": 549,
+    "feasible_domain_live": 549,
+    "feasible_domain_fraction": 0.7787234042553192,
+    "surfaces": [
+      {
+        "surface": 1,
+        "p": 2,
+        "finite": 648,
+        "max_r": 1.4918919293032178,
+        "allowed": 2.094396518719655,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 2,
+        "p": 3,
+        "finite": 648,
+        "max_r": 1.4806784733671186,
+        "allowed": 3.5973446609467628,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 3,
+        "p": 4,
+        "finite": 648,
+        "max_r": 1.4731737752050336,
+        "allowed": 1.813548590793599,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 4,
+        "p": 5,
+        "finite": 648,
+        "max_r": 1.4151393912343735,
+        "allowed": 2.408931703697905,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 5,
+        "p": 7,
+        "finite": 648,
+        "max_r": 1.7116532817311951,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 6,
+        "p": 8,
+        "finite": 648,
+        "max_r": 1.5128891112482157,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 57
+      },
+      {
+        "surface": 7,
+        "p": 9,
+        "finite": 645,
+        "max_r": 1.5571433131234103,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 60
+      },
+      {
+        "surface": 8,
+        "p": 10,
+        "finite": 645,
+        "max_r": 1.8192866718369909,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 60
+      },
+      {
+        "surface": 9,
+        "p": 12,
+        "finite": 645,
+        "max_r": 2.0631389259069084,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 60
+      },
+      {
+        "surface": 10,
+        "p": 13,
+        "finite": 645,
+        "max_r": 2.4019267276366687,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 60
+      },
+      {
+        "surface": 11,
+        "p": 14,
+        "finite": 645,
+        "max_r": 3.840692184028338,
+        "allowed": 4.323681074732696,
+        "n_over_allowed": 0,
+        "n_nan": 60
+      },
+      {
+        "surface": 12,
+        "p": 15,
+        "finite": 565,
+        "max_r": 3.2626828237619163,
+        "allowed": 3.5574230347349176,
+        "n_over_allowed": 0,
+        "n_nan": 140
+      },
+      {
+        "surface": 13,
+        "p": 16,
+        "finite": 549,
+        "max_r": 2.836528009531705,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 156
+      },
+      {
+        "surface": 14,
+        "p": 17,
+        "finite": 549,
+        "max_r": 3.326660954100707,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 156
+      },
+      {
+        "surface": 15,
+        "p": null,
+        "type": "Plane",
+        "finite": 549,
+        "max_r": 3.760407930773304,
+        "n_nan": 156
+      },
+      {
+        "surface": 16,
+        "p": null,
+        "type": "Plane",
+        "finite": 549,
+        "max_r": 3.8188412939987026,
+        "n_nan": 156
+      },
+      {
+        "surface": 17,
+        "p": null,
+        "type": "Plane",
+        "finite": 549,
+        "max_r": 3.93544836632749,
+        "n_nan": 156
+      }
+    ]
+  },
+  "0.3": {
+    "offset": 0.3,
+    "field": 0.8,
+    "n": 705,
+    "image_finite": 480,
+    "feasible_domain_live": 480,
+    "feasible_domain_fraction": 0.6808510638297872,
+    "surfaces": [
+      {
+        "surface": 1,
+        "p": null,
+        "type": "Plane",
+        "finite": 705,
+        "max_r": 1.4918918919094764,
+        "n_nan": 0
+      },
+      {
+        "surface": 2,
+        "p": 2,
+        "finite": 705,
+        "max_r": 1.9289479005506118,
+        "allowed": 2.094396518719655,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 3,
+        "p": 3,
+        "finite": 705,
+        "max_r": 3.459011100018385,
+        "allowed": 3.5973446609467628,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 4,
+        "p": 4,
+        "finite": 614,
+        "max_r": 1.791417849086662,
+        "allowed": 1.813548590793599,
+        "n_over_allowed": 0,
+        "n_nan": 91
+      },
+      {
+        "surface": 5,
+        "p": 5,
+        "finite": 587,
+        "max_r": 1.6988391618965495,
+        "allowed": 2.408931703697905,
+        "n_over_allowed": 0,
+        "n_nan": 118
+      },
+      {
+        "surface": 6,
+        "p": 7,
+        "finite": 552,
+        "max_r": 1.7714239148314308,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 153
+      },
+      {
+        "surface": 7,
+        "p": 8,
+        "finite": 550,
+        "max_r": 1.5203672747165515,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 155
+      },
+      {
+        "surface": 8,
+        "p": 9,
+        "finite": 546,
+        "max_r": 1.5726844583551827,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 159
+      },
+      {
+        "surface": 9,
+        "p": 10,
+        "finite": 546,
+        "max_r": 1.876715325900829,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 159
+      },
+      {
+        "surface": 10,
+        "p": 12,
+        "finite": 546,
+        "max_r": 2.08275478128777,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 159
+      },
+      {
+        "surface": 11,
+        "p": 13,
+        "finite": 546,
+        "max_r": 2.755401135092356,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 159
+      },
+      {
+        "surface": 12,
+        "p": 14,
+        "finite": 543,
+        "max_r": 3.8406912636694917,
+        "allowed": 4.323681074732696,
+        "n_over_allowed": 0,
+        "n_nan": 162
+      },
+      {
+        "surface": 13,
+        "p": 15,
+        "finite": 484,
+        "max_r": 2.733217917603949,
+        "allowed": 3.5574230347349176,
+        "n_over_allowed": 0,
+        "n_nan": 221
+      },
+      {
+        "surface": 14,
+        "p": 16,
+        "finite": 480,
+        "max_r": 2.8280597419226785,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 225
+      },
+      {
+        "surface": 15,
+        "p": 17,
+        "finite": 480,
+        "max_r": 3.329610821486317,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 225
+      },
+      {
+        "surface": 16,
+        "p": null,
+        "type": "Plane",
+        "finite": 480,
+        "max_r": 3.775761102333736,
+        "n_nan": 225
+      },
+      {
+        "surface": 17,
+        "p": null,
+        "type": "Plane",
+        "finite": 480,
+        "max_r": 3.829569015327563,
+        "n_nan": 225
+      },
+      {
+        "surface": 18,
+        "p": null,
+        "type": "Plane",
+        "finite": 480,
+        "max_r": 3.936234020251735,
+        "n_nan": 225
+      }
+    ]
+  },
+  "0.586": {
+    "offset": 0.586,
+    "field": 0.8,
+    "n": 705,
+    "image_finite": 436,
+    "feasible_domain_live": 436,
+    "feasible_domain_fraction": 0.6184397163120567,
+    "surfaces": [
+      {
+        "surface": 1,
+        "p": null,
+        "type": "Plane",
+        "finite": 705,
+        "max_r": 1.4918918919094764,
+        "n_nan": 0
+      },
+      {
+        "surface": 2,
+        "p": 2,
+        "finite": 705,
+        "max_r": 1.9633017332539433,
+        "allowed": 2.094396518719655,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 3,
+        "p": 3,
+        "finite": 705,
+        "max_r": 3.459077915742252,
+        "allowed": 3.5973446609467628,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 4,
+        "p": 4,
+        "finite": 552,
+        "max_r": 1.7899364528165864,
+        "allowed": 1.813548590793599,
+        "n_over_allowed": 0,
+        "n_nan": 153
+      },
+      {
+        "surface": 5,
+        "p": 5,
+        "finite": 525,
+        "max_r": 1.627412238745316,
+        "allowed": 2.408931703697905,
+        "n_over_allowed": 0,
+        "n_nan": 180
+      },
+      {
+        "surface": 6,
+        "p": 7,
+        "finite": 498,
+        "max_r": 1.7531993551827763,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 207
+      },
+      {
+        "surface": 7,
+        "p": 8,
+        "finite": 496,
+        "max_r": 1.5230011104249717,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 209
+      },
+      {
+        "surface": 8,
+        "p": 9,
+        "finite": 494,
+        "max_r": 1.5780177658867924,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 211
+      },
+      {
+        "surface": 9,
+        "p": 10,
+        "finite": 494,
+        "max_r": 1.891596412328246,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 211
+      },
+      {
+        "surface": 10,
+        "p": 12,
+        "finite": 494,
+        "max_r": 2.1267099109311447,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 211
+      },
+      {
+        "surface": 11,
+        "p": 13,
+        "finite": 492,
+        "max_r": 2.6730523497350926,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 213
+      },
+      {
+        "surface": 12,
+        "p": 14,
+        "finite": 490,
+        "max_r": 3.84069138007865,
+        "allowed": 4.323681074732696,
+        "n_over_allowed": 0,
+        "n_nan": 215
+      },
+      {
+        "surface": 13,
+        "p": 15,
+        "finite": 438,
+        "max_r": 3.395945745712292,
+        "allowed": 3.5574230347349176,
+        "n_over_allowed": 0,
+        "n_nan": 267
+      },
+      {
+        "surface": 14,
+        "p": 16,
+        "finite": 436,
+        "max_r": 4.259686217092287,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 269
+      },
+      {
+        "surface": 15,
+        "p": 17,
+        "finite": 436,
+        "max_r": 4.443584775639527,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 269
+      },
+      {
+        "surface": 16,
+        "p": null,
+        "type": "Plane",
+        "finite": 436,
+        "max_r": 9.314594986199653,
+        "n_nan": 269
+      },
+      {
+        "surface": 17,
+        "p": null,
+        "type": "Plane",
+        "finite": 436,
+        "max_r": 9.468944115833786,
+        "n_nan": 269
+      },
+      {
+        "surface": 18,
+        "p": null,
+        "type": "Plane",
+        "finite": 436,
+        "max_r": 9.99545381158334,
+        "n_nan": 269
+      }
+    ]
+  },
+  "1.0": {
+    "offset": 1.0,
+    "field": 0.8,
+    "n": 705,
+    "image_finite": 351,
+    "feasible_domain_live": 351,
+    "feasible_domain_fraction": 0.4978723404255319,
+    "surfaces": [
+      {
+        "surface": 1,
+        "p": null,
+        "type": "Plane",
+        "finite": 705,
+        "max_r": 1.4918918919094764,
+        "n_nan": 0
+      },
+      {
+        "surface": 2,
+        "p": 2,
+        "finite": 705,
+        "max_r": 2.0004304148596534,
+        "allowed": 2.094396518719655,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 3,
+        "p": 3,
+        "finite": 705,
+        "max_r": 3.459076201959429,
+        "allowed": 3.5973446609467628,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 4,
+        "p": 4,
+        "finite": 471,
+        "max_r": 1.792481623334182,
+        "allowed": 1.813548590793599,
+        "n_over_allowed": 0,
+        "n_nan": 234
+      },
+      {
+        "surface": 5,
+        "p": 5,
+        "finite": 446,
+        "max_r": 1.6400454400069848,
+        "allowed": 2.408931703697905,
+        "n_over_allowed": 0,
+        "n_nan": 259
+      },
+      {
+        "surface": 6,
+        "p": 7,
+        "finite": 415,
+        "max_r": 1.7054031671324672,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 290
+      },
+      {
+        "surface": 7,
+        "p": 8,
+        "finite": 413,
+        "max_r": 1.5105192114808168,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 292
+      },
+      {
+        "surface": 8,
+        "p": 9,
+        "finite": 413,
+        "max_r": 1.5687331690922577,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 292
+      },
+      {
+        "surface": 9,
+        "p": 10,
+        "finite": 413,
+        "max_r": 1.9418544733852272,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 292
+      },
+      {
+        "surface": 10,
+        "p": 12,
+        "finite": 413,
+        "max_r": 2.247320846906376,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 292
+      },
+      {
+        "surface": 11,
+        "p": 13,
+        "finite": 411,
+        "max_r": 2.4668553619858966,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 294
+      },
+      {
+        "surface": 12,
+        "p": 14,
+        "finite": 411,
+        "max_r": 3.8406919893776843,
+        "allowed": 4.323681074732696,
+        "n_over_allowed": 0,
+        "n_nan": 294
+      },
+      {
+        "surface": 13,
+        "p": 15,
+        "finite": 363,
+        "max_r": 3.3881693236315233,
+        "allowed": 3.5574230347349176,
+        "n_over_allowed": 0,
+        "n_nan": 342
+      },
+      {
+        "surface": 14,
+        "p": 16,
+        "finite": 351,
+        "max_r": 4.2458612260760695,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 354
+      },
+      {
+        "surface": 15,
+        "p": 17,
+        "finite": 351,
+        "max_r": 4.436244058553681,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 354
+      },
+      {
+        "surface": 16,
+        "p": null,
+        "type": "Plane",
+        "finite": 351,
+        "max_r": 8.66164566980974,
+        "n_nan": 354
+      },
+      {
+        "surface": 17,
+        "p": null,
+        "type": "Plane",
+        "finite": 351,
+        "max_r": 8.810824693438251,
+        "n_nan": 354
+      },
+      {
+        "surface": 18,
+        "p": null,
+        "type": "Plane",
+        "finite": 351,
+        "max_r": 9.28470034860192,
+        "n_nan": 354
+      }
+    ]
+  },
+  "1.5": {
+    "offset": 1.5,
+    "field": 0.8,
+    "n": 705,
+    "image_finite": 242,
+    "feasible_domain_live": 242,
+    "feasible_domain_fraction": 0.3432624113475177,
+    "surfaces": [
+      {
+        "surface": 1,
+        "p": null,
+        "type": "Plane",
+        "finite": 705,
+        "max_r": 1.4918918919094764,
+        "n_nan": 0
+      },
+      {
+        "surface": 2,
+        "p": 2,
+        "finite": 705,
+        "max_r": 2.034462149269812,
+        "allowed": 2.094396518719655,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 3,
+        "p": 3,
+        "finite": 705,
+        "max_r": 3.459180211757519,
+        "allowed": 3.5973446609467628,
+        "n_over_allowed": 0,
+        "n_nan": 0
+      },
+      {
+        "surface": 4,
+        "p": 4,
+        "finite": 373,
+        "max_r": 1.792602563435006,
+        "allowed": 1.813548590793599,
+        "n_over_allowed": 0,
+        "n_nan": 332
+      },
+      {
+        "surface": 5,
+        "p": 5,
+        "finite": 344,
+        "max_r": 1.5654726926250475,
+        "allowed": 2.408931703697905,
+        "n_over_allowed": 0,
+        "n_nan": 361
+      },
+      {
+        "surface": 6,
+        "p": 7,
+        "finite": 311,
+        "max_r": 1.714601213936588,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 394
+      },
+      {
+        "surface": 7,
+        "p": 8,
+        "finite": 309,
+        "max_r": 1.4987152818924039,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 396
+      },
+      {
+        "surface": 8,
+        "p": 9,
+        "finite": 307,
+        "max_r": 1.528437764548634,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 398
+      },
+      {
+        "surface": 9,
+        "p": 10,
+        "finite": 307,
+        "max_r": 1.7193127307869962,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 398
+      },
+      {
+        "surface": 10,
+        "p": 12,
+        "finite": 307,
+        "max_r": 1.9643656534927516,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 398
+      },
+      {
+        "surface": 11,
+        "p": 13,
+        "finite": 307,
+        "max_r": 2.2441076849327994,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 398
+      },
+      {
+        "surface": 12,
+        "p": 14,
+        "finite": 307,
+        "max_r": 3.8406921924076993,
+        "allowed": 4.323681074732696,
+        "n_over_allowed": 0,
+        "n_nan": 398
+      },
+      {
+        "surface": 13,
+        "p": 15,
+        "finite": 253,
+        "max_r": 3.4867901968286543,
+        "allowed": 3.5574230347349176,
+        "n_over_allowed": 0,
+        "n_nan": 452
+      },
+      {
+        "surface": 14,
+        "p": 16,
+        "finite": 242,
+        "max_r": 4.366155690027813,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 463
+      },
+      {
+        "surface": 15,
+        "p": 17,
+        "finite": 242,
+        "max_r": 4.515399958983653,
+        "allowed": 6.5,
+        "n_over_allowed": 0,
+        "n_nan": 463
+      },
+      {
+        "surface": 16,
+        "p": null,
+        "type": "Plane",
+        "finite": 242,
+        "max_r": 7.30721312659959,
+        "n_nan": 463
+      },
+      {
+        "surface": 17,
+        "p": null,
+        "type": "Plane",
+        "finite": 242,
+        "max_r": 7.385489742138914,
+        "n_nan": 463
+      },
+      {
+        "surface": 18,
+        "p": null,
+        "type": "Plane",
+        "finite": 242,
+        "max_r": 7.549349076281983,
+        "n_nan": 463
+      }
+    ]
+  }
+}

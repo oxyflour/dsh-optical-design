@@ -1,0 +1,16 @@
+{
+  "name": "7P · mobile wide-angle",
+  "lens_count": 7,
+  "efl_mm": 5.52,
+  "f_number": 1.85,
+  "image_height_mm": 5.16,
+  "fov_deg": 85,
+  "ttl_mm": 7.0,
+  "mtf": [{"field":0,"minimum":0.83},{"field":0.3,"minimum":0.79},{"field":0.5,"minimum":0.72},{"field":0.8,"minimum":0.66}],
+  "mtf_frequency": "Ny/4",
+  "pixel_pitch_um": 1.0,
+  "wavelengths_um": [0.486, 0.588, 0.656],
+  "field_definition": "normalized object half-field angle (provisional)",
+  "ttl_interpretation": "upper bound (provisional)",
+  "notes": "Pixel pitch 1.0 um from the 50MP 1/1.56-inch 1.0 um sensor class (e.g. Sony IMX890 in OPPO Find N2 Flip). Design wavelengths F/d/C = 486/588/656 nm (d-line reference), following US11635587B2. Spectral weights, manufacturing constraints and tolerances not supplied; no production pass. MTF targets include edge fields at 0.5F and 0.8F."
+}

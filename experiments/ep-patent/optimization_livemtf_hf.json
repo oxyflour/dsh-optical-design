@@ -1,0 +1,1175 @@
+[
+  {
+    "start": "ep5_opt2",
+    "source": "ep4148478b1-emb5-opt2.json",
+    "output": "ep4148478b1-emb5-liveopt-hf.json",
+    "budget": 80,
+    "evaluations": 80,
+    "algorithm": "bounded coordinate search, shape-only, fixed semis/EPD, optical-surface EFL renormalization",
+    "variables": [
+      {
+        "surface": 3,
+        "parameter": "curvature",
+        "rel": 0.2,
+        "min_abs": 0.005,
+        "initial": 0.061522070437388304,
+        "min": 0.04921765634991064,
+        "max": 0.07382648452486597
+      },
+      {
+        "surface": 7,
+        "parameter": "curvature",
+        "rel": 0.2,
+        "min_abs": 0.005,
+        "initial": 0.068727272052364,
+        "min": 0.054981817641891195,
+        "max": 0.08247272646283679
+      },
+      {
+        "surface": 11,
+        "parameter": "curvature",
+        "rel": 0.2,
+        "min_abs": 0.005,
+        "initial": 0.22173958326546755,
+        "min": 0.17739166661237404,
+        "max": 0.26608749991856107
+      },
+      {
+        "surface": 13,
+        "parameter": "curvature",
+        "rel": 0.2,
+        "min_abs": 0.005,
+        "initial": -0.18083991671792055,
+        "min": -0.21700790006150467,
+        "max": -0.14467193337433643
+      },
+      {
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "rel": 0.15,
+        "min_abs": 0.01,
+        "initial": 0.3301100016342211,
+        "min": 0.28059350138908795,
+        "max": 0.37962650187935426
+      },
+      {
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "rel": 0.15,
+        "min_abs": 0.01,
+        "initial": 0.533096897049053,
+        "min": 0.4531323624916951,
+        "max": 0.613061431606411
+      },
+      {
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "rel": 0.15,
+        "min_abs": 0.01,
+        "initial": 1.0046826136693694,
+        "min": 0.853980221618964,
+        "max": 1.1553850057197748
+      },
+      {
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "rel": 0.15,
+        "min_abs": 0.01,
+        "initial": 0.8320242038102484,
+        "min": 0.7072205732387111,
+        "max": 0.9568278343817858
+      },
+      {
+        "surface": 2,
+        "parameter": "conic",
+        "rel": 0.15,
+        "min_abs": 0.05,
+        "initial": -3.8104069999999997,
+        "min": -4.381968049999999,
+        "max": -3.23884595
+      },
+      {
+        "surface": 8,
+        "parameter": "conic",
+        "rel": 0.15,
+        "min_abs": 0.05,
+        "initial": -6.317102500000001,
+        "min": -7.264667875000001,
+        "max": -5.369537125000001
+      },
+      {
+        "surface": 12,
+        "parameter": "conic",
+        "rel": 0.15,
+        "min_abs": 0.05,
+        "initial": -0.043750000000000004,
+        "min": -0.09375,
+        "max": 0.006249999999999999
+      },
+      {
+        "surface": 14,
+        "parameter": "conic",
+        "rel": 0.15,
+        "min_abs": 0.05,
+        "initial": -13.5078,
+        "min": -15.53397,
+        "max": -11.48163
+      },
+      {
+        "surface": 2,
+        "parameter": "A6",
+        "rel": 0.5,
+        "min_abs": 0.0001,
+        "initial": 0.0031814641325101233,
+        "min": 0.0015907320662550616,
+        "max": 0.004772196198765185
+      },
+      {
+        "surface": 12,
+        "parameter": "A6",
+        "rel": 0.5,
+        "min_abs": 0.0001,
+        "initial": 0.030393446112521757,
+        "min": 0.015196723056260878,
+        "max": 0.045590169168782634
+      }
+    ],
+    "targets_550nm": {
+      "0.0": 0.83,
+      "0.3": 0.79,
+      "0.5": 0.72
+    },
+    "scored_fields": [
+      0.0,
+      0.3,
+      0.5
+    ],
+    "not_scored_fields": [
+      0.8
+    ],
+    "floor_axis588": 0.7839037740999854,
+    "fill_min": {
+      "0.3": 0.99,
+      "0.5": 0.962972972972973
+    },
+    "initial_metrics": {
+      "score": 386.88942201733425,
+      "target_deficit": 386.88942201733425,
+      "dline_floor_penalty": 0.0,
+      "axis_0.55": {
+        "s": 0.8207163482458668,
+        "t": 0.8207163482458668
+      },
+      "axis_0.588": {
+        "s": 0.7839037740999854,
+        "t": 0.7839037740999852
+      },
+      "live_0.3_0.55": {
+        "sagittal": 0.7185637834600814,
+        "tangential": 0.6194572488028205,
+        "fill": 1.0,
+        "live": 740,
+        "total": 740,
+        "strategy": "chief_ray",
+        "na_effective": 0.27027917215479647
+      },
+      "live_0.5_0.55": {
+        "sagittal": 0.6542078515132074,
+        "tangential": 0.7277545916001503,
+        "fill": 0.972972972972973,
+        "live": 720,
+        "total": 740,
+        "strategy": "chief_ray",
+        "na_effective": 0.2666017331518732
+      },
+      "efl_mm": 5.52,
+      "f_number": 1.85,
+      "ttl_mm": 6.640730008963966,
+      "min_gap_mm": 0.03567955874396722,
+      "normalization_q": 0.9999999999999997,
+      "efl_before_normalize": 5.520000000000001
+    },
+    "best_metrics": {
+      "score": 386.88942201733425,
+      "target_deficit": 386.88942201733425,
+      "dline_floor_penalty": 1.232595164407831e-28,
+      "axis_0.55": {
+        "s": 0.8207163482458668,
+        "t": 0.8207163482458668
+      },
+      "axis_0.588": {
+        "s": 0.7839037740999854,
+        "t": 0.7839037740999852
+      },
+      "live_0.3_0.55": {
+        "sagittal": 0.7185637834600814,
+        "tangential": 0.6194572488028205,
+        "fill": 1.0,
+        "live": 740,
+        "total": 740,
+        "strategy": "chief_ray",
+        "na_effective": 0.27027917215479647
+      },
+      "live_0.5_0.55": {
+        "sagittal": 0.6542078515132074,
+        "tangential": 0.7277545916001503,
+        "fill": 0.972972972972973,
+        "live": 720,
+        "total": 740,
+        "strategy": "chief_ray",
+        "na_effective": 0.2666017331518732
+      },
+      "efl_mm": 5.52,
+      "f_number": 1.85,
+      "ttl_mm": 6.640730008963966,
+      "min_gap_mm": 0.03567955874396722,
+      "normalization_q": 0.9999999999999997,
+      "efl_before_normalize": 5.520000000000001
+    },
+    "elapsed_s": 51.284109115600586,
+    "accepted_moves": [],
+    "history": [
+      {
+        "evaluation": 1,
+        "start": "ep5_opt2",
+        "best_score": 386.88942201733425,
+        "metrics": {
+          "score": 386.88942201733425,
+          "target_deficit": 386.88942201733425,
+          "dline_floor_penalty": 1.232595164407831e-28,
+          "axis_0.55": {
+            "s": 0.8207163482458668,
+            "t": 0.8207163482458668
+          },
+          "axis_0.588": {
+            "s": 0.7839037740999854,
+            "t": 0.7839037740999852
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7185637834600814,
+            "tangential": 0.6194572488028205,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6542078515132074,
+            "tangential": 0.7277545916001503,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        }
+      },
+      {
+        "evaluation": 2,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.056600304802397236,
+        "accepted": false
+      },
+      {
+        "evaluation": 3,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.06644383607237937,
+        "accepted": false
+      },
+      {
+        "evaluation": 4,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.06322909028817487,
+        "accepted": false
+      },
+      {
+        "evaluation": 5,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.07422545381655311,
+        "accepted": false
+      },
+      {
+        "evaluation": 6,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.20400041660423016,
+        "accepted": false
+      },
+      {
+        "evaluation": 7,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.23947874992670495,
+        "accepted": false
+      },
+      {
+        "evaluation": 8,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.1953071100553542,
+        "accepted": false
+      },
+      {
+        "evaluation": 9,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.1663727233804869,
+        "accepted": false
+      },
+      {
+        "evaluation": 10,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.31030340153616787,
+        "accepted": false
+      },
+      {
+        "evaluation": 11,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.34991660173227435,
+        "accepted": false
+      },
+      {
+        "evaluation": 12,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5011110832261099,
+        "accepted": false
+      },
+      {
+        "evaluation": 13,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5650827108719962,
+        "accepted": false
+      },
+      {
+        "evaluation": 14,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 0.9444016568492073,
+        "accepted": false
+      },
+      {
+        "evaluation": 15,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 1.0649635704895315,
+        "accepted": false
+      },
+      {
+        "evaluation": 16,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.7821027515816336,
+        "accepted": false
+      },
+      {
+        "evaluation": 17,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.8819456560388633,
+        "accepted": false
+      },
+      {
+        "evaluation": 18,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -4.03903142,
+        "accepted": false
+      },
+      {
+        "evaluation": 19,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -3.5817825799999996,
+        "accepted": false
+      },
+      {
+        "evaluation": 20,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -6.69612865,
+        "accepted": false
+      },
+      {
+        "evaluation": 21,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -5.938076350000001,
+        "accepted": false,
+        "metrics": {
+          "score": 399.78303976327504,
+          "target_deficit": 399.78303976327504,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.8237373574368494,
+            "t": 0.8237373574368494
+          },
+          "axis_0.588": {
+            "s": 0.7841334783450732,
+            "t": 0.7841334783450732
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7177005249549586,
+            "tangential": 0.6181889601817258,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6482113163698153,
+            "tangential": 0.7298960454946644,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 22,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.06375,
+        "accepted": false
+      },
+      {
+        "evaluation": 23,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.02375,
+        "accepted": false
+      },
+      {
+        "evaluation": 24,
+        "surface": 14,
+        "parameter": "conic",
+        "from": -13.5078,
+        "to": -14.318268,
+        "accepted": false
+      },
+      {
+        "evaluation": 25,
+        "surface": 14,
+        "parameter": "conic",
+        "from": -13.5078,
+        "to": -12.697332,
+        "accepted": false,
+        "metrics": {
+          "score": 452.1820170875075,
+          "target_deficit": 452.1820170875075,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.821622647555754,
+            "t": 0.821622647555754
+          },
+          "axis_0.588": {
+            "s": 0.783916002588078,
+            "t": 0.783916002588078
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7177246342910275,
+            "tangential": 0.6177935210269769,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6193415914064219,
+            "tangential": 0.7118191362585093,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 26,
+        "surface": 2,
+        "parameter": "A6",
+        "from": 0.0031814641325101233,
+        "to": 0.0025451713060080984,
+        "accepted": false
+      },
+      {
+        "evaluation": 27,
+        "surface": 2,
+        "parameter": "A6",
+        "from": 0.0031814641325101233,
+        "to": 0.003817756959012148,
+        "accepted": false
+      },
+      {
+        "evaluation": 28,
+        "surface": 12,
+        "parameter": "A6",
+        "from": 0.030393446112521757,
+        "to": 0.024314756890017407,
+        "accepted": false
+      },
+      {
+        "evaluation": 29,
+        "surface": 12,
+        "parameter": "A6",
+        "from": 0.030393446112521757,
+        "to": 0.03647213533502611,
+        "accepted": false
+      },
+      {
+        "evaluation": 30,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.05906118761989277,
+        "accepted": false
+      },
+      {
+        "evaluation": 31,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.06398295325488383,
+        "accepted": false
+      },
+      {
+        "evaluation": 32,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.06597818117026943,
+        "accepted": false
+      },
+      {
+        "evaluation": 33,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.07147636293445855,
+        "accepted": false
+      },
+      {
+        "evaluation": 34,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.21286999993484884,
+        "accepted": false
+      },
+      {
+        "evaluation": 35,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.23060916659608627,
+        "accepted": false
+      },
+      {
+        "evaluation": 36,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.18807351338663736,
+        "accepted": false
+      },
+      {
+        "evaluation": 37,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.17360632004920373,
+        "accepted": false
+      },
+      {
+        "evaluation": 38,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.3202067015851945,
+        "accepted": false
+      },
+      {
+        "evaluation": 39,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.3400133016832477,
+        "accepted": false
+      },
+      {
+        "evaluation": 40,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5171039901375815,
+        "accepted": false
+      },
+      {
+        "evaluation": 41,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5490898039605246,
+        "accepted": false
+      },
+      {
+        "evaluation": 42,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 0.9745421352592883,
+        "accepted": false
+      },
+      {
+        "evaluation": 43,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 1.0348230920794506,
+        "accepted": false
+      },
+      {
+        "evaluation": 44,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.807063477695941,
+        "accepted": false
+      },
+      {
+        "evaluation": 45,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.8569849299245559,
+        "accepted": false
+      },
+      {
+        "evaluation": 46,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -3.9247192099999997,
+        "accepted": false
+      },
+      {
+        "evaluation": 47,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -3.6960947899999996,
+        "accepted": false
+      },
+      {
+        "evaluation": 48,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -6.5066155750000005,
+        "accepted": false
+      },
+      {
+        "evaluation": 49,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -6.127589425000001,
+        "accepted": false,
+        "metrics": {
+          "score": 392.83627744410273,
+          "target_deficit": 392.83627744410273,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.8222681136079444,
+            "t": 0.8222681136079443
+          },
+          "axis_0.588": {
+            "s": 0.7840583952701896,
+            "t": 0.7840583952701896
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7181853411970428,
+            "tangential": 0.6188817039079795,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.651259566966527,
+            "tangential": 0.7289054648365568,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 50,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.053750000000000006,
+        "accepted": false
+      },
+      {
+        "evaluation": 51,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.03375,
+        "accepted": false,
+        "metrics": {
+          "score": 400.7782043692754,
+          "target_deficit": 400.7782043692754,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.8219350149300363,
+            "t": 0.8219350149300363
+          },
+          "axis_0.588": {
+            "s": 0.7839226750125998,
+            "t": 0.7839226750125998
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7179318888601242,
+            "tangential": 0.6177152395086304,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6487828593122978,
+            "tangential": 0.7305553463138298,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03464413955225032,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 52,
+        "surface": 14,
+        "parameter": "conic",
+        "from": -13.5078,
+        "to": -13.913034,
+        "accepted": false
+      },
+      {
+        "evaluation": 53,
+        "surface": 14,
+        "parameter": "conic",
+        "from": -13.5078,
+        "to": -13.102566,
+        "accepted": false,
+        "metrics": {
+          "score": 412.6027121355445,
+          "target_deficit": 412.6027121355445,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.8211730358851885,
+            "t": 0.8211730358851883
+          },
+          "axis_0.588": {
+            "s": 0.7839135287118202,
+            "t": 0.7839135287118202
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7187036689505912,
+            "tangential": 0.618638493717909,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6384125747053377,
+            "tangential": 0.7216656014500897,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 54,
+        "surface": 2,
+        "parameter": "A6",
+        "from": 0.0031814641325101233,
+        "to": 0.002863317719259111,
+        "accepted": false
+      },
+      {
+        "evaluation": 55,
+        "surface": 2,
+        "parameter": "A6",
+        "from": 0.0031814641325101233,
+        "to": 0.0034996105457611357,
+        "accepted": false
+      },
+      {
+        "evaluation": 56,
+        "surface": 12,
+        "parameter": "A6",
+        "from": 0.030393446112521757,
+        "to": 0.02735410150126958,
+        "accepted": false
+      },
+      {
+        "evaluation": 57,
+        "surface": 12,
+        "parameter": "A6",
+        "from": 0.030393446112521757,
+        "to": 0.033432790723773934,
+        "accepted": false
+      },
+      {
+        "evaluation": 58,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.06029162902864054,
+        "accepted": false
+      },
+      {
+        "evaluation": 59,
+        "surface": 3,
+        "parameter": "curvature",
+        "from": 0.061522070437388304,
+        "to": 0.06275251184613607,
+        "accepted": false
+      },
+      {
+        "evaluation": 60,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.06735272661131672,
+        "accepted": false
+      },
+      {
+        "evaluation": 61,
+        "surface": 7,
+        "parameter": "curvature",
+        "from": 0.068727272052364,
+        "to": 0.07010181749341127,
+        "accepted": false
+      },
+      {
+        "evaluation": 62,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.2173047916001582,
+        "accepted": false
+      },
+      {
+        "evaluation": 63,
+        "surface": 11,
+        "parameter": "curvature",
+        "from": 0.22173958326546755,
+        "to": 0.2261743749307769,
+        "accepted": false
+      },
+      {
+        "evaluation": 64,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.18445671505227895,
+        "accepted": false
+      },
+      {
+        "evaluation": 65,
+        "surface": 13,
+        "parameter": "curvature",
+        "from": -0.18083991671792055,
+        "to": -0.17722311838356214,
+        "accepted": false
+      },
+      {
+        "evaluation": 66,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.3251583516097078,
+        "accepted": false
+      },
+      {
+        "evaluation": 67,
+        "surface": 4,
+        "parameter": "thickness_mm",
+        "from": 0.3301100016342211,
+        "to": 0.3350616516587344,
+        "accepted": false
+      },
+      {
+        "evaluation": 68,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5251004435933173,
+        "accepted": false
+      },
+      {
+        "evaluation": 69,
+        "surface": 8,
+        "parameter": "thickness_mm",
+        "from": 0.533096897049053,
+        "to": 0.5410933505047888,
+        "accepted": false
+      },
+      {
+        "evaluation": 70,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 0.9896123744643288,
+        "accepted": false
+      },
+      {
+        "evaluation": 71,
+        "surface": 12,
+        "parameter": "thickness_mm",
+        "from": 1.0046826136693694,
+        "to": 1.01975285287441,
+        "accepted": false
+      },
+      {
+        "evaluation": 72,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.8195438407530947,
+        "accepted": false
+      },
+      {
+        "evaluation": 73,
+        "surface": 14,
+        "parameter": "thickness_mm",
+        "from": 0.8320242038102484,
+        "to": 0.8445045668674022,
+        "accepted": false
+      },
+      {
+        "evaluation": 74,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -3.8675631049999994,
+        "accepted": false
+      },
+      {
+        "evaluation": 75,
+        "surface": 2,
+        "parameter": "conic",
+        "from": -3.8104069999999997,
+        "to": -3.753250895,
+        "accepted": false
+      },
+      {
+        "evaluation": 76,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -6.411859037500001,
+        "accepted": false
+      },
+      {
+        "evaluation": 77,
+        "surface": 8,
+        "parameter": "conic",
+        "from": -6.317102500000001,
+        "to": -6.2223459625,
+        "accepted": false,
+        "metrics": {
+          "score": 389.7363069098012,
+          "target_deficit": 389.7363069098012,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.821502492812972,
+            "t": 0.8215024928129723
+          },
+          "axis_0.588": {
+            "s": 0.783991001231818,
+            "t": 0.783991001231818
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7183878764807432,
+            "tangential": 0.619184030572111,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6527480573688303,
+            "tangential": 0.7283511798159692,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.03567955874396722,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 78,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.04875,
+        "accepted": false
+      },
+      {
+        "evaluation": 79,
+        "surface": 12,
+        "parameter": "conic",
+        "from": -0.043750000000000004,
+        "to": -0.03875000000000001,
+        "accepted": false,
+        "metrics": {
+          "score": 393.2288578815957,
+          "target_deficit": 393.2288578815957,
+          "dline_floor_penalty": 0.0,
+          "axis_0.55": {
+            "s": 0.8213325508643611,
+            "t": 0.8213325508643609
+          },
+          "axis_0.588": {
+            "s": 0.7839199352240008,
+            "t": 0.7839199352240008
+          },
+          "live_0.3_0.55": {
+            "sagittal": 0.7182842319075121,
+            "tangential": 0.6186759087950918,
+            "fill": 1.0,
+            "live": 740,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.27027917215479647
+          },
+          "live_0.5_0.55": {
+            "sagittal": 0.6516074505604699,
+            "tangential": 0.7296657503473922,
+            "fill": 0.972972972972973,
+            "live": 720,
+            "total": 740,
+            "strategy": "chief_ray",
+            "na_effective": 0.2666017331518732
+          },
+          "efl_mm": 5.52,
+          "f_number": 1.85,
+          "ttl_mm": 6.640730008963966,
+          "min_gap_mm": 0.035162588532463124,
+          "normalization_q": 0.9999999999999997,
+          "efl_before_normalize": 5.520000000000001
+        },
+        "in_bounds": true
+      },
+      {
+        "evaluation": 80,
+        "surface": 14,
+        "parameter": "conic",
+        "from": -13.5078,
+        "to": -13.710417,
+        "accepted": false
+      }
+    ],
+    "note": "Live-pupil MTF is effective-pupil MTF; compare with pupil_fill. 0.8F is not scored. No strict target qualification claimed."
+  }
+]

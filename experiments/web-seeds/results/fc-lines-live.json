@@ -1,0 +1,18 @@
+{
+  "note": "On-axis F/C-line (0.486/0.656 um) robust-aiming live-ray spot and SampledMTF at 125 lp/mm, computed with experiments/web-seeds/evaluate_live.py helpers. 0.588 um included as reference. Live = finite intersection and intensity>0. These are monochromatic values, not a polychromatic OTF.",
+  "CN114721126a-emb2-adapted": {
+    "0.486": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 21.032, "mtf125_sagittal": 0.5104, "mtf125_tangential": 0.5104, "opd_rms_waves": 0.5902},
+    "0.588": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 19.654, "mtf125_sagittal": 0.594, "mtf125_tangential": 0.594, "opd_rms_waves": 0.3935},
+    "0.656": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 20.245, "mtf125_sagittal": 0.4456, "mtf125_tangential": 0.4456, "opd_rms_waves": 0.519}
+  },
+  "7p-ep4148478b1-emb2-seed (existing, unmodified)": {
+    "0.486": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 0.35, "mtf125_sagittal": 0.8555, "mtf125_tangential": 0.8555, "opd_rms_waves": 0.0394},
+    "0.588": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 1.293, "mtf125_sagittal": 0.7293, "mtf125_tangential": 0.7293, "opd_rms_waves": 0.0746},
+    "0.656": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 0.98, "mtf125_sagittal": 0.737, "mtf125_tangential": 0.737, "opd_rms_waves": 0.1922}
+  },
+  "7p-us11635587b2-ex1-seed (existing, unmodified)": {
+    "0.486": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 2.829, "mtf125_sagittal": 0.7138, "mtf125_tangential": 0.7138, "opd_rms_waves": 0.2621},
+    "0.588": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 4.666, "mtf125_sagittal": 0.6924, "mtf125_tangential": 0.6924, "opd_rms_waves": 0.1481},
+    "0.656": {"live": 3169, "rays": 3169, "fill": 1.0, "live_rms_um": 6.314, "mtf125_sagittal": 0.6113, "mtf125_tangential": 0.6113, "opd_rms_waves": 0.3332}
+  }
+}

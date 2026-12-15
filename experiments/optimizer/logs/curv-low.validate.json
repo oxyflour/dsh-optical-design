@@ -1,0 +1,395 @@
+{
+  "candidate": "experiments\\optimizer\\candidates\\curv-low.json",
+  "name": "7P optimizer candidate · curv-low",
+  "geometry": {
+    "ttl_mm": 7.0,
+    "min_gap_mm": 0.021089313772583607,
+    "valid": true
+  },
+  "standalone": {
+    "error": null,
+    "first_order": {
+      "efl_mm": 5.483906687723491,
+      "f_number": 1.844586794961538,
+      "ttl_mm": 7.0,
+      "min_gap_mm": 0.021089313772583607,
+      "geometry_valid": true,
+      "paraxial_focus_offset_mm": 0.07278452509472504
+    },
+    "image_height": {
+      "image_height_real_mm": 4.941426369282289,
+      "chief_ray_valid": true
+    },
+    "spot": [
+      {
+        "field": 0.0,
+        "rms_um": 77.68851401599389,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 37.22943904063598,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 132.1001776689107,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09479732439024835,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 413.79362652846356,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.08493965192750996,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 592.0247828557215,
+        "n_rays": 91,
+        "n_valid": 40,
+        "coverage": 0.43956043956043955,
+        "coverage_trace": 0.45054945054945056,
+        "coverage_clear": 0.8131868131868132,
+        "max_relative_excess": 179.2584492286981,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.017251070289080392,
+        "tangential": 0.017251070289080295,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.05442444331526011,
+        "tangential": 0.030922019811280586,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.14807591608512408,
+        "tangential": 0.01868856289541708,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 740,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.04170490169003171,
+        "tangential": 0.0240770032425127,
+        "sagittal_ok": true,
+        "tangential_ok": true,
+        "n_rays": 740,
+        "n_valid": 706,
+        "coverage": 0.9540540540540541,
+        "coverage_trace": 0.9594594594594594,
+        "coverage_clear": 0.972972972972973,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ],
+    "elapsed_s": 1.3327260999940336,
+    "spot_with_08": [
+      {
+        "field": 0.0,
+        "rms_um": 77.68851401599389,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.3,
+        "rms_um": 37.22943904063598,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09909909909909898,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.5,
+        "rms_um": 132.1001776689107,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.09479732439024835,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.7,
+        "rms_um": 413.79362652846356,
+        "n_rays": 91,
+        "n_valid": 91,
+        "coverage": 1.0,
+        "coverage_trace": 1.0,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.08493965192750996,
+        "strict": true,
+        "strict_no_nan": true,
+        "clear_aperture_all": true,
+        "failure": "none"
+      },
+      {
+        "field": 0.8,
+        "rms_um": 630.3525311816395,
+        "n_rays": 91,
+        "n_valid": 85,
+        "coverage": 0.9340659340659341,
+        "coverage_trace": 0.9340659340659341,
+        "coverage_clear": 1.0,
+        "max_relative_excess": -0.022688186427964885,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": true,
+        "failure": "trace"
+      },
+      {
+        "field": 1.0,
+        "rms_um": 592.0247828557215,
+        "n_rays": 91,
+        "n_valid": 40,
+        "coverage": 0.43956043956043955,
+        "coverage_trace": 0.45054945054945056,
+        "coverage_clear": 0.8131868131868132,
+        "max_relative_excess": 179.2584492286981,
+        "strict": false,
+        "strict_no_nan": false,
+        "clear_aperture_all": false,
+        "failure": "both"
+      }
+    ]
+  },
+  "engine": {
+    "first_order": {
+      "efl_mm": 5.483906687723491,
+      "f_number": 1.844586794961538,
+      "ttl_mm": 7.0,
+      "paraxial_focus_offset_mm": 0.07278452509472504
+    },
+    "spot": {
+      "error": "ValueError: rms_spot_size encountered a NaN ray intersection on surface 15. This typically indicates total internal reflection or a vignetted ray. Use nan_policy='omit' to compute the RMS from valid rays only, or leave nan_policy='propagate' (default) to return NaN."
+    },
+    "mtf": {
+      "error": "ValueError: rms_spot_size encountered a NaN ray intersection on surface 15. This typically indicates total internal reflection or a vignetted ray. Use nan_policy='omit' to compute the RMS from valid rays only, or leave nan_policy='propagate' (default) to return NaN."
+    }
+  },
+  "engine_paraxial_aimer_fields": [
+    {
+      "field": 0.0,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.3,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.5,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.7,
+      "first_nan_surface": null,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "field": 0.8,
+      "first_nan_surface": 15,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "field": 1.0,
+      "first_nan_surface": 5,
+      "nan_counts": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        40
+      ]
+    }
+  ]
+}

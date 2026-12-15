@@ -1,0 +1,146 @@
+[
+  {
+    "id": "7p-seed",
+    "name": "7P mobile · synthetic seed",
+    "tag": "synthetic-seed",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.0550000015625,
+      "ttl_mm": 7.0
+    },
+    "paraxial": {
+      "efl_mm": 5.500000006535241,
+      "f_number": 1.8500000021982175,
+      "ttl_mm": 7.0,
+      "paraxial_focus_offset_mm": 4.685530274900183e-09
+    },
+    "mtf0_0.55": 0.06454036171351561,
+    "mtf0_0.588": 0.06231551304638761
+  },
+  {
+    "id": "ef0e066e073b442e",
+    "name": "7P patent seed · US11635587B2 Ex1 scaled",
+    "tag": "patent-example-us11635587b2-ex1",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.03439257215097149,
+      "ttl_mm": 6.114943572621034
+    },
+    "paraxial": {
+      "efl_mm": 5.524947334442656,
+      "f_number": 1.8516580740432815,
+      "ttl_mm": 6.114943572621034,
+      "paraxial_focus_offset_mm": -0.01746310478626907
+    },
+    "mtf0_0.55": 0.739983151662044,
+    "mtf0_0.588": 0.6923594824471693
+  },
+  {
+    "id": "843bae989cff4ce6",
+    "name": "7P patent seed · EP4148478B1 Emb2 adapted",
+    "tag": "patent-example-ep4148478b1-emb2",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.07620608852647406,
+      "ttl_mm": 6.528566681810896
+    },
+    "paraxial": {
+      "efl_mm": 5.52109249174213,
+      "f_number": 1.8503661430657503,
+      "ttl_mm": 6.528566681810896,
+      "paraxial_focus_offset_mm": -0.017944621170450564
+    },
+    "mtf0_0.55": 0.7146473305565795,
+    "mtf0_0.588": 0.7292743153131188
+  },
+  {
+    "id": "e917395ef30c45ba",
+    "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+    "tag": "search-us-ex3-field08",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.02001409437264895,
+      "ttl_mm": 6.1959526249176005
+    },
+    "paraxial": {
+      "efl_mm": 5.529269443951207,
+      "f_number": 1.8531066071213285,
+      "ttl_mm": 6.1959526249176005,
+      "paraxial_focus_offset_mm": -0.017774015267963166
+    },
+    "mtf0_0.55": 0.8236299307783358,
+    "mtf0_0.588": 0.7869336272049438
+  },
+  {
+    "id": "a5023000a3734285",
+    "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+    "tag": "search-us-ex3-field08",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.02001409437264895,
+      "ttl_mm": 6.1959526249176005
+    },
+    "paraxial": {
+      "efl_mm": 5.529269443951207,
+      "f_number": 1.8531066071213285,
+      "ttl_mm": 6.1959526249176005,
+      "paraxial_focus_offset_mm": -0.017774015267963166
+    },
+    "mtf0_0.55": 0.8236299307783358,
+    "mtf0_0.588": 0.7869336272049438
+  },
+  {
+    "id": "b3b9335b73484137",
+    "name": "7P EP4148478B1 Emb2 anchor-adapted",
+    "tag": "search-ep-anchor-emb2",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.056928683454297024,
+      "ttl_mm": 6.528566681810896
+    },
+    "paraxial": {
+      "efl_mm": 5.5210924917421265,
+      "f_number": 1.850366143065749,
+      "ttl_mm": 6.528566681810896,
+      "paraxial_focus_offset_mm": -0.017944621170453003
+    },
+    "mtf0_0.55": 0.7146473305558685,
+    "mtf0_0.588": 0.729274315315282
+  },
+  {
+    "id": "e8761bc3121f4bef",
+    "name": "7P EP4148478B1 Emb5 anchor-adapted",
+    "tag": "search-ep-anchor-emb5",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.0639539392895232,
+      "ttl_mm": 6.633814527500939
+    },
+    "paraxial": {
+      "efl_mm": 5.514401836442888,
+      "f_number": 1.8481238038803158,
+      "ttl_mm": 6.633814527500939,
+      "paraxial_focus_offset_mm": -0.015112663474884368
+    },
+    "mtf0_0.55": 0.6837009389752188,
+    "mtf0_0.588": 0.7084814049338479
+  },
+  {
+    "id": "4e404a48bdf04858",
+    "name": "7P EP4148478B1 Emb2 optimized (A4+conic)",
+    "tag": "search-ep-emb2-opt2",
+    "geometry": {
+      "valid": true,
+      "min_gap_mm": 0.06296329525153255,
+      "ttl_mm": 6.528566681810896
+    },
+    "paraxial": {
+      "efl_mm": 5.5210924917421265,
+      "f_number": 1.850366143065749,
+      "ttl_mm": 6.528566681810896,
+      "paraxial_focus_offset_mm": -0.017944621170453003
+    },
+    "mtf0_0.55": 0.8384674628413653,
+    "mtf0_0.588": 0.8163262336940692
+  }
+]

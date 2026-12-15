@@ -1,0 +1,71 @@
+{
+  "source": {
+    "publication": "CN114721126A",
+    "title": "Optical lens, camera module and electronic equipment (original CN: 光学镜头、摄像模组及电子设备)",
+    "url": "https://patents.google.com/patent/CN114721126A/en",
+    "pdf_url": "http://patentimages.storage.googleapis.com/99/0c/80/7fe049f8e4150a/CN114721126A.pdf",
+    "application": "CN202210392340.8",
+    "filed": "2022-04-13",
+    "published": "2022-07-08",
+    "granted": "2023-09-05",
+    "assignee_listed_by_google": "Jiangxi Oufei Optics Co., Ltd.",
+    "original_applicant_reported_elsewhere": "Jiangxi Jingchao Optics Co., Ltd. (江西晶超光学有限公司)",
+    "inventors": ["朱童林", "龙鑫灿", "李明"],
+    "family_note": "Granted version CN114721126B is the same prescription family; tables quoted from publication A."
+  },
+  "embodiment": "2 (第二实施例)",
+  "table_source": "PDF pages 16-17 of CN114721126A; tables are raster images there, values transcribed visually and cross-checked against the Google Patents PDF snippet (f=5.59mm, FNO=1.88, HFOV=42.68°, TTL=6.9mm).",
+  "stated": {
+    "f_mm": 5.59,
+    "fno": 1.88,
+    "hfov_deg": 42.68,
+    "ttl_mm": 6.9,
+    "f_reference_wavelength_nm": 555.0,
+    "nd_vd_reference_wavelength_nm": 587.56,
+    "lens_count": 7
+  },
+  "stop": {
+    "placement": "front of L1 (STO listed before L1 in the embodiment text)",
+    "table_thickness_mm": -0.497,
+    "interpretation": "0.497 mm in front of the S1 vertex. The table's sign convention sentence says negative means 'closer to the image plane than the next surface vertex', which cannot be physical here (the stop would lie inside L1); the narrative ordering (STO, L1...) and the ~-0.5 mm value in both embodiments indicate a front stop offset. See report limitations."
+  },
+  "surface_data": [
+    {"surface": 1, "name": "L1 object", "type": "asphere", "radius_mm": 2.494, "thickness_mm": 0.809, "material": "plastic", "nd": 1.545, "vd": 55.987, "focal_mm": 5.014},
+    {"surface": 2, "name": "L1 image", "type": "asphere", "radius_mm": 24.384, "thickness_mm": 0.130},
+    {"surface": 3, "name": "L2 object", "type": "asphere", "radius_mm": 23.255, "thickness_mm": 0.280, "material": "plastic", "nd": 1.661, "vd": 20.373, "focal_mm": -10.292},
+    {"surface": 4, "name": "L2 image", "type": "asphere", "radius_mm": 5.273, "thickness_mm": 0.612},
+    {"surface": 5, "name": "L3 object", "type": "asphere", "radius_mm": 9.046, "thickness_mm": 0.574, "material": "plastic", "nd": 1.640, "vd": 23.529, "focal_mm": 39.165},
+    {"surface": 6, "name": "L3 image", "type": "asphere", "radius_mm": 13.743, "thickness_mm": 0.195},
+    {"surface": 7, "name": "L4 object", "type": "asphere", "radius_mm": 6.063, "thickness_mm": 0.230, "material": "plastic", "nd": 1.661, "vd": 20.373, "focal_mm": -31.410},
+    {"surface": 8, "name": "L4 image", "type": "asphere", "radius_mm": 4.631, "thickness_mm": 0.311},
+    {"surface": 9, "name": "L5 object", "type": "asphere", "radius_mm": -100.000, "thickness_mm": 0.556, "material": "plastic", "nd": 1.545, "vd": 55.987, "focal_mm": 8.659},
+    {"surface": 10, "name": "L5 image", "type": "asphere", "radius_mm": -4.529, "thickness_mm": 0.649},
+    {"surface": 11, "name": "L6 object", "type": "asphere", "radius_mm": 9.380, "thickness_mm": 0.639, "material": "plastic", "nd": 1.545, "vd": 55.987, "focal_mm": 11.282},
+    {"surface": 12, "name": "L6 image", "type": "asphere", "radius_mm": -17.583, "thickness_mm": 0.700},
+    {"surface": 13, "name": "L7 object", "type": "asphere", "radius_mm": -3.474, "thickness_mm": 0.384, "material": "plastic", "nd": 1.545, "vd": 55.987, "focal_mm": -3.877},
+    {"surface": 14, "name": "L7 image", "type": "asphere", "radius_mm": 5.652, "thickness_mm": 0.271}
+  ],
+  "filter": {"name": "L8 IR-cut filter", "radius": "inf", "thickness_mm": 0.210, "nd": 1.517, "vd": 64.167, "air_to_image_mm": 0.351},
+  "image": {"radius": "inf", "thickness_mm": 0.0},
+  "asphere": {
+    "formula": "x = c*h^2/(1+sqrt(1-(K+1)*c^2*h^2)) + sum(Ai*h^i), i=4..20, h in mm, c=1/R (paraxial)",
+    "k": {
+      "1": 1.107e-2, "2": -5.728e0, "3": 9.207e1, "4": 5.326e0, "5": -1.597e0, "6": 2.327e1, "7": -7.076e1,
+      "8": -7.781e1, "9": -5.643e1, "10": -5.356e0, "11": 6.667e0, "12": 1.852e1, "13": -4.537e-1, "14": -8.321e-1
+    },
+    "A4": {"1": -9.367e-4, "2": -1.182e-2, "3": -3.182e-2, "4": -2.221e-2, "5": -1.864e-2, "6": -5.294e-2, "7": -7.986e-2, "8": -3.389e-2, "9": -4.414e-2, "10": -4.439e-2, "11": -7.046e-2, "12": -3.169e-2, "13": -1.054e-3, "14": -1.578e-2},
+    "A6": {"1": 1.380e-3, "2": 7.641e-3, "3": 4.326e-2, "4": 2.844e-2, "5": -1.555e-3, "6": 5.312e-2, "7": 6.172e-2, "8": 2.083e-2, "9": 5.601e-2, "10": 3.544e-2, "11": 4.152e-2, "12": 2.145e-2, "13": 1.935e-4, "14": 8.431e-4},
+    "A8": {"1": 7.905e-3, "2": 2.058e-2, "3": -3.615e-2, "4": -1.733e-2, "5": 7.350e-3, "6": -7.253e-2, "7": -5.440e-2, "8": -1.778e-2, "9": -3.750e-2, "10": -1.203e-2, "11": -1.975e-2, "12": -9.577e-3, "13": 4.884e-4, "14": 2.227e-4},
+    "A10": {"1": -2.370e-2, "2": -5.985e-2, "3": 3.519e-2, "4": 1.343e-2, "5": -1.447e-2, "6": 6.523e-2, "7": 4.024e-2, "8": 1.375e-2, "9": 1.459e-2, "10": -6.612e-5, "11": 5.356e-3, "12": 2.351e-3, "13": -1.135e-4, "14": -5.760e-5},
+    "A12": {"1": 3.133e-2, "2": 8.083e-2, "3": -3.319e-2, "4": -1.365e-2, "5": 1.194e-2, "6": -4.045e-2, "7": -2.121e-2, "8": -6.904e-3, "9": -3.305e-3, "10": 1.568e-3, "11": -8.856e-4, "12": -3.431e-4, "13": 1.257e-5, "14": 6.003e-6},
+    "A14": {"1": -2.301e-2, "2": -6.326e-2, "3": 2.184e-2, "4": 1.056e-2, "5": -4.895e-3, "6": 1.613e-2, "7": 7.044e-3, "8": 2.097e-3, "9": 3.945e-4, "10": -5.540e-4, "11": 8.672e-5, "12": 3.029e-5, "13": -8.068e-7, "14": -3.386e-7},
+    "A16": {"1": 9.689e-3, "2": 2.878e-2, "3": -8.683e-3, "4": -4.717e-3, "5": 8.086e-4, "6": -3.898e-3, "7": -1.407e-3, "8": -3.702e-4, "9": -1.465e-5, "10": 8.920e-5, "11": -4.106e-6, "12": -1.545e-6, "13": 3.079e-8, "14": 1.036e-8},
+    "A18": {"1": -2.192e-3, "2": -7.014e-3, "3": 1.900e-3, "4": 1.125e-3, "5": 4.948e-5, "6": 5.155e-4, "7": 1.632e-4, "8": 3.487e-5, "9": -1.362e-6, "10": -7.077e-6, "11": 1.603e-8, "12": 3.964e-8, "13": -6.535e-10, "14": -1.491e-10},
+    "A20": {"1": 2.068e-4, "2": 7.049e-4, "3": -1.812e-4, "4": -1.155e-4, "5": -2.177e-5, "6": -2.752e-5, "7": -9.324e-6, "8": -1.355e-6, "9": 1.099e-7, "10": 2.240e-7, "11": 3.858e-9, "12": -3.461e-10, "13": 6.006e-12, "14": 6.100e-13}
+  },
+  "clear_apertures": "not published",
+  "validation": {
+    "stated_checks": "f*tan(HFOV)=5.59*tan(42.68deg)=5.156 mm, consistent with image height 5.16 mm class and the HFOV target",
+    "not_yet_validated": "ray trace / MTF after adaptation"
+  }
+}
