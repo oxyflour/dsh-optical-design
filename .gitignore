@@ -15,3 +15,6 @@ experiments/**/*.png
 experiments/**/*.jpg
 experiments/**/*.jpeg
 experiments/**/*.webp
+
+# Requested target-gap chart is a report artifact, not a patent download.
+!experiments/deep-opt/gap_to_target_fe3d.png
