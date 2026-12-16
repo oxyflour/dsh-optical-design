@@ -37,7 +37,14 @@ def optimize(lens,target,backend,settings,mode,variables,budget,method='auto',st
     if type(budget) is not int or not 2<=budget<=200:raise ValueError('budget must be 2..200 evaluations')
     parsed=parse_variables(lens,variables)
     if method is None:method='auto'
-    if method not in ('auto','coordinate','ad','ad_multistart'):raise ValueError('method must be auto, coordinate, ad_multistart')
+    if method=='ad_robust':
+        if backend!='optiland' or mode!='mtf':
+            raise ValueError('ad_robust requires optiland and mtf')
+        from sensitivity import optimize_robust
+        child,result=optimize_robust(lens,target,settings,parsed,steps)
+        result['variables']=variables
+        return child,result
+    if method not in ('auto','coordinate','ad','ad_multistart'):raise ValueError('method must be auto, coordinate, ad_multistart, ad_robust')
     use_ad = method in ('ad','ad_multistart') or (method=='auto' and backend=='optiland' and _torch_available())
     if use_ad:
         if backend!='optiland':

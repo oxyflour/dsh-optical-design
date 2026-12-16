@@ -9,6 +9,16 @@
   "mtf": [{"field":0,"minimum":0.83},{"field":0.3,"minimum":0.79},{"field":0.5,"minimum":0.72},{"field":0.8,"minimum":0.66}],
   "mtf_frequency": "Ny/4",
   "pixel_pitch_um": 1.0,
+  "sensitivity": {
+    "model": "one_at_a_time_no_refocus",
+    "radius_relative": 0.001,
+    "axial_mm": 0.005,
+    "mtf_scale": 0.03,
+    "mean_shortfall_weight": 0.5,
+    "rms_drop_squared_weight": 2.0,
+    "worst_drop_squared_weight": 0.1,
+    "status": "Provisional screening objective, not production tolerances"
+  },
   "wavelengths_um": [0.486, 0.588, 0.656],
   "field_definition": "normalized object half-field angle (provisional)",
   "ttl_interpretation": "upper bound (provisional)",
