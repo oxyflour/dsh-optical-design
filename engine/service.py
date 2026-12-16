@@ -33,7 +33,7 @@ class App:
                     if op=='analyze':
                         mtf_fields=[t['field'] for t in TARGET['mtf']] if mode=='mtf' else None
                         result=analyze(lens,backend,settings,mode,mtf_fields);result['lens_hash']=d['hash'];return s.run(id,op,'ok',result)
-                    new,result=optimize(lens,TARGET,backend,settings,mode,p['variables'],p.get('budget',24));new['name']=p.get('name',lens['name']+' / optimized');child=s.add(new,id,'optimized-preview');result['child_id']=child['id'];result['lens_hash']=child['hash'];return s.run(child['id'],op,'ok',result)
+                    new,result=optimize(lens,TARGET,backend,settings,mode,p['variables'],p.get('budget',24),method=p.get('method','auto'),starts=p.get('starts',16),steps=p.get('steps',60),seed=p.get('seed',12345));new['name']=p.get('name',lens['name']+' / optimized');child=s.add(new,id,'optimized-preview');result['child_id']=child['id'];result['lens_hash']=child['hash'];return s.run(child['id'],op,'ok',result)
                 except Exception as e:
                     s.run(id,op,'error',{'message':str(e),'backend':backend,'mode':mode,'settings':settings,'lens_hash':d['hash']});raise
         raise ValueError('unknown operation '+str(op))

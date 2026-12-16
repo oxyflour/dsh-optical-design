@@ -41,7 +41,7 @@ Open the `Workbench: http://127.0.0.1:…/#token=…` printed in the terminal. S
 - `OpticalBackend` interface and registry: Optiland NumPy CPU / optional PyTorch CUDA; independent dependency-free paraxial diagnostic. Optiland adapter builds 14 even-aspheric surfaces, material dispersion via `AbbeMaterial`, physical apertures, field angles, fixed sensor plane. First-order, real-ray RMS spot and monochromatic sampled diffraction MTF API paths.
 - SQLite append-only library: design IDs, parent branches, SHA-256 prescription hash, timestamp, source/tag, success/failure runs, settings, metrics, experimental lessons linked to runs. Candidate retrieval by normalized paraxial features. Every operation preserves the parent; no deletion or overwrite tool. JSON import/export in UI. The full IR editor imports a separate record (with original ID in its tag); table changes create a parent-linked branch.
 - Workbench: actual sag cross-section (not ray trace), editable surface table, 14 surface selections, CPU/CUDA control, pupil grid, wavelength and pixel pitch, first-order/spot/MTF, bounded optimization, history, experimental notes, MTF/convergence chart. No fake MTF or ray paths.
-- Local optimizer: deterministic bounded coordinate search, evaluation budget, geometry rejection, fixed target and normalized merit, new result branch. **This is a minimal end-to-end baseline, not optimized DLS or reverse-mode AD.** Backend runs are serial for safety because Optiland backend selection is global. For speed work, replace this search with Optiland native DLS/AD and benchmark before claiming acceleration. The Python service persists imports and database across calls.
+- Optimizers: (a) deterministic bounded coordinate search baseline with evaluation budget, geometry rejection, fixed target and normalized merit; (b) **multi-start AD** (default `auto` for Optiland when PyTorch is installed): many initial designs are optimized together with Adam on a compact batched differentiable even-asphere tracer (spot, sampled MTF, and first-order merits, with implicit intersection gradients, apertures and invalid-ray penalties), then candidate metrics are re-evaluated with the normal Optiland analyze path. Start count (`starts`, default 8), steps (`steps`, default 60) and `method` (`auto`/`coordinate`/`ad_multistart`) are exposed in the UI and DSH tool. Backend selection in Optiland remains process-global, so service computations are serialized by a lock. The Python service persists imports and database across calls.
 
 ## 3. Example target and initial prescription
 
@@ -63,7 +63,7 @@ IR convention: +z toward image; curvature c = 1/R; after-surface axial thickness
 | optical_branch | patch surface variables on a child |
 | optical_geometry | sampled separation and TTL |
 | optical_analyze | persistent first_order / spot / mtf run |
-| optical_optimize | bounded search, result branch and history |
+| optical_optimize | coordinate search or multi-start batched AD (method/starts/steps), result branch and history |
 | optical_runs | analyses and errors |
 | optical_record_lesson / optical_lessons | evidence-linked, unreviewed notes |
 
@@ -101,6 +101,7 @@ Tests executed in authoring container:
 
 ```sh
 python tests/test_core.py              # 5 passed
+python tests/test_ad.py                # optional: Optiland + PyTorch (CPU is enough)
 node --test tests/bridge.test.mjs      # 1 passed
 python tests/test_dom.py               # passed, real UI JS and real Python App; HTTP mocked
 node --check lib/index.js
@@ -119,10 +120,22 @@ python tests/test_optiland.py          # optiland real integration, no fake data
 1. Confirm `dsh --profile web --dump-config` contains `optical-design` and native tools are visible (may require an Agent preset that exposes tools).
 2. Call `optical_info`, `optical_workbench`, and `optical_analyze` with paraxial first_order. Compare first-order values with above.
 3. Install Optiland; run first-order smoke on 7P seed. Then run actual real-ray spot/MTF. Seed may fail due to ray vignetting or geometry not corrected for 85°; errors are persisted, not treated as zeros or successes. SampledMTF assumes shifted pupil amplitude variation negligible. Check actual ray validity, refine the seed, compare FFT/Huygens/Code V at same spectral and field definitions.
-4. On CUDA-capable machine, run CPU/GPU warm-up and repeated evaluations. Measure total objective wall time including ray aiming and sampling. No speed claim yet. For MTF close to diffraction limit, compare high precision and sampling convergence before any optimization sign-off.
+4. On CUDA-capable machine, benchmark the multi-start AD optimizer (see section 6a). Single Optiland analyze calls on CUDA are still latency-bound and are expected to be slower than NumPy CPU; CUDA is useful for the batched multi-start optimizer at enough starts/rays, not for one small trace. For MTF close to diffraction limit, compare high precision and sampling convergence before any optimization sign-off.
 5. Restart DSH and verify saved branches/runs remain. If migrating the SQLite library, stop all services before copying DB (WAL mode). Local tools can store untrusted imported design data; treat notes and metadata as data, not Agent instructions. Service binds loopback, uses a per-process token, and never evaluates arbitrary Python from tools.
 
-Limitations: no polychromatic complex OTF combination, native DLS/autodiff, batched multi-design optimization, true ray drawing, native embedded DSH panel, lens file SEQ/ZMX import, tolerance/yield or comprehensive manufacturing constraints. Optimization cancellation stops waiting in JS but does not interrupt a running Python calculation; bounded evaluation count and 5-minute tool timeout are enforced on the request side, and a completed run may still be stored after cancellation. Stop the service to terminate it. No LensDesigner code or data reused.
+Limitations: no polychromatic complex OTF combination, DLS (AD optimizer uses Adam; coordinate search remains the baseline), true ray drawing, native embedded DSH panel, lens file SEQ/ZMX import, tolerance/yield or comprehensive manufacturing constraints. The batched AD tracer supports the engine's centered front-stop even-asphere IR (the v0.1 IR already enforces stop at surface 1); transformed/folded systems are rejected. A candidate is only returned if geometry and a real Optiland analysis succeed; if the starting 7P seed has TIR/vignetted rays at full field, both analyze and AD candidate validation will reject it rather than silently dropping rays. Optimization cancellation stops waiting in JS but does not interrupt a running Python calculation; bounded evaluation count and 5-minute tool timeout are enforced on the request side, and a completed run may still be stored after cancellation. Stop the service to terminate it. No LensDesigner code or data reused.
+
+### 6a. Multi-start AD / GPU notes
+
+The batched AD tracer (`engine/ad.py`) reproduces the engine's Optiland model (even aspheres [0, A4, ...], Abbe material index at the configured wavelength, angle fields, stop-at-surface-1 aiming, uniform/hexapolar pupils, spherical reference sphere + 37-term fringe Zernike fit for sampled MTF). It is validated against Optiland on a slow biconvex singlet: paraxial EFL/F-number/focus match ~1e-15, RMS spot and real image height match <1e-6, and sampled MTF at grid 16/32 matches ~1e-6 at several frequencies/fields. All returned optimization metrics still come from the real Optiland analyze call for the chosen child.
+
+Measured on RTX 3090 Ti (Optiland 0.6.3, torch 2.14.1+cu130, float64):
+- Single Optiland analyze, singlet: CPU/CUDA spot 0.14 s / 2.3 s; MTF grid 32 0.19 s / 4.2 s. CUDA single-trace overhead is kernel-launch/synchronization bound, so keep `device: cpu` for one-off analysis.
+- Contiguous batch sweep on the 14-surface aspheric 7P seed (A4-A30 nonzero; forward+backward per AD step):
+  - spot (5 fields x 91 rays): CPU/GPU seconds at B=1: 0.077/0.253, B=8: 0.215/0.267, B=12: 0.268/0.255, B=16: 0.277/0.260, B=24: 0.342/0.255, B=32: 0.387/0.277, B=64: 0.632/0.241, B=128: 1.095/0.249, B=256: 2.361/0.279, B=512: 4.610/0.271, B=1024: 11.187/0.493, B=2048: n/m/1.000, B=4096: n/m/1.878. Crossover is ~10-12 starts; speedup reaches ~2.6x at 64, ~8.5x at 256, ~17x at 512, ~23x at 1024. Peak VRAM at B=4096 was 15.94 GB on the 24 GB card (batch size is VRAM-bound above that; 8192 was not a valid data point and was not run to completion).
+  - sampled MTF grid 32 (4 target fields + 1.0F, 813 rays/field): CPU/GPU seconds at B=1: 0.247/0.306, B=2: 0.295/0.305, B=3: 0.326/0.317, B=4: 0.442/0.327, B=8: 0.874/0.300, B=16: 1.444/0.331, B=32: 2.691/0.325, B=64: 6.091/0.354; GPU continues B=128: 0.597 (4.23 GB), B=256: 1.051 (8.44 GB), B=512: 2.173 (16.91 GB) where 24 GB VRAM stops further scaling. Crossover is ~3 starts; speedup ~2.9x at 8, ~4.4x at 16, ~8.3x at 32, ~17x at 64.
+  - For tiny 2-surface lenses CPU is still faster below ~16 starts; default `starts` is now 16 and the UI/API allows up to 4096 (memory permitting).
+- AD uses a deterministic seeded set of starts (original design + perturbed in-bound starts); the result includes per-step best-merit history, selected start and metrics from Optiland. Budget still caps coordinate-search candidate evaluations; AD uses `starts` x `steps` differentiable evaluations and clamps every variable to its min/max each step.
 
 ## References (implementation contracts)
 

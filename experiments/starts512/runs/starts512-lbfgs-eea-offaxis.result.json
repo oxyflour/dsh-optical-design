@@ -1,0 +1,289 @@
+{
+  "parent_id": "eea0879f2bab4381",
+  "tag": "starts512-lbfgs-eea-offaxis",
+  "weight": 1.0,
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "curvature",
+      "min": 0.38538082394703854,
+      "max": 0.4853808239470385
+    },
+    {
+      "surface": 2,
+      "parameter": "curvature",
+      "min": 0.06807736724060605,
+      "max": 0.16807736724060607
+    },
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "min": 0.012347606775599908,
+      "max": 0.1123476067755999
+    },
+    {
+      "surface": 4,
+      "parameter": "curvature",
+      "min": 0.105849512090203,
+      "max": 0.20584951209020302
+    },
+    {
+      "surface": 5,
+      "parameter": "curvature",
+      "min": 0.045048488599778766,
+      "max": 0.14504848859977876
+    },
+    {
+      "surface": 6,
+      "parameter": "curvature",
+      "min": 0.054728731323742716,
+      "max": 0.1547287313237427
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "min": 0.01848041674917339,
+      "max": 0.1184804167491734
+    },
+    {
+      "surface": 8,
+      "parameter": "curvature",
+      "min": 0.0040019435400275236,
+      "max": 0.10400194354002754
+    },
+    {
+      "surface": 9,
+      "parameter": "curvature",
+      "min": -0.18352616011357603,
+      "max": -0.08352616011357601
+    },
+    {
+      "surface": 10,
+      "parameter": "curvature",
+      "min": -0.4823389485975552,
+      "max": -0.38233894859755524
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "min": 0.17189760343578459,
+      "max": 0.27189760343578456
+    },
+    {
+      "surface": 12,
+      "parameter": "curvature",
+      "min": 0.22573083676010436,
+      "max": 0.32573083676010434
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "min": -0.23048500313479986,
+      "max": -0.13048500313479988
+    },
+    {
+      "surface": 14,
+      "parameter": "curvature",
+      "min": 0.19494127643143094,
+      "max": 0.2949412764314309
+    },
+    {
+      "surface": 7,
+      "parameter": "A4",
+      "min": -0.20024410849205998,
+      "max": -0.08581890363945427
+    },
+    {
+      "surface": 7,
+      "parameter": "A6",
+      "min": 0.07876159440905864,
+      "max": 0.1837770536211368
+    },
+    {
+      "surface": 7,
+      "parameter": "A8",
+      "min": -0.27333587869925063,
+      "max": -0.11714394801396455
+    },
+    {
+      "surface": 7,
+      "parameter": "A10",
+      "min": 0.11086583006230187,
+      "max": 0.2586869368120377
+    },
+    {
+      "surface": 8,
+      "parameter": "A4",
+      "min": -0.1229088618848525,
+      "max": -0.05267522652207964
+    },
+    {
+      "surface": 8,
+      "parameter": "A6",
+      "min": 0.03326044599548925,
+      "max": 0.07760770732280825
+    },
+    {
+      "surface": 8,
+      "parameter": "A8",
+      "min": -0.11296796188237213,
+      "max": -0.04841484080673091
+    },
+    {
+      "surface": 8,
+      "parameter": "A10",
+      "min": 0.049028154448537406,
+      "max": 0.11439902704658729
+    },
+    {
+      "surface": 9,
+      "parameter": "A4",
+      "min": -0.03328534823756421,
+      "max": -0.014265149244670376
+    },
+    {
+      "surface": 9,
+      "parameter": "A6",
+      "min": 0.05307618151853428,
+      "max": 0.12384442354324665
+    },
+    {
+      "surface": 9,
+      "parameter": "A8",
+      "min": -0.1915348501361203,
+      "max": -0.08208636434405156
+    },
+    {
+      "surface": 9,
+      "parameter": "A10",
+      "min": 0.06662803456324562,
+      "max": 0.15546541398090644
+    },
+    {
+      "surface": 10,
+      "parameter": "A4",
+      "min": -0.03111831218585237,
+      "max": -0.013336419508222444
+    },
+    {
+      "surface": 10,
+      "parameter": "A6",
+      "min": 0.0120277113956052,
+      "max": 0.0280646599230788
+    },
+    {
+      "surface": 10,
+      "parameter": "A8",
+      "min": -0.042744896746305217,
+      "max": -0.018319241462702238
+    },
+    {
+      "surface": 10,
+      "parameter": "A10",
+      "min": 0.01410582408601766,
+      "max": 0.03291358953404121
+    },
+    {
+      "surface": 13,
+      "parameter": "A4",
+      "min": -0.12520333147974716,
+      "max": -0.05365857063417736
+    },
+    {
+      "surface": 13,
+      "parameter": "A6",
+      "min": 0.04281042436336753,
+      "max": 0.0998909901811909
+    },
+    {
+      "surface": 13,
+      "parameter": "A8",
+      "min": -0.06199756858042793,
+      "max": -0.026570386534469113
+    },
+    {
+      "surface": 13,
+      "parameter": "A10",
+      "min": 0.009723351263495139,
+      "max": 0.02268781961482199
+    },
+    {
+      "surface": 14,
+      "parameter": "A4",
+      "min": -0.117956654572299,
+      "max": -0.05055285195955671
+    },
+    {
+      "surface": 14,
+      "parameter": "A6",
+      "min": 0.0367569136945441,
+      "max": 0.08576613195393623
+    },
+    {
+      "surface": 14,
+      "parameter": "A8",
+      "min": -0.04595216364851261,
+      "max": -0.019693784420791116
+    },
+    {
+      "surface": 14,
+      "parameter": "A10",
+      "min": 0.006863797051843153,
+      "max": 0.01601552645430069
+    },
+    {
+      "surface": 13,
+      "parameter": "conic",
+      "min": -1.169763285910595,
+      "max": -0.16976328591059509
+    },
+    {
+      "surface": 14,
+      "parameter": "conic",
+      "min": -15.623673723170715,
+      "max": -14.623673723170715
+    }
+  ],
+  "geometry": {
+    "ttl_mm": 6.640332841905874,
+    "min_gap_mm": 0.03592404498585133,
+    "valid": true
+  },
+  "final_merit": 11.391258235834872,
+  "final_model_ih": {
+    "image_height_real_mm": 5.160082217221348,
+    "chief_ray_valid": true
+  },
+  "final_metrics": {
+    "efl_mm": 5.519670140165928,
+    "f_number": 1.849889449149813,
+    "paraxial_focus_offset_mm": -0.014869987925210782,
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8230227288958223,
+        "tangential": 0.8230227288958223
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7774420407094094,
+        "tangential": 0.7551682672349954
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7528076694045607,
+        "tangential": 0.708976196425062
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.6865605857213208,
+        "tangential": 0.5670356162768229
+      }
+    ]
+  },
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\starts512\\runs\\starts512-lbfgs-eea-offaxis.lens.json"
+}

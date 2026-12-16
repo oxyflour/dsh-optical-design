@@ -1,0 +1,404 @@
+[
+  {
+    "id": "eea0879f2bab4381",
+    "name": "7P EP5 deep seed / LBFGS off-axis asphere polish",
+    "engine_0.55": {
+      "elapsed_s": 14.572312399977818,
+      "merit": 242.82104551378546,
+      "efl_mm": 5.52035540474152,
+      "f_number": 1.850119112096343,
+      "image_height_real_mm": 2.8986923348097084,
+      "paraxial_focus_offset_mm": -0.014492122818186256,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8184504771808072,
+          "tangential": 0.8184504771808072
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7748186216565155,
+          "tangential": 0.7616490301002682
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7480907842356663,
+          "tangential": 0.6800097889582062
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.654265084112088,
+          "tangential": 0.5548982048780265
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (non-finite optical result (invalid ray or system)); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.55": {
+      "elapsed_s": 0.22940730000846088,
+      "merit": 242.82104551378546,
+      "efl_mm": 5.52035540474152,
+      "f_number": 1.850119112096343,
+      "image_height_real_mm": 2.8986923348097084,
+      "paraxial_focus_offset_mm": -0.014492122818186256,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8184504771808072,
+          "tangential": 0.8184504771808072
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7748186216565155,
+          "tangential": 0.7616490301002682
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7480907842356663,
+          "tangential": 0.6800097889582062
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.654265084112088,
+          "tangential": 0.5548982048780265
+        }
+      ]
+    },
+    "engine_0.588": {
+      "elapsed_s": 9.568868100061081,
+      "merit": 272.37583372154353,
+      "efl_mm": 5.538745271767872,
+      "f_number": 1.8562823827482906,
+      "image_height_real_mm": 2.898859628178735,
+      "paraxial_focus_offset_mm": -0.004748331915813944,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.737809346943495,
+          "tangential": 0.7378093469434949
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7603086522882865,
+          "tangential": 0.7252132622987866
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7671302728910083,
+          "tangential": 0.6545705279439749
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6806118483738398,
+          "tangential": 0.5407439297493016
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (non-finite optical result (invalid ray or system)); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.588": {
+      "elapsed_s": 0.2941530999960378,
+      "merit": 272.37583372154353,
+      "efl_mm": 5.538745271767872,
+      "f_number": 1.8562823827482906,
+      "image_height_real_mm": 2.898859628178735,
+      "paraxial_focus_offset_mm": -0.004748331915813944,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.737809346943495,
+          "tangential": 0.7378093469434949
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7603086522882865,
+          "tangential": 0.7252132622987866
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7671302728910083,
+          "tangential": 0.6545705279439749
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6806118483738398,
+          "tangential": 0.5407439297493016
+        }
+      ]
+    }
+  },
+  {
+    "id": "4e404a48bdf04858",
+    "name": "7P EP4148478B1 Emb2 optimized (A4+conic)",
+    "engine_0.55": {
+      "elapsed_s": 9.03429199999664,
+      "merit": 1271.8541506091947,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.7022376218447444,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8380977315451017,
+          "tangential": 0.8380977315451015
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5388340515542664,
+          "tangential": 0.5092343050251122
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.41416421437374384,
+          "tangential": 0.4153982323753208
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.06770726955913997,
+          "tangential": 0.18677429063595768
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (non-finite optical result (invalid ray or system)); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.55": {
+      "elapsed_s": 0.2763520999578759,
+      "merit": 1271.8541506091947,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.7022376218447444,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8380977315451017,
+          "tangential": 0.8380977315451015
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5388340515542664,
+          "tangential": 0.5092343050251122
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.41416421437374384,
+          "tangential": 0.4153982323753208
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.06770726955913997,
+          "tangential": 0.18677429063595768
+        }
+      ]
+    },
+    "engine_0.588": {
+      "elapsed_s": 9.22226079995744,
+      "merit": 1167.9385189679367,
+      "efl_mm": 5.519712983481712,
+      "f_number": 1.849903807869777,
+      "image_height_real_mm": 2.702676180168659,
+      "paraxial_focus_offset_mm": -0.018694444620021396,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8161572975987103,
+          "tangential": 0.8161572975987105
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5541582907659522,
+          "tangential": 0.5070356806072841
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.43117876578297265,
+          "tangential": 0.43290395936291765
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.11979752191636585,
+          "tangential": 0.19541236477168153
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (non-finite optical result (invalid ray or system)); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.588": {
+      "elapsed_s": 0.21482829994056374,
+      "merit": 1167.9385189679367,
+      "efl_mm": 5.519712983481712,
+      "f_number": 1.849903807869777,
+      "image_height_real_mm": 2.702676180168659,
+      "paraxial_focus_offset_mm": -0.018694444620021396,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8161572975987103,
+          "tangential": 0.8161572975987105
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5541582907659522,
+          "tangential": 0.5070356806072841
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.43117876578297265,
+          "tangential": 0.43290395936291765
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.11979752191636585,
+          "tangential": 0.19541236477168153
+        }
+      ]
+    }
+  },
+  {
+    "id": "7p-seed",
+    "name": "7P mobile · synthetic seed",
+    "engine_0.55": {
+      "elapsed_s": 0.481107100029476,
+      "merit": 4470.770065917198,
+      "efl_mm": 5.494697307928155,
+      "f_number": 1.8482163672121978,
+      "image_height_real_mm": 4.572067770815064,
+      "paraxial_focus_offset_mm": -0.003927601793195357,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.06454036171289497,
+          "tangential": 0.06454036171289572
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.03655556567223428,
+          "tangential": 0.01643323534435426
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.02825144619473009,
+          "tangential": 0.038169923125326535
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.017021238725336636,
+          "tangential": 0.09871989209882791
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (rms_spot_size encountered a NaN ray intersection on surface 15. This typically indicates total internal reflection or a vignetted ray. Use nan_policy='omit' to compute the RMS from); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 0.7, 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.55": {
+      "elapsed_s": 0.08448800002224743,
+      "merit": 4470.770065917198,
+      "efl_mm": 5.494697307928155,
+      "f_number": 1.8482163672121978,
+      "image_height_real_mm": 4.572067770815064,
+      "paraxial_focus_offset_mm": -0.003927601793195357,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.06454036171289497,
+          "tangential": 0.06454036171289572
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.03655556567223428,
+          "tangential": 0.01643323534435426
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.02825144619473009,
+          "tangential": 0.038169923125326535
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.017021238725336636,
+          "tangential": 0.09871989209882791
+        }
+      ]
+    },
+    "engine_0.588": {
+      "elapsed_s": 0.4863429000834003,
+      "merit": 4512.539795406916,
+      "efl_mm": 5.499012744659889,
+      "f_number": 1.849667923203781,
+      "image_height_real_mm": 4.566769094870405,
+      "paraxial_focus_offset_mm": -0.0008064910769875112,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.06231551304393622,
+          "tangential": 0.06231551304393691
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.04398644253181958,
+          "tangential": 0.031751077854642394
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.023590847369248456,
+          "tangential": 0.05327577997387788
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.024044006861852183,
+          "tangential": 0.02512549115253317
+        }
+      ],
+      "notes": [
+        "Optiland ray trace failed (rms_spot_size encountered a NaN ray intersection on surface 15. This typically indicates total internal reflection or a vignetted ray. Use nan_policy='omit' to compute the RMS from); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.",
+        "Batched fallback: spot RMS uses valid rays only; invalid ray intersections/TIR ignored for field 0.7, 1.0.",
+        "Batched differentiable even-asphere fallback used (valid rays / aperture-clipped intensity); not production validation."
+      ]
+    },
+    "batched_0.588": {
+      "elapsed_s": 0.08140799996908754,
+      "merit": 4512.539795406916,
+      "efl_mm": 5.499012744659889,
+      "f_number": 1.849667923203781,
+      "image_height_real_mm": 4.566769094870405,
+      "paraxial_focus_offset_mm": -0.0008064910769875112,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.06231551304393622,
+          "tangential": 0.06231551304393691
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.04398644253181958,
+          "tangential": 0.031751077854642394
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.023590847369248456,
+          "tangential": 0.05327577997387788
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.024044006861852183,
+          "tangential": 0.02512549115253317
+        }
+      ]
+    }
+  }
+]

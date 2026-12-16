@@ -1,0 +1,289 @@
+{
+  "parent_id": "97fd55668584498e",
+  "tag": "starts512-lbfgs3-97fd-conic",
+  "weight": 1.0,
+  "variables": [
+    {
+      "surface": 1,
+      "parameter": "curvature",
+      "min": 0.3858901441160143,
+      "max": 0.4858901441160143
+    },
+    {
+      "surface": 2,
+      "parameter": "curvature",
+      "min": 0.06871005268608858,
+      "max": 0.16871005268608857
+    },
+    {
+      "surface": 3,
+      "parameter": "curvature",
+      "min": 0.012138208424632917,
+      "max": 0.11213820842463293
+    },
+    {
+      "surface": 4,
+      "parameter": "curvature",
+      "min": 0.10635864128662385,
+      "max": 0.20635864128662385
+    },
+    {
+      "surface": 5,
+      "parameter": "curvature",
+      "min": 0.045334841311823235,
+      "max": 0.14533484131182323
+    },
+    {
+      "surface": 6,
+      "parameter": "curvature",
+      "min": 0.05434774385435233,
+      "max": 0.15434774385435235
+    },
+    {
+      "surface": 7,
+      "parameter": "curvature",
+      "min": 0.018729125559206597,
+      "max": 0.1187291255592066
+    },
+    {
+      "surface": 8,
+      "parameter": "curvature",
+      "min": 0.0037985553933023303,
+      "max": 0.10379855539330234
+    },
+    {
+      "surface": 9,
+      "parameter": "curvature",
+      "min": -0.18321874599081572,
+      "max": -0.0832187459908157
+    },
+    {
+      "surface": 10,
+      "parameter": "curvature",
+      "min": -0.48172314831217505,
+      "max": -0.3817231483121751
+    },
+    {
+      "surface": 11,
+      "parameter": "curvature",
+      "min": 0.17242473917874013,
+      "max": 0.2724247391787401
+    },
+    {
+      "surface": 12,
+      "parameter": "curvature",
+      "min": 0.225553117305555,
+      "max": 0.325553117305555
+    },
+    {
+      "surface": 13,
+      "parameter": "curvature",
+      "min": -0.2323332487699301,
+      "max": -0.13233324876993008
+    },
+    {
+      "surface": 14,
+      "parameter": "curvature",
+      "min": 0.19727581643168285,
+      "max": 0.2972758164316829
+    },
+    {
+      "surface": 1,
+      "parameter": "conic",
+      "min": -0.46555888674076723,
+      "max": 0.5344411132592328
+    },
+    {
+      "surface": 2,
+      "parameter": "conic",
+      "min": -4.072568961492496,
+      "max": -3.072568961492496
+    },
+    {
+      "surface": 3,
+      "parameter": "conic",
+      "min": 92.90266005640686,
+      "max": 93.90266005640686
+    },
+    {
+      "surface": 4,
+      "parameter": "conic",
+      "min": 7.161994914623391,
+      "max": 8.161994914623392
+    },
+    {
+      "surface": 5,
+      "parameter": "conic",
+      "min": -89.74632978918156,
+      "max": -88.74632978918156
+    },
+    {
+      "surface": 6,
+      "parameter": "conic",
+      "min": -99.50290739096536,
+      "max": -98.50290739096536
+    },
+    {
+      "surface": 7,
+      "parameter": "conic",
+      "min": -6.169506708364293,
+      "max": -5.169506708364293
+    },
+    {
+      "surface": 8,
+      "parameter": "conic",
+      "min": -7.768008820626193,
+      "max": -6.768008820626193
+    },
+    {
+      "surface": 9,
+      "parameter": "conic",
+      "min": -47.65190813408751,
+      "max": -46.65190813408751
+    },
+    {
+      "surface": 10,
+      "parameter": "conic",
+      "min": -11.98950455364251,
+      "max": -10.98950455364251
+    },
+    {
+      "surface": 11,
+      "parameter": "conic",
+      "min": -0.46773355528585775,
+      "max": 0.5322664447141423
+    },
+    {
+      "surface": 12,
+      "parameter": "conic",
+      "min": -0.6031472123477655,
+      "max": 0.3968527876522345
+    },
+    {
+      "surface": 1,
+      "parameter": "A4",
+      "min": -0.0017018783109301605,
+      "max": -0.0007293764189700687
+    },
+    {
+      "surface": 1,
+      "parameter": "A6",
+      "min": 0.0012189510467890312,
+      "max": 0.0028442191091744068
+    },
+    {
+      "surface": 2,
+      "parameter": "A4",
+      "min": -0.02372981148772209,
+      "max": -0.010169919209023751
+    },
+    {
+      "surface": 2,
+      "parameter": "A6",
+      "min": 0.0019161986310522803,
+      "max": 0.0044711301391219885
+    },
+    {
+      "surface": 7,
+      "parameter": "A4",
+      "min": -0.20089303249641238,
+      "max": -0.08609701392703388
+    },
+    {
+      "surface": 7,
+      "parameter": "A6",
+      "min": 0.07903001940339796,
+      "max": 0.18440337860792858
+    },
+    {
+      "surface": 8,
+      "parameter": "A4",
+      "min": -0.12363675521295842,
+      "max": -0.05298718080555361
+    },
+    {
+      "surface": 8,
+      "parameter": "A6",
+      "min": 0.03345708492079487,
+      "max": 0.07806653148185469
+    },
+    {
+      "surface": 13,
+      "parameter": "A4",
+      "min": -0.127024298773328,
+      "max": -0.05443898518856914
+    },
+    {
+      "surface": 13,
+      "parameter": "A6",
+      "min": 0.042943316878054,
+      "max": 0.10020107271545933
+    },
+    {
+      "surface": 14,
+      "parameter": "A4",
+      "min": -0.11859385321476348,
+      "max": -0.050825937092041494
+    },
+    {
+      "surface": 14,
+      "parameter": "A6",
+      "min": 0.036798348057466804,
+      "max": 0.08586281213408921
+    },
+    {
+      "surface": 13,
+      "parameter": "conic",
+      "min": -1.1647500535057924,
+      "max": -0.16475005350579242
+    },
+    {
+      "surface": 14,
+      "parameter": "conic",
+      "min": -15.628735886407041,
+      "max": -14.628735886407041
+    }
+  ],
+  "geometry": {
+    "ttl_mm": 6.641738808116945,
+    "min_gap_mm": 0.02453222116735798,
+    "valid": true
+  },
+  "final_merit": 12.638955550316213,
+  "final_model_ih": {
+    "image_height_real_mm": 5.16792892152345,
+    "chief_ray_valid": true
+  },
+  "final_metrics": {
+    "efl_mm": 5.526167527371213,
+    "f_number": 1.8520670155139032,
+    "paraxial_focus_offset_mm": -0.014990284955998983,
+    "mtf": [
+      {
+        "field": 0.0,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.8122246907214543,
+        "tangential": 0.8122246907214543
+      },
+      {
+        "field": 0.3,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7885547652867116,
+        "tangential": 0.7628534330835256
+      },
+      {
+        "field": 0.5,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.7402624591873573,
+        "tangential": 0.6641606795097539
+      },
+      {
+        "field": 0.8,
+        "frequency_lp_mm": 125.0,
+        "sagittal": 0.6561257692418487,
+        "tangential": 0.5772753209869146
+      }
+    ]
+  },
+  "candidate_path": "C:\\Projects\\dsh-optical-design-v0.1.0\\dsh-optical-design\\experiments\\starts512\\runs\\starts512-lbfgs3-97fd-conic.lens.json"
+}

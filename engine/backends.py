@@ -64,30 +64,43 @@ class OptilandBackend(OpticalBackend):
         o.ray_tracer.set_aiming(settings.get('ray_aiming','robust'),max_iter=50,tol=1e-6)
         return o
     def analyze(self,lens,settings,mode,mtf_fields=None):
-        o=self.build(lens,settings)
-        from optiland.optimization.operand.ray import RayOperand
-        image=len(lens['surfaces'])+1
-        out={'efl_mm':scalar(o.paraxial.f2()),'f_number':scalar(o.paraxial.FNO()),'ttl_mm':geometry(lens)['ttl_mm'],
-          'paraxial_focus_offset_mm':scalar(o.paraxial.F2()),'image_height_real_mm':None,'mtf':[], 'notes':[]}
-        # Fixed image surface: no autofocus / focus solve behind user's back.
-        if mode in ('spot','mtf'):
-            # RayOperand expects a numeric wavelength in microns, not 'primary'.
-            wl=settings['wavelength_um']
-            out['image_height_real_mm']=abs(scalar(RayOperand.y_intercept(o,image,0,1,0,0,wl)))
-            out['spot_um']=[{'field':f,'rms_um':1000*scalar(RayOperand.rms_spot_size(o,image,0,f,5,wl,nan_policy='raise'))} for f in (0,.3,.5,.7,1)]
-        if mode=='mtf':
-            from optiland.mtf import SampledMTF
-            freq=125/settings['pixel_pitch_um']; freqs=[freq] if not settings['curve'] else sorted(set([0.,freq/2,freq,2*freq,3*freq,4*freq]))
-            field_list=(0,.3) if mtf_fields is None else list(dict.fromkeys([0.,.3,*[float(f) for f in mtf_fields]]))
-            for f in field_list:
-                mtf=SampledMTF(o,field=(0,f),wavelength='primary',num_rays=settings['pupil_grid'])
-                vals=mtf.calculate_mtf([(x,0) for x in freqs]+[(0,x) for x in freqs])
-                for i,x in enumerate(freqs):
-                    s,t=scalar(vals[i]),scalar(vals[i+len(freqs)])
-                    if not (0<=s<=1.00001 and 0<=t<=1.00001): raise ValueError('MTF outside physical range')
-                    out['mtf'].append({'field':f,'frequency_lp_mm':x,'sagittal':s,'tangential':t})
-            out['notes'].append('Monochromatic sampled scalar MTF; ignores shifted pupil amplitude variation. Not production validation.')
-        return out
+        try:
+            o=self.build(lens,settings)
+            from optiland.optimization.operand.ray import RayOperand
+            image=len(lens['surfaces'])+1
+            out={'efl_mm':scalar(o.paraxial.f2()),'f_number':scalar(o.paraxial.FNO()),'ttl_mm':geometry(lens)['ttl_mm'],
+              'paraxial_focus_offset_mm':scalar(o.paraxial.F2()),'image_height_real_mm':None,'mtf':[], 'notes':[]}
+            # Fixed image surface: no autofocus / focus solve behind user's back.
+            if mode in ('spot','mtf'):
+                # RayOperand expects a numeric wavelength in microns, not 'primary'.
+                wl=settings['wavelength_um']
+                out['image_height_real_mm']=abs(scalar(RayOperand.y_intercept(o,image,0,1,0,0,wl)))
+                out['spot_um']=[{'field':f,'rms_um':1000*scalar(RayOperand.rms_spot_size(o,image,0,f,5,wl,nan_policy='raise'))} for f in (0,.3,.5,.7,1)]
+            if mode=='mtf':
+                from optiland.mtf import SampledMTF
+                freq=125/settings['pixel_pitch_um']; freqs=[freq] if not settings['curve'] else sorted(set([0.,freq/2,freq,2*freq,3*freq,4*freq]))
+                field_list=(0,.3) if mtf_fields is None else list(dict.fromkeys([0.,.3,*[float(f) for f in mtf_fields]]))
+                for f in field_list:
+                    mtf=SampledMTF(o,field=(0,f),wavelength='primary',num_rays=settings['pupil_grid'])
+                    vals=mtf.calculate_mtf([(x,0) for x in freqs]+[(0,x) for x in freqs])
+                    for i,x in enumerate(freqs):
+                        s,t=scalar(vals[i]),scalar(vals[i+len(freqs)])
+                        if not (0<=s<=1.00001 and 0<=t<=1.00001): raise ValueError('MTF outside physical range')
+                        out['mtf'].append({'field':f,'frequency_lp_mm':x,'sagittal':s,'tangential':t})
+                out['notes'].append('Monochromatic sampled scalar MTF; ignores shifted pupil amplitude variation. Not production validation.')
+            return out
+        except Exception as e:
+            msg=str(e)
+            ray_failure=any(tok in msg.lower() for tok in ('nan ray','non-finite','no valid ray','invalid ray','nan intersection','total internal reflection'))
+            if mode in ('spot','mtf') and ray_failure:
+                try:
+                    from ad import batched_analyze
+                    out=batched_analyze(lens,settings,mode,mtf_fields)
+                except Exception as e2:
+                    raise ValueError(msg+'; batched fallback failed: '+str(e2)) from e
+                out.setdefault('notes',[]).insert(0,'Optiland ray trace failed ('+msg[:180]+'); used batched differentiable even-asphere fallback with valid-ray/pupil-intensity metrics.')
+                return out
+            raise
 
 BACKENDS={'optiland':OptilandBackend(),'paraxial':ParaxialBackend()}
 def availability():

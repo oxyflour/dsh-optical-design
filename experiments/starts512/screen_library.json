@@ -1,0 +1,816 @@
+{
+  "target": "7p-target.json",
+  "settings": {
+    "device": "cuda",
+    "pixel_pitch_um": 1.0,
+    "wavelength_um": 0.55,
+    "pupil_grid": 32,
+    "curve": false,
+    "ray_aiming": "robust"
+  },
+  "elapsed_s": 16.01181749999523,
+  "designs": [
+    {
+      "id": "eea0879f2bab4381",
+      "name": "7P EP5 deep seed / LBFGS off-axis asphere polish",
+      "tag": "lbfgs-mtf-polish3 merit=242.82 parent=f75e63c5b8204b29",
+      "created": "2026-12-15T18:07:04.955773+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.030591855833351,
+      "ttl_mm": 6.640332841905874,
+      "merit": 242.8210454662293,
+      "efl_mm": 5.52035540474152,
+      "f_number": 1.850119112096343,
+      "image_height_real_mm": 2.898692335022406,
+      "paraxial_focus_offset_mm": -0.014492122818186256,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.818450477181534,
+          "tangential": 0.818450477181534
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7748186216567166,
+          "tangential": 0.7616490301004832
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7480907842345953,
+          "tangential": 0.6800097889572605
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6542650839605225,
+          "tangential": 0.5548982049069741
+        }
+      ]
+    },
+    {
+      "id": "f75e63c5b8204b29",
+      "name": "7P EP5 deep seed / LBFGS mtf polish 2",
+      "tag": "lbfgs-mtf-polish2 merit=242.83 parent=b3ac1a9665d34450",
+      "created": "2026-12-15T17:37:55.071985+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.030591688229593128,
+      "ttl_mm": 6.640332841905874,
+      "merit": 242.83272275460143,
+      "efl_mm": 5.520355411603794,
+      "f_number": 1.8501191143961992,
+      "image_height_real_mm": 2.8986584674532,
+      "paraxial_focus_offset_mm": -0.014492119021713564,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8184507707216849,
+          "tangential": 0.8184507707216849
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7748194943306941,
+          "tangential": 0.7616484956130838
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7480921411327971,
+          "tangential": 0.6800082686383062
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6535678121636144,
+          "tangential": 0.5549182488305623
+        }
+      ]
+    },
+    {
+      "id": "b3ac1a9665d34450",
+      "name": "7P EP5 deep seed / LBFGS mtf polish",
+      "tag": "lbfgs-mtf-polish merit=242.89 parent=eb268d80ee424830",
+      "created": "2026-12-15T17:28:43.269370+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.030591189319941092,
+      "ttl_mm": 6.640332839040037,
+      "merit": 242.89344795409016,
+      "efl_mm": 5.520357071556293,
+      "f_number": 1.8501196707208594,
+      "image_height_real_mm": 2.8984448285965456,
+      "paraxial_focus_offset_mm": -0.01449120272294261,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8184353399132357,
+          "tangential": 0.8184353399132358
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7748124225163691,
+          "tangential": 0.7616482033374173
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7480773561986799,
+          "tangential": 0.6799998981634031
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6511829999335912,
+          "tangential": 0.555022869142032
+        }
+      ]
+    },
+    {
+      "id": "eb268d80ee424830",
+      "name": "7P EP5 deep seed / GPU AD round7 mtf-only 680x120",
+      "tag": "gpu-ad-round7 b680x120 lr2e-5 merit=254.94 parent=8db6a0c9fba94da6",
+      "created": "2026-12-15T17:13:47.941893+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.031464333482328244,
+      "ttl_mm": 6.640683014275207,
+      "merit": 254.9404861430632,
+      "efl_mm": 5.508241010009321,
+      "f_number": 1.846059034151675,
+      "image_height_real_mm": 2.886040019672633,
+      "paraxial_focus_offset_mm": -0.0199964752461084,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8286449548845064,
+          "tangential": 0.8286449548845064
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7678681005898811,
+          "tangential": 0.7537159998677255
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7314199098647222,
+          "tangential": 0.6681494752916155
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6382004926004867,
+          "tangential": 0.5273993315169495
+        }
+      ]
+    },
+    {
+      "id": "8db6a0c9fba94da6",
+      "name": "7P EP5 deep seed / GPU AD round4 680x80 mtf",
+      "tag": "gpu-ad-round4 b680x80 merit=255.30 parent=3b8c5b59058b4788",
+      "created": "2026-12-15T15:55:48.290309+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.030084832239649417,
+      "ttl_mm": 6.640815134402829,
+      "merit": 255.29722089241827,
+      "efl_mm": 5.510388500051835,
+      "f_number": 1.846778754546358,
+      "image_height_real_mm": 2.908003402576231,
+      "paraxial_focus_offset_mm": -0.019237150835455286,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.825777640147479,
+          "tangential": 0.825777640147479
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7705014078560428,
+          "tangential": 0.7525409775457828
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7336736094349422,
+          "tangential": 0.672880704854199
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.645036572933764,
+          "tangential": 0.5096689198181622
+        }
+      ]
+    },
+    {
+      "id": "3b8c5b59058b4788",
+      "name": "7P EP5 deep seed / GPU AD round2 680x80 mtf",
+      "tag": "gpu-ad-round2 b680x80 merit=258.51 parent=a183d1c5818c404f",
+      "created": "2026-12-15T15:46:33.038963+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.030772913296395865,
+      "ttl_mm": 6.641738802675556,
+      "merit": 258.5127030784442,
+      "efl_mm": 5.505972218609264,
+      "f_number": 1.8452986602223078,
+      "image_height_real_mm": 2.8915698577869247,
+      "paraxial_focus_offset_mm": -0.021018307798006508,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.831659314611286,
+          "tangential": 0.831659314611286
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.762619353303438,
+          "tangential": 0.7497051863830582
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.7247924866772457,
+          "tangential": 0.6681509982678999
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.6232029749162674,
+          "tangential": 0.5173490895005264
+        }
+      ]
+    },
+    {
+      "id": "a183d1c5818c404f",
+      "name": "7P EP5 deep seed / GPU AD 640x60 mtf",
+      "tag": "gpu-ad-bigbatch b640x60 merit=845.07 parent=03974795be9a4935",
+      "created": "2026-12-15T15:40:47.703851+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.042009603876598134,
+      "ttl_mm": 6.641738802675556,
+      "merit": 845.0712987343536,
+      "efl_mm": 5.502422539356904,
+      "f_number": 1.8441090032264988,
+      "image_height_real_mm": 2.7128739427135042,
+      "paraxial_focus_offset_mm": -0.024147877129193415,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8220419110948413,
+          "tangential": 0.8220419110948413
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7638494329208565,
+          "tangential": 0.696506522974568
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.6890665725792358,
+          "tangential": 0.691401355782631
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.14938643887456654,
+          "tangential": 0.16111941601429192
+        }
+      ]
+    },
+    {
+      "id": "fe3da64ecea444f6",
+      "name": "7P EP4148478B1 Emb5 liveopt+beamap deep A4-A16 + coordinate curv/thick/conic (550nm)",
+      "tag": "search-deep-ep5-coord",
+      "created": "2026-12-15T01:20:47.828510+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.020000123653285462,
+      "ttl_mm": 6.640730008963966,
+      "merit": 1132.2684395745373,
+      "efl_mm": 5.496525294558722,
+      "f_number": 1.842132571545949,
+      "image_height_real_mm": 2.725797300045793,
+      "paraxial_focus_offset_mm": -0.025666802263792313,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8376338756097527,
+          "tangential": 0.8376338756097527
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7350651146373345,
+          "tangential": 0.6618070485677853
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.6935975061063832,
+          "tangential": 0.7471521749144273
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.014033217639534594,
+          "tangential": 0.0730798475841626
+        }
+      ]
+    },
+    {
+      "id": "c927175b14ce4f8e",
+      "name": "7P EP4148478B1 Emb5 liveopt+beamap deep A4-A16 (550nm)",
+      "tag": "search-deep-ep5-asp16",
+      "created": "2026-12-15T00:54:43.264496+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.020000123653285462,
+      "ttl_mm": 6.640730008963966,
+      "merit": 1120.7894941053248,
+      "efl_mm": 5.501797152504376,
+      "f_number": 1.8438994079951263,
+      "image_height_real_mm": 2.7085821708574396,
+      "paraxial_focus_offset_mm": -0.024893404262952223,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8349107642942183,
+          "tangential": 0.8349107642942183
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7335671326829848,
+          "tangential": 0.6544097802756645
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.6950531183257422,
+          "tangential": 0.7374409634235968
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.0059383075716811845,
+          "tangential": 0.09586778261108614
+        }
+      ]
+    },
+    {
+      "id": "421c95467ae64df1",
+      "name": "7P EP4148478B1 Emb5 liveopt + stop/aperture beam-sized",
+      "tag": "search-stop-ep5-liveopt-beamap",
+      "created": "2026-12-14T18:30:41.748123+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.020000123653285462,
+      "ttl_mm": 6.640730008963966,
+      "merit": 1109.7616903444134,
+      "efl_mm": 5.501797152504376,
+      "f_number": 1.8438994079951263,
+      "image_height_real_mm": 2.708462273550975,
+      "paraxial_focus_offset_mm": -0.024893404262952223,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8354782789940313,
+          "tangential": 0.8354782789940312
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7343974908972551,
+          "tangential": 0.6568236127324811
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.696155011835886,
+          "tangential": 0.7300442241221885
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.010170481728043244,
+          "tangential": 0.09909852340322754
+        }
+      ]
+    },
+    {
+      "id": "c41962765d714a7d",
+      "name": "7P EP4148478B1 Emb2 opt2 + stop/aperture beam-sized",
+      "tag": "search-stop-ep2-opt2-beamap",
+      "created": "2026-12-14T18:08:43.756690+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.020000089545471472,
+      "ttl_mm": 6.528566681810896,
+      "merit": 1433.3544351338091,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.7022376219162103,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8380977315445945,
+          "tangential": 0.8380977315445944
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5388340515548875,
+          "tangential": 0.5092343050244978
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.4189393417442591,
+          "tangential": 0.4177787274966847
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.02591524287588544,
+          "tangential": 0.0922125622101
+        }
+      ]
+    },
+    {
+      "id": "03974795be9a4935",
+      "name": "7P EP4148478B1 Emb5 live-MTF opt",
+      "tag": "search-ep-emb5-liveopt-v2",
+      "created": "2026-12-14T17:56:32.904528+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.04076967467158199,
+      "ttl_mm": 6.640730008963966,
+      "merit": 956.5397213289928,
+      "efl_mm": 5.501797152504376,
+      "f_number": 1.8438994079951263,
+      "image_height_real_mm": 2.708462273550975,
+      "paraxial_focus_offset_mm": -0.024893404262952223,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8354782789940313,
+          "tangential": 0.8354782789940312
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7343974908972551,
+          "tangential": 0.6568236127324811
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.69929751602778,
+          "tangential": 0.746510705351611
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.1002092000940934,
+          "tangential": 0.1254316244756368
+        }
+      ]
+    },
+    {
+      "id": "d9b7db1f589d42f8",
+      "name": "7P EP4148478B1 Emb5 live-MTF opt",
+      "tag": "search-ep-emb5-liveopt",
+      "created": "2026-12-14T17:55:04.661055+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.04076967467158199,
+      "ttl_mm": 6.640730008963966,
+      "merit": 956.5397213289928,
+      "efl_mm": 5.501797152504376,
+      "f_number": 1.8438994079951263,
+      "image_height_real_mm": 2.708462273550975,
+      "paraxial_focus_offset_mm": -0.024893404262952223,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8354782789940313,
+          "tangential": 0.8354782789940312
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.7343974908972551,
+          "tangential": 0.6568236127324811
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.69929751602778,
+          "tangential": 0.746510705351611
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.1002092000940934,
+          "tangential": 0.1254316244756368
+        }
+      ]
+    },
+    {
+      "id": "55148a548e964705",
+      "name": "7P EP2-opt2 + A4/A6/A8 (S1,S2,S7,S8,S14), 550 nm research seed",
+      "tag": "search-opt-ep2opt2-wl550-mtf",
+      "created": "2026-12-14T17:50:08.976361+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.06296329525153255,
+      "ttl_mm": 6.528566681810896,
+      "merit": 1312.2350850623507,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.7020338360114233,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8316193637119652,
+          "tangential": 0.8316193637119652
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5746180176948158,
+          "tangential": 0.5119770647970151
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.4247777627410569,
+          "tangential": 0.4217069257974679
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.05612458363308829,
+          "tangential": 0.13578544633771922
+        }
+      ]
+    },
+    {
+      "id": "a19954a755cf4ae8",
+      "name": "7P patent seed · CN114721126A Emb2 adapted",
+      "tag": "search-web-cn114721126a-emb2",
+      "created": "2026-12-14T17:43:58.298780+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.09291396454192391,
+      "ttl_mm": 6.736322935459251,
+      "error": "ValueError: batched analyze: no valid rays for spot field 1.0"
+    },
+    {
+      "id": "4e404a48bdf04858",
+      "name": "7P EP4148478B1 Emb2 optimized (A4+conic)",
+      "tag": "search-ep-emb2-opt2",
+      "created": "2026-12-14T17:21:56.393124+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.06296329525153255,
+      "ttl_mm": 6.528566681810896,
+      "merit": 1271.8541502292937,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.7022376219162103,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8380977315445945,
+          "tangential": 0.8380977315445944
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.5388340515548875,
+          "tangential": 0.5092343050244978
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.4141642143748524,
+          "tangential": 0.41539823237599943
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.06770726961208148,
+          "tangential": 0.18677429091498624
+        }
+      ]
+    },
+    {
+      "id": "e8761bc3121f4bef",
+      "name": "7P EP4148478B1 Emb5 anchor-adapted",
+      "tag": "search-ep-anchor-emb5",
+      "created": "2026-12-14T17:14:48.957908+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.0639539392895232,
+      "ttl_mm": 6.633814527500939,
+      "merit": 2086.4510109429175,
+      "efl_mm": 5.496067725744043,
+      "f_number": 1.8419792196787101,
+      "image_height_real_mm": 2.6837495411223773,
+      "paraxial_focus_offset_mm": -0.024867480926890125,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.6834044807098948,
+          "tangential": 0.6834044807098948
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.4545237711577719,
+          "tangential": 0.3273403305925965
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.16855402601157102,
+          "tangential": 0.12438789953558288
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.11623450045859081,
+          "tangential": 0.1047552105538248
+        }
+      ]
+    },
+    {
+      "id": "b3b9335b73484137",
+      "name": "7P EP4148478B1 Emb2 anchor-adapted",
+      "tag": "search-ep-anchor-emb2",
+      "created": "2026-12-14T17:14:48.148225+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.056928683454297024,
+      "ttl_mm": 6.528566681810896,
+      "merit": 2187.8229300075795,
+      "efl_mm": 5.511140152103966,
+      "f_number": 1.8470306669189018,
+      "image_height_real_mm": 2.668174854603205,
+      "paraxial_focus_offset_mm": -0.023555171769291335,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.7131504672215927,
+          "tangential": 0.7131504672215927
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.3493980715909367,
+          "tangential": 0.27366918822957437
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.16136698249943612,
+          "tangential": 0.19363397251499354
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.08879593686140355,
+          "tangential": 0.09682024021895423
+        }
+      ]
+    },
+    {
+      "id": "a5023000a3734285",
+      "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+      "tag": "search-us-ex3-field08",
+      "created": "2026-12-14T17:13:00.359230+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.02001409437264895,
+      "ttl_mm": 6.1959526249176005,
+      "merit": 89820.48358275885,
+      "efl_mm": 5.518869219823102,
+      "f_number": 1.8496210247595546,
+      "image_height_real_mm": 49.7263035339159,
+      "paraxial_focus_offset_mm": -0.024026476975194458,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8235223533203916,
+          "tangential": 0.8235223533203916
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.6028950680707607,
+          "tangential": 0.24369032129485807
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.2491162727996008,
+          "tangential": 0.15993732126520935
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.11260728672517621,
+          "tangential": 0.1871577804824259
+        }
+      ]
+    },
+    {
+      "id": "e917395ef30c45ba",
+      "name": "US11635587B2 Ex3 adapted f=5.52 (field08, stop@L1)",
+      "tag": "search-us-ex3-field08",
+      "created": "2026-12-14T17:12:56.911017+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.02001409437264895,
+      "ttl_mm": 6.1959526249176005,
+      "merit": 89820.48358275885,
+      "efl_mm": 5.518869219823102,
+      "f_number": 1.8496210247595546,
+      "image_height_real_mm": 49.7263035339159,
+      "paraxial_focus_offset_mm": -0.024026476975194458,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.8235223533203916,
+          "tangential": 0.8235223533203916
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.6028950680707607,
+          "tangential": 0.24369032129485807
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.2491162727996008,
+          "tangential": 0.15993732126520935
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.11260728672517621,
+          "tangential": 0.1871577804824259
+        }
+      ]
+    },
+    {
+      "id": "843bae989cff4ce6",
+      "name": "7P patent seed · EP4148478B1 Emb2 adapted",
+      "tag": "patent-example-ep4148478b1-emb2",
+      "created": "2026-12-14T16:31:28.625901+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.07620608852647406,
+      "ttl_mm": 6.528566681810896,
+      "merit": 3813.26167084874,
+      "efl_mm": 5.51114015210397,
+      "f_number": 1.8470306669189032,
+      "image_height_real_mm": 2.6681748547864674,
+      "paraxial_focus_offset_mm": -0.02355517176928921,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.7131504672214249,
+          "tangential": 0.7131504672214246
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        }
+      ]
+    },
+    {
+      "id": "ef0e066e073b442e",
+      "name": "7P patent seed · US11635587B2 Ex1 scaled",
+      "tag": "patent-example-us11635587b2-ex1",
+      "created": "2026-12-14T16:24:45.687324+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.03439257215097149,
+      "ttl_mm": 6.114943572621034,
+      "merit": 250087.26867210076,
+      "efl_mm": 5.5117071334820915,
+      "f_number": 1.847220687851788,
+      "image_height_real_mm": 79.64255220188092,
+      "paraxial_focus_offset_mm": -0.024742454098762114,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.7398489119689176,
+          "tangential": 0.7398489119689176
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.0,
+          "tangential": 0.0
+        }
+      ]
+    },
+    {
+      "id": "7p-seed",
+      "name": "7P mobile · synthetic seed",
+      "tag": "synthetic-seed",
+      "created": "2026-12-14T14:59:53.809104+00:00",
+      "geometry_valid": true,
+      "min_gap_mm": 0.0550000015625,
+      "ttl_mm": 7.0,
+      "merit": 4470.770065918285,
+      "efl_mm": 5.494697307928155,
+      "f_number": 1.8482163672121976,
+      "image_height_real_mm": 4.572067770815064,
+      "paraxial_focus_offset_mm": -0.003927601793195357,
+      "mtf": [
+        {
+          "field": 0.0,
+          "sagittal": 0.06454036171288571,
+          "tangential": 0.06454036171288648
+        },
+        {
+          "field": 0.3,
+          "sagittal": 0.0365555656723655,
+          "tangential": 0.016433235344260968
+        },
+        {
+          "field": 0.5,
+          "sagittal": 0.02825144619485062,
+          "tangential": 0.03816992312440019
+        },
+        {
+          "field": 0.8,
+          "sagittal": 0.017021238725428215,
+          "tangential": 0.09871989209880608
+        }
+      ]
+    }
+  ]
+}
