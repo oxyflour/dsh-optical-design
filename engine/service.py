@@ -6,18 +6,33 @@ from model import validate,patch,geometry,canonical,digest
 from store import Store
 from backends import analyze,availability,settings_normalize
 from optimize import optimize
+from gaps import build_gap
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 TARGET=json.loads((ROOT/'examples/7p-target.json').read_text(encoding='utf8'))
 LOCK=threading.Lock()
 class App:
     def __init__(self,db):
         self.store=Store(db);self.store.seed(json.loads((ROOT/'examples/7p-seed.json').read_text(encoding='utf8')))
+    def gap(self,id):
+        d=self.store.get(id)
+        return {**build_gap(d['lens'],TARGET,self.store.runs(id)),'design_id':id,'name':d['name']}
+    def with_gaps(self,rows):
+        out=[]
+        for row in rows:
+            try:
+                d=self.store.get(row['id'])
+                row={**row,'gap':build_gap(d['lens'],TARGET,self.store.runs(row['id']))['summary']}
+            except Exception:
+                row={**row,'gap':None}
+            out.append(row)
+        return out
     def call(self,op,p):
         s=self.store
         if op=='info':return {'target':TARGET,'backends':availability(),'database':s.path,'version':'0.1.0'}
-        if op=='list':return s.list(str(p.get('query','')))
-        if op=='search':return s.search(TARGET,max(1,min(100,int(p.get('limit',10)))))
+        if op=='list':return self.with_gaps(s.list(str(p.get('query',''))))
+        if op=='search':return self.with_gaps(s.search(TARGET,max(1,min(100,int(p.get('limit',10))))))
         if op=='get':return s.get(p['id'])
+        if op=='gap':return self.gap(p['id'])
         if op=='runs':return s.runs(p['id'])
         if op=='lessons':return s.lessons()
         if op=='record_lesson':return s.lesson(p['run_id'],p['text'])

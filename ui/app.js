@@ -1,14 +1,116 @@
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const token=new URLSearchParams(location.hash.slice(1)).get('token')||sessionStorage.getItem('optical-token');if(token){sessionStorage.setItem('optical-token',token);history.replaceState(null,'',location.pathname);}
-let info,selected,draft,lastRun,busy=false,dirty=false,checks=new Set([1,2,3,4]);
+let info,selected,draft,lastRun,busy=false,dirty=false,checks=new Set([1,2,3,4]),selectedGap=null;
 async function api(op,args={}){const r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify({op,args})});const j=await r.json();if(!r.ok||!j.ok)throw new Error(j.error);return j.data;}
 function log(s,error=false){$('logs').textContent=`${new Date().toLocaleTimeString()} ${error?'ERROR ':''}${s}\n`+$('logs').textContent;}
 function status(id,text,cls=''){$(id).textContent=text;$(id).className='pill '+cls;}
+function fmtNum(v,digits=4){if(v===null||v===undefined||!Number.isFinite(Number(v)))return '—';return Number(v).toFixed(digits);}
+function fmtSigned(v,digits=4){if(v===null||v===undefined||!Number.isFinite(Number(v)))return '—';const n=Number(v);return (n>0?'+':'')+n.toFixed(digits);}
+function gapStatus(row){if(row.status==='pass')return row.rule==='equal'?'一致':'达标';if(row.status==='fail')return row.rule==='equal'?'不一致':'未达标';if(row.status==='missing')return '未计算';return '名义';}
+function gapClass(status){return status==='pass'?'gap-good':status==='fail'?'gap-bad':'gap-muted';}
+async function refreshGap(){
+  if(!selected)return;
+  try{selectedGap=await api('gap',{id:selected.id});}
+  catch(e){log('目标差距读取失败: '+e.message,true);selectedGap=null;}
+  renderTargets(selectedGap);
+}
 function setDirty(v){dirty=v;$('dirty').textContent=v?'未保存修改 · 请保存分支':'已保存 / immutable';}
 async function task(fn){if(busy)return;busy=true;for(let id of ['analyze','optimize','save','import'])$(id).disabled=true;try{await fn();}catch(e){log(e.message,true);$('resultNotes').textContent=e.message;}finally{busy=false;for(let id of ['analyze','optimize','save','import'])$(id).disabled=false;}}
-function renderTargets(){const t=info.target,mtf=t.mtf||[];const mf=mtf.map(x=>Math.round(x.minimum*100)).join(' / '),mfl=mtf.map(x=>(+x.field)+'F').join(' / ');$('targets').innerHTML=[['Configuration',(t.lens_count??7)+'P','single group'],['EFL',t.efl_mm,'mm'],['F / #',t.f_number,''],['IH',t.image_height_mm,'mm'],['FOV',t.fov_deg,'deg'],['TTL',t.ttl_mm,'mm'],['MTF @ '+(t.mtf_frequency||'Ny/4'),mf,'% · '+mfl]].map(x=>`<div class="target"><small>${x[0]}</small><strong>${x[1]}</strong> <em>${x[2]}</em></div>`).join('');}
-async function library(similar=false){let rows=similar?await api('search'):await api('list',{query:$('search').value});$('count').textContent=rows.length;$('library').innerHTML=rows.map(r=>`<div class="design ${selected?.id===r.id?'active':''}" tabindex="0" data-id="${esc(r.id)}"><strong>${esc(r.name)}</strong><small>${r.lens_count}P · TTL ${r.ttl_mm.toFixed(2)} mm</small><div class="tag">${esc(r.tag)}${r.distance!==undefined?' · d='+r.distance.toFixed(3):''}</div><small>${esc(r.id)}</small></div>`).join('');for(const el of $('library').children){el.onclick=()=>task(()=>choose(el.dataset.id));el.onkeydown=e=>{if(e.key==='Enter')el.click()};}}
-async function choose(id){if(dirty&&!confirm('放弃未保存的处方修改？'))return;selected=await api('get',{id});draft=structuredClone(selected.lens);setDirty(false);$('selected').textContent=`${selected.name} · ${id} · ${selected.parent_id?'parent '+selected.parent_id:'root design'}`;renderTable();draw();await library();lastRun=null;const runs=await api('runs',{id});const run=runs.find(x=>x.status==='ok');if(run)showRun(run);else resetResult();log('Opened '+id);}
+function renderTargets(gap=selectedGap){
+  if(!info)return;
+  const t=info.target,mtf=t.mtf||[];
+  const rows=[...(gap?.configuration||[]),...(gap?.measurements||[])];
+  const byKey=Object.fromEntries(rows.map(r=>[r.key,r]));
+  const unitValue=(v,unit,digits=4)=>v===null||v===undefined||!Number.isFinite(Number(v))?'—':Number(v).toFixed(digits)+(unit?' '+esc(unit):'');
+  const deltaValue=(row,digits=4)=>{if(!row||row.delta===null||row.delta===undefined)return '—';let s=fmtSigned(row.delta,digits);if(row.unit)s+=' '+esc(row.unit);if(row.rule==='nominal'&&row.delta_pct!==null&&row.delta_pct!==undefined)s+=` (${fmtSigned(row.delta_pct,2)}%)`;return s;};
+  const card=(label,value,em,gapHtml='',title='')=>`<div class="target"${title?` title="${esc(title)}"`:''}><small>${esc(label)}</small><strong>${esc(String(value))}</strong>${em?` <em>${esc(em)}</em>`:''}${gapHtml?`<div class="card-gap">${gapHtml}</div>`:''}</div>`;
+  const statusSpan=row=>`<span class="${gapClass(row.status)}">${gapStatus(row)}</span>`;
+  const nominal=row=>` · <span class="gap-muted">${gapStatus(row)}</span>`;
+  let config='',efl='',fnum='',ih='',fov='',ttl='',mtfGap='',mtfTitle='';
+  if(gap){
+    const c=byKey.lens_count;
+    config=c?`当前 ${fmtNum(c.actual,0)}P · ${statusSpan(c)}`:'当前 —';
+    const e=byKey.efl_mm;
+    efl=e&&e.actual!==null?`当前 ${unitValue(e.actual,e.unit)} · Δ ${deltaValue(e)}${nominal(e)}`:'当前 —';
+    const f=byKey.f_number;
+    fnum=f&&f.actual!==null?`当前 ${unitValue(f.actual,f.unit)} · Δ ${deltaValue(f)}${nominal(f)}`:'当前 —';
+    const h=byKey.image_height_real_mm;
+    ih=h&&h.actual!==null?`当前 ${unitValue(h.actual,h.unit)} · Δ ${deltaValue(h)}${nominal(h)}`:'当前 —';
+    const sensor=byKey.sensor_image_height_mm;
+    if(sensor&&sensor.status==='fail')ih+=`<span class="card-note gap-bad">传感器配置 ${unitValue(sensor.actual,sensor.unit,2)}（目标 ${unitValue(sensor.target,sensor.unit,2)}）</span>`;
+    const fovRow=byKey.fov_deg;
+    fov=fovRow?`当前 ${unitValue(fovRow.actual,fovRow.unit,1)} · Δ ${deltaValue(fovRow,1)} · ${statusSpan(fovRow)}`:'当前 —';
+    const ttlRow=byKey.ttl_mm;
+    ttl=ttlRow&&ttlRow.actual!==null?`当前 ${unitValue(ttlRow.actual,ttlRow.unit)} · Δ ${deltaValue(ttlRow)} · ${statusSpan(ttlRow)}`:'当前 —';
+    const mByField=new Map((gap.mtf||[]).map(r=>[Number(r.field),r]));
+    const current=mtf.map(req=>{const r=mByField.get(Number(req.field));if(!r||r.sagittal===null||r.tangential===null)return '—';return `${Math.round(Math.min(Number(r.sagittal),Number(r.tangential))*100)}%`;}).join(' / ');
+    if(gap.summary?.mtf_complete){
+      const s=gap.summary;
+      const worst=s.worst_gap===null||s.worst_gap===undefined?'—':`${(s.worst_gap*100).toFixed(1)} pts`;
+      mtfGap=`当前最低 ${current}<span class="card-note ${s.mtf_all_pass?'gap-good':'gap-bad'}">最差 ${worst} · ${s.mtf_fields_pass}/${s.mtf_fields_total} 视场达标</span>`;
+    } else {
+      mtfGap=`当前最低 ${current}<span class="card-note gap-muted">MTF 目标频率数据不完整</span>`;
+    }
+    mtfTitle=(gap.mtf||[]).map(r=>`${Number(r.field)===0?'0':r.field}F S/T ${fmtNum(r.sagittal,3)}/${fmtNum(r.tangential,3)}`).join(' · ');
+  }
+  const mf=mtf.map(x=>Math.round(x.minimum*100)).join(' / '),mfl=mtf.map(x=>`${+x.field}F`).join(' / ');
+  $('targets').innerHTML=[
+    card('Configuration',`${t.lens_count??7}P`,'single group',config),
+    card('EFL',t.efl_mm,'mm',efl),
+    card('F / #',t.f_number,'',fnum),
+    card('IH',t.image_height_mm,'mm',ih),
+    card('FOV',t.fov_deg,'deg',fov),
+    card('TTL',t.ttl_mm,'mm',ttl),
+    card('MTF @ '+(t.mtf_frequency||'Ny/4'),`${mf}%`,`目标 · ${mfl}`,mtfGap,mtfTitle)
+  ].join('');
+  let source;
+  if(gap?.source){
+    const st=gap.source.settings||{},bits=[];
+    if(st.wavelength_um!==undefined)bits.push(`λ ${st.wavelength_um} µm`);
+    if(st.pixel_pitch_um!==undefined)bits.push(`pixel ${st.pixel_pitch_um} µm`);
+    if(st.pupil_grid!==undefined)bits.push(`pupil ${st.pupil_grid}×${st.pupil_grid}`);
+    if(st.ray_aiming!==undefined)bits.push(`aiming ${st.ray_aiming}`);
+    source=`当前差距来源：${gap.source.kind} ${gap.source.run_id}${gap.source.mode?' · '+gap.source.mode:''}${bits.length?' · '+bits.join(' · '):''}`;
+    if(gap.summary?.merit!==null&&gap.summary?.merit!==undefined)source+=` · Merit ${fmtNum(gap.summary.merit,2)}`;
+    if(!gap.summary?.mtf_complete)source+='；未覆盖全部目标视场的 MTF 目标频率结果';
+    if(st.pixel_pitch_um!==undefined&&Number(st.pixel_pitch_um)!==Number(t.pixel_pitch_um))source+='；运行像素间距与目标不同，MTF 按目标频率匹配';
+    source+='。目标未指定 MTF 主波长，本差距使用该运行的单色波长。';
+  } else if(gap?.last_error){
+    source=`尚无成功计算；最近失败：${gap.last_error.message}。`;
+  } else {
+    source='尚无目标差距数据；请用 MTF 模式、像素间距 1.0 µm 运行分析。';
+  }
+  if(t.pixel_pitch_um!==undefined&&Number(t.pixel_pitch_um)>0)source+=` MTF 目标频率 ${fmtNum(125/Number(t.pixel_pitch_um),1)} lp/mm（Ny/4）。`;
+  $('targetSource').textContent=source;
+}
+async function library(similar=false){
+  const rows=similar?await api('search'):await api('list',{query:$('search').value});
+  $('count').textContent=rows.length;
+  $('library').innerHTML=rows.map(r=>{
+    const g=r.gap||{};let gapText,gapCls;
+    if(g.mtf_complete){gapText=`目标差距：MTF ${g.mtf_fields_pass}/${g.mtf_fields_total} 视场达标 · 最差 ${fmtSigned(g.worst_gap,3)}`;gapCls=g.mtf_all_pass?'good':'bad';if(g.merit!==null&&g.merit!==undefined)gapText+=` · merit ${fmtNum(g.merit,2)}`;}
+    else if(g.available){gapText='目标差距：MTF 待计算';gapCls='neutral';}
+    else if(g.error){gapText='目标差距：最近计算失败';gapCls='bad';}
+    else {gapText='目标差距：未计算';gapCls='neutral';}
+    return `<div class="design ${selected?.id===r.id?'active':''}" tabindex="0" data-id="${esc(r.id)}"><strong>${esc(r.name)}</strong><small>${r.lens_count}P · TTL ${r.ttl_mm.toFixed(2)} mm</small><div class="tag">${esc(r.tag)}${r.distance!==undefined?' · d='+r.distance.toFixed(3):''}</div><small class="gap-line ${gapCls}">${esc(gapText)}</small><small>${esc(r.id)}</small></div>`;
+  }).join('');
+  for(const el of $('library').children){el.onclick=()=>task(()=>choose(el.dataset.id));el.onkeydown=e=>{if(e.key==='Enter')el.click()};}
+}
+async function choose(id){
+  if(dirty&&!confirm('放弃未保存的处方修改？'))return;
+  selected=await api('get',{id});
+  draft=structuredClone(selected.lens);
+  setDirty(false);
+  $('selected').textContent=`${selected.name} · ${id} · ${selected.parent_id?'parent '+selected.parent_id:'root design'}`;
+  renderTable();draw();
+  await library();
+  lastRun=null;
+  const runs=await api('runs',{id});
+  const run=runs.find(x=>x.status==='ok');
+  if(run)showRun(run);else resetResult();
+  await refreshGap();
+  log('Opened '+id);
+}
 function sag(s,r){let c=s.curvature,q=1-(1+s.conic)*(c*r)**2;if(q<0)return NaN;return c*r*r/(1+Math.sqrt(q))+s.asphere.reduce((v,a,j)=>v+a*r**(4+2*j),0);}
 function draw(){if(!draft)return;const ss=draft.surfaces,ttl=ss.reduce((v,s)=>v+s.thickness_mm,0),rmax=Math.max(draft.image_height_mm,...ss.map(s=>s.semi_diameter_mm)),scale=Math.min(570/Math.max(ttl+1,1),260/(2*rmax)),cx=(720-ttl*scale)/2,cy=155;let z=0, paths=[],positions=[];let min=Infinity,valid=true;
  for(let i=0;i<ss.length;i++){const s=ss[i];positions.push(z);if(i+1<ss.length){const b=ss[i+1],r=Math.min(s.semi_diameter_mm,b.semi_diameter_mm);for(let j=0;j<=128;j++){const gap=s.thickness_mm+sag(b,r*j/128)-sag(s,r*j/128);if(!Number.isFinite(gap))valid=false;min=Math.min(min,gap);}}else for(let j=0;j<=128;j++){const gap=s.thickness_mm-sag(s,s.semi_diameter_mm*j/128);if(!Number.isFinite(gap))valid=false;min=Math.min(min,gap);}z+=s.thickness_mm;}
@@ -26,5 +128,5 @@ function modal(title,content,action){$('dialogTitle').textContent=title;$('dialo
 function showJson(title,data){const p=document.createElement('pre');p.textContent=JSON.stringify(data,null,2);modal(title,p);}
 $('close').onclick=()=>$('dialog').close();$('refresh').onclick=()=>task(async()=>{await library();log('Library refreshed');});$('search').oninput=()=>library().catch(e=>log(e.message,true));$('similar').onclick=()=>task(()=>library(true));$('import').onclick=()=>$('file').click();$('file').onchange=()=>task(async()=>{const f=$('file').files[0];if(!f)return;let l=JSON.parse(await f.text());const row=await api('import',{lens:l,tag:'user-import'});$('file').value='';setDirty(false);await choose(row.id);});$('export').onclick=()=>{if(!draft)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(draft,null,2)],{type:'application/json'}));a.download='lens-'+selected.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};$('save').onclick=()=>task(save);
 $('raw').onclick=()=>{if(!draft)return;const ta=document.createElement('textarea');ta.value=JSON.stringify(draft,null,2);modal('完整 Lens IR · 导入为新处方',ta,()=>task(async()=>{const l=JSON.parse(ta.value);const row=await api('import',{lens:l,tag:'IR edit of '+selected.id});$('dialog').close();setDirty(false);await choose(row.id);}));};
-$('analyze').onclick=()=>task(async()=>{if(dirty)throw new Error('请先保存分支，再运行计算。');log('Analyzing '+selected.id+' / '+$('backend').value);let r=await api('analyze',cfg());showRun(r);log('Analysis saved '+r.id);});$('optimize').onclick=()=>task(async()=>{if(dirty)throw new Error('请先保存分支。');const variables=[...checks].filter(i=>i<=draft.surfaces.length).map(i=>{let c=draft.surfaces[i-1].curvature;return {surface:i,parameter:'curvature',min:c-.15,max:c+.15}});log('Optimizing '+selected.id);const r=await api('optimize',{...cfg(),variables,budget:$('budget').valueAsNumber,method:$('method').value,starts:$('starts').valueAsNumber,steps:$('steps').valueAsNumber});await choose(r.result.child_id);showRun(r);log('Optimization child '+r.result.child_id);});$('runHistory').onclick=()=>task(async()=>showJson('运行历史 / includes failures',await api('runs',{id:selected.id})));$('lessons').onclick=()=>task(async()=>showJson('积累的设计经验 · 未审核',await api('lessons')));$('record').onclick=()=>{if(!lastRun)return;const ta=document.createElement('textarea');ta.placeholder='观察结果、原因假设、下一步验证';modal('记录经验 · '+lastRun.id,ta,()=>task(async()=>{await api('record_lesson',{run_id:lastRun.id,text:ta.value});$('dialog').close();log('Lesson stored');}));};$('clear').onclick=()=>$('logs').textContent='';$('pitch').oninput=()=>$('freq').textContent='Ny/4 = '+(125/$('pitch').valueAsNumber).toFixed(2)+' lp/mm';$('backend').onchange=()=>{if($('backend').value==='paraxial'){$('device').value='cpu';$('mode').value='first_order';}const b=info?.backends.find(b=>b.id===$('backend').value);$('backendInfo').textContent=b?.available?'Backend available · '+b.version:'Optiland 未安装；请安装 requirements.txt，或切换近轴诊断。';};
+$('analyze').onclick=()=>task(async()=>{if(dirty)throw new Error('请先保存分支，再运行计算。');log('Analyzing '+selected.id+' / '+$('backend').value);let r=await api('analyze',cfg());showRun(r);await refreshGap();await library();log('Analysis saved '+r.id);});$('optimize').onclick=()=>task(async()=>{if(dirty)throw new Error('请先保存分支。');const variables=[...checks].filter(i=>i<=draft.surfaces.length).map(i=>{let c=draft.surfaces[i-1].curvature;return {surface:i,parameter:'curvature',min:c-.15,max:c+.15}});log('Optimizing '+selected.id);const r=await api('optimize',{...cfg(),variables,budget:$('budget').valueAsNumber,method:$('method').value,starts:$('starts').valueAsNumber,steps:$('steps').valueAsNumber});await choose(r.result.child_id);showRun(r);log('Optimization child '+r.result.child_id);});$('runHistory').onclick=()=>task(async()=>showJson('运行历史 / includes failures',await api('runs',{id:selected.id})));$('lessons').onclick=()=>task(async()=>showJson('积累的设计经验 · 未审核',await api('lessons')));$('record').onclick=()=>{if(!lastRun)return;const ta=document.createElement('textarea');ta.placeholder='观察结果、原因假设、下一步验证';modal('记录经验 · '+lastRun.id,ta,()=>task(async()=>{await api('record_lesson',{run_id:lastRun.id,text:ta.value});$('dialog').close();log('Lesson stored');}));};$('clear').onclick=()=>$('logs').textContent='';$('pitch').oninput=()=>$('freq').textContent='Ny/4 = '+(125/$('pitch').valueAsNumber).toFixed(2)+' lp/mm';$('backend').onchange=()=>{if($('backend').value==='paraxial'){$('device').value='cpu';$('mode').value='first_order';}const b=info?.backends.find(b=>b.id===$('backend').value);$('backendInfo').textContent=b?.available?'Backend available · '+b.version:'Optiland 未安装；请安装 requirements.txt，或切换近轴诊断。';};
 (async()=>{try{info=await api('info');status('conn','Local service connected','good');$('db').textContent=info.database;renderTargets();$('backend').onchange();await choose('7p-seed');}catch(e){status('conn','Not connected','bad');log(e.message,true);$('notice').textContent='无法连接：请使用服务输出的完整 Workbench URL（带 token）。';}})();

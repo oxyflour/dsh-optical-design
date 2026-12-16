@@ -40,7 +40,7 @@ Open the `Workbench: http://127.0.0.1:…/#token=…` printed in the terminal. S
 - DSH bundle manifest, native tool registry integration (`ctx.tools.register(defineTool(...))`), Python child service and persistent HTTP bridge.
 - `OpticalBackend` interface and registry: Optiland NumPy CPU / optional PyTorch CUDA; independent dependency-free paraxial diagnostic. Optiland adapter builds 14 even-aspheric surfaces, material dispersion via `AbbeMaterial`, physical apertures, field angles, fixed sensor plane. First-order, real-ray RMS spot and monochromatic sampled diffraction MTF API paths.
 - SQLite append-only library: design IDs, parent branches, SHA-256 prescription hash, timestamp, source/tag, success/failure runs, settings, metrics, experimental lessons linked to runs. Candidate retrieval by normalized paraxial features. Every operation preserves the parent; no deletion or overwrite tool. JSON import/export in UI. The full IR editor imports a separate record (with original ID in its tag); table changes create a parent-linked branch.
-- Workbench: actual sag cross-section (not ray trace), editable surface table, 14 surface selections, CPU/CUDA control, pupil grid, wavelength and pixel pitch, first-order/spot/MTF, bounded optimization, history, experimental notes, MTF/convergence chart. No fake MTF or ray paths.
+- Workbench: actual sag cross-section (not ray trace), editable surface table, 14 surface selections, CPU/CUDA control, pupil grid, wavelength and pixel pitch, first-order/spot/MTF, bounded optimization, history, experimental notes, MTF/convergence chart. Every library row shows a compact target-gap summary from its latest target-frequency MTF run; selecting a design updates the existing target cards with its current values, deltas and pass/fail state. Bounds that the target actually specifies (MTF minimums, TTL upper bound, configuration match) are marked pass/fail; nominal targets are labelled as such. An MTF analysis at the target pixel pitch populates or refreshes the gap. No fake MTF or ray paths.
 - Optimizers: (a) deterministic bounded coordinate search baseline with evaluation budget, geometry rejection, fixed target and normalized merit; (b) **multi-start AD** (default `auto` for Optiland when PyTorch is installed): many initial designs are optimized together with Adam on a compact batched differentiable even-asphere tracer (spot, sampled MTF, and first-order merits, with implicit intersection gradients, apertures and invalid-ray penalties), then candidate metrics are re-evaluated with the normal Optiland analyze path. Start count (`starts`, default 8), steps (`steps`, default 60) and `method` (`auto`/`coordinate`/`ad_multistart`) are exposed in the UI and DSH tool. Backend selection in Optiland remains process-global, so service computations are serialized by a lock. The Python service persists imports and database across calls.
 
 ## 3. Example target and initial prescription
@@ -57,7 +57,7 @@ IR convention: +z toward image; curvature c = 1/R; after-surface axial thickness
 |---|---|
 | optical_info | target and backend availability |
 | optical_workbench | local UI URL |
-| optical_list / optical_search | list/search library; similarity is not MTF quality |
+| optical_list / optical_search | list/search library; similarity is not MTF quality; rows include a target-gap summary from the latest target-frequency MTF run |
 | optical_get | inspect complete prescription |
 | optical_import | append new IR |
 | optical_branch | patch surface variables on a child |
@@ -101,6 +101,7 @@ Tests executed in authoring container:
 
 ```sh
 python tests/test_core.py              # 5 passed
+python tests/test_gaps.py              # target-gap rows and pass/fail rules
 python tests/test_ad.py                # optional: Optiland + PyTorch (CPU is enough)
 node --test tests/bridge.test.mjs      # 1 passed
 python tests/test_dom.py               # passed, real UI JS and real Python App; HTTP mocked
