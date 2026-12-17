@@ -114,8 +114,51 @@ async function choose(id){
 function sag(s,r){let c=s.curvature,q=1-(1+s.conic)*(c*r)**2;if(q<0)return NaN;return c*r*r/(1+Math.sqrt(q))+s.asphere.reduce((v,a,j)=>v+a*r**(4+2*j),0);}
 function draw(){if(!draft)return;const ss=draft.surfaces,ttl=ss.reduce((v,s)=>v+s.thickness_mm,0),rmax=Math.max(draft.image_height_mm,...ss.map(s=>s.semi_diameter_mm)),scale=Math.min(570/Math.max(ttl+1,1),260/(2*rmax)),cx=(720-ttl*scale)/2,cy=155;let z=0, paths=[],positions=[];let min=Infinity,valid=true;
  for(let i=0;i<ss.length;i++){const s=ss[i];positions.push(z);if(i+1<ss.length){const b=ss[i+1],r=Math.min(s.semi_diameter_mm,b.semi_diameter_mm);for(let j=0;j<=128;j++){const gap=s.thickness_mm+sag(b,r*j/128)-sag(s,r*j/128);if(!Number.isFinite(gap))valid=false;min=Math.min(min,gap);}}else for(let j=0;j<=128;j++){const gap=s.thickness_mm-sag(s,s.semi_diameter_mm*j/128);if(!Number.isFinite(gap))valid=false;min=Math.min(min,gap);}z+=s.thickness_mm;}
- const map=(z,y)=>[cx+z*scale,cy-y*scale];function curve(s,z,reverse=false){let pts=[];for(let j=0;j<=80;j++){const r=s.semi_diameter_mm*(2*j/80-1)*(reverse?-1:1);pts.push(map(z+sag(s,Math.abs(r)),r));}return pts;}
- for(let i=0;i<ss.length;i+=2){const a=ss[i],b=ss[i+1],pts=[...curve(a,positions[i]),...curve(b,positions[i+1],true)];if(pts.every(p=>p.every(Number.isFinite))){paths.push(`<path d="M${pts.map(p=>p.map(x=>x.toFixed(2)).join(',')).join(' L')} Z" fill="${i%4?'#7f9fe9':'#64c7bd'}" fill-opacity=".23" stroke="${i%4?'#8faeff':'#77d7ca'}" stroke-width="1.3"/><text x="${map((positions[i]+positions[i+1])/2,0)[0]}" y="${cy-rmax*scale-6}" text-anchor="middle" fill="#9baabc" font-size="10">L${i/2+1}</text>`);}else valid=false;}
+ const map=(z,y)=>[cx+z*scale,cy-y*scale];
+ function curve(surface,vertex){
+   const points=[];
+   for(let j=-128;j<=128;j++){
+     const r=surface.semi_diameter_mm*j/128;
+     points.push([vertex+sag(surface,Math.abs(r)),r]);
+   }
+   return points;
+ }
+ function closeRim(short,long,k,direction){
+   const [x,r]=short.at(-1),[end,R]=long.at(-1);
+   if(r===R)return true;
+   const outer=long.filter(([,y])=>y>r);
+   if(outer.every(([z,y])=>y===R||direction*(z-(x+(end-x)*(y-r)/(R-r)))>0))return true;
+
+   // A bevel would cut the opposite face. Continue the same asphere for
+   // display only, without enlarging the clear aperture used for tracing.
+   const neighbor=k-direction;
+   const extension=[];
+   for(const [z,y] of outer){
+     const edge=positions[k]+sag(ss[k],y);
+     if(!Number.isFinite(edge)||direction*(z-edge)<=0)return false;
+     if(ss[neighbor] && y<=ss[neighbor].semi_diameter_mm){
+       const adjacent=positions[neighbor]+sag(ss[neighbor],y);
+       if(direction*(edge-adjacent)<=0)return false;
+     }
+     if(k===ss.length-1 && edge>=ttl)return false;
+     extension.push([edge,y]);
+   }
+   short.unshift(...extension.map(([z,y])=>[z,-y]).reverse());
+   short.push(...extension);
+   return true;
+ }
+ for(let i=0;i<ss.length;i+=2){
+   const front=curve(ss[i],positions[i]),back=curve(ss[i+1],positions[i+1]);
+   const closed=front.at(-1)[1]<back.at(-1)[1]
+     ?closeRim(front,back,i,1):closeRim(back,front,i+1,-1);
+   const outline=[...front,...back.reverse()].map(([x,r])=>map(x,r));
+   if(!outline.every(p=>p.every(Number.isFinite))){valid=false;continue;}
+   const stroke=i%4?'#8faeff':'#77d7ca';
+   const coords=outline.map(p=>p.map(x=>x.toFixed(2)).join(','));
+   const d=closed?coords.join(' L')+' Z':coords.slice(0,front.length).join(' L')+' M'+coords.slice(front.length).join(' L');
+   paths.push(`<path d="M${d}" fill="${!closed?'none':i%4?'#7f9fe9':'#64c7bd'}" fill-opacity=".23" stroke="${stroke}" stroke-width=".85"/>`);
+   paths.push(`<text x="${map((positions[i]+positions[i+1])/2,0)[0]}" y="${cy-rmax*scale-6}" text-anchor="middle" fill="#9baabc" font-size="10">L${i/2+1}</text>`);
+ }
  const x2=map(ttl,0)[0],y1=cy-draft.image_height_mm*scale,y2=cy+draft.image_height_mm*scale;
  $('layout').innerHTML=`<line x1="12" y1="${cy}" x2="708" y2="${cy}" stroke="#586576" stroke-dasharray="4 4"/>${paths.join('')}<line x1="${x2}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#ffce80" stroke-width="3"/><text x="${x2+7}" y="${y1+11}" fill="#ffce80" font-size="10">Sensor</text><line x1="${cx}" y1="296" x2="${x2}" y2="296" stroke="#8191a6"/><text x="${(cx+x2)/2}" y="291" text-anchor="middle" fill="#e4e9f0" font-size="11">TTL ${ttl.toFixed(3)} mm</text>`;status('geo',valid&&min>0?'Min gap '+min.toFixed(3)+' mm':'Geometry invalid',valid&&min>0?'good':'bad');}
 function renderTable(){let ss=draft.surfaces;$('surfaces').innerHTML=ss.map((s,i)=>`<tr><td>${s.id}${i===0?' •':''}</td>${['curvature','conic','thickness_mm','semi_diameter_mm'].map(k=>`<td><input type="number" step="any" data-i="${i}" data-k="${k}" value="${s[k]}"></td>`).join('')}<td>${esc(s.material_after==='AIR'?'AIR':s.material_after.name||s.material_after.nd)}</td><td><input type="checkbox" data-check="${i+1}" ${checks.has(i+1)?'checked':''}></td></tr>`).join('');for(const el of $('surfaces').querySelectorAll('input[data-k]'))el.onchange=()=>{if(!Number.isFinite(el.valueAsNumber)){el.value=draft.surfaces[el.dataset.i][el.dataset.k];return}draft.surfaces[el.dataset.i][el.dataset.k]=el.valueAsNumber;setDirty(true);draw()};for(const el of $('surfaces').querySelectorAll('[data-check]'))el.onchange=()=>el.checked?checks.add(+el.dataset.check):checks.delete(+el.dataset.check);}
